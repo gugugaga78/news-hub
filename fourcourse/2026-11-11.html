@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财务管理 · 风险与收益：从标准差到 CAPM · 2026-11-11</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">财务管理</span>风险与收益：从标准差到 CAPM</h1>
+<div class="meta">第 <b>10</b> 周 · 周三 · 2026-11-11 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：风险不是「会亏钱」，而是「结果不确定」。这一章要解决两件事：怎么量风险（标准差），以及承担风险该拿多少补偿（CAPM）。</div><h2>本节要掌握什么</h2><ul><li>风险分类：系统性风险（市场整体，不可分散）与非系统性风险（个别公司，可分散）</li><li>单项资产风险衡量：期望收益率 E(R)=Σ Rᵢpᵢ，标准差 σ=√Σ(Rᵢ−E(R))²pᵢ</li><li>标准差率（变异系数）CV=σ/E(R)，用于比较期望不同的项目</li><li>投资组合：分散化能消掉非系统性风险，但消不掉系统性风险</li><li>CAPM：必要收益率 = 无风险利率 + β×(市场收益率−无风险利率)</li></ul><div class="formula">E(R) = Σ Rᵢ pᵢ</div><div class="formula">σ = √[Σ (Rᵢ − E(R))² pᵢ]</div><div class="formula">CV = σ / E(R)</div><div class="formula">CAPM：Rᵢ = R_f + βᵢ × (R_m − R_f)</div><h2>推导 / 解题路径</h2><ol><li>① 列表：每种状态的概率 pᵢ 与对应收益率 Rᵢ</li><li>② 先算期望 E(R)，再用离差平方加权求方差，开根得 σ</li><li>③ 期望不同时用 CV 比较，期望相同时直接比 σ</li><li>④ CAPM 题：先找 β，再套公式；β&gt;1 说明比市场波动大</li></ol><div class="example">📝 <b>例题</b><br>某股票 β=1.5，无风险利率 3%，市场期望收益 9%。必要收益率 = 3% + 1.5×(9%−3%) = 3% + 9% = 12%。若该股票预期只能给 10%，则不该买——承担了 1.5 倍市场风险，却只拿到低于补偿的收益。</div><div class="warn">⚠️ 标准差衡量的是总风险（含可分散部分）。在充分分散的组合里，只有系统性风险该被定价——这是 CAPM 的核心逻辑，也是考试常问的「为什么用 β 不用 σ」。</div><div class="tip">💡 β 的三个关键值：β=1 与市场同步；β&gt;1 进攻型（科技股）；β&lt;1 防守型（公用事业）。记住这个直觉，选择题秒杀。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · 某资产 β=0.8，无风险利率 4%，市场收益率 10%，其必要收益率为？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。4% + 0.8×(10%−4%) = 4% + 4.8% = 8.8%。">8.8%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 β=1.33 左右的结果。">12%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 0.8×10%，漏了无风险利率的加成结构。">8%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无依据。">14%</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 通过分散投资可以消除的风险是？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 系统性风险（市场风险）影响所有资产，分散不掉。">系统性风险</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。公司特有风险（如管理层变动、产品召回）可通过组合分散掉，剩下的只有系统性风险。">非系统性风险</button><button onclick="check(this)" data-ok="0" data-fb="❌ 系统性风险无法消除。">全部风险</button><button onclick="check(this)" data-ok="0" data-fb="❌ 分散化确实能降低非系统性风险。">无法消除任何风险</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第3章 p34-49<br>
+<b>下一节预告</b>：F05 证券估值：债券（第4章§1）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>
