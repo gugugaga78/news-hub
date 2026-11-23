@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-08 07:00",
-  "total": 197,
+  "last_updated": "2026-11-24 07:00",
+  "total": 198,
   "resources": [
     {
       "title": "fighting41love/funNLP",
@@ -151,6 +151,14 @@
       "type": "仓库",
       "stars": 3225,
       "summary": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。"
+    },
+    {
+      "title": "liyupi/yu-ai-agent",
+      "link": "https://github.com/liyupi/yu-ai-agent",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 2790,
+      "summary": "基于 Spring Boot 3、Java 21 与 Spring AI 打造的开源 AI 智能体实战项目，由程序员鱼皮编程导航出品，包含 AI 恋爱大师应用与基于 ReAct 模式的自主规划超级智能体 YuManus（OpenManus Java 实现）。项目完整覆盖 LLM 大模型接入、Olla"
     },
     {
       "title": "kyrolabs/awesome-agents",
