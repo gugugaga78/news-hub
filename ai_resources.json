@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-24 07:00",
-  "total": 198,
+  "last_updated": "2026-12-02 07:00",
+  "total": 199,
   "resources": [
     {
       "title": "fighting41love/funNLP",
@@ -456,6 +456,14 @@
         "提示词",
         "工具"
       ]
+    },
+    {
+      "title": "ad3002/masters-course-2025-vibe-coding",
+      "link": "https://github.com/ad3002/masters-course-2025-vibe-coding",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 57,
+      "summary": "Open university course on AI-native software engineering and shipping (AI Talent Hub / aanio.org)"
     },
     {
       "title": "mo2g/DevLab",
