@@ -1,0 +1,2150 @@
+{
+  "last_updated": "2026-12-05 14:57:36",
+  "total": 268,
+  "articles": [
+    {
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "link": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-05T11:09:13+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "link": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-05T11:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-05T10:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Regulate AI worldwide or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "published": "2026-12-05T06:46:26+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "以“开会”为由饮茶、健身、看电影、嫖娼，香港13名公务员被拘捕",
+      "link": "https://www.chinanews.com.cn/fz/2026/12-05/10743283.shtml",
+      "summary": "香港特区政府食物环境卫生署(简称“食环署”)小贩管理主任职系人员借口参与工会活动却从事私人事务，持续引发公众关注。食环署发言人4日表示，涉事13名人员因涉嫌串谋诈骗，已于4日被警方拘捕。",
+      "published": "2026-12-05T06:40:45+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "伊朗称击落美军F-16战机",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743282.shtml",
+      "summary": "据伊朗方面5日消息，伊朗军方称击落一架美军F-16战机。",
+      "published": "2026-12-05T06:32:01+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "小米首家城市旗舰店落地武汉光谷万象天地，将于明天开启试营业",
+      "link": "https://www.ithome.com/1/037/395.htm",
+      "summary": "IT之家 12 月 5 日消息，据小米之家官方公众号，小米首家城市旗舰店现已落地武汉光谷万象天地，将于明天（12 月 6 日）开启试营业。官方同步推出一系列开业活动，12 月 9 日至 17 日进店扫码预约小米汽车试驾，即可免费领取限量 300 份的“小米澎程 × 皮爷咖啡”冰箱贴。门店还推出“小米请你喝咖啡”活动，消费者单笔实付满 499 元、参与指定活动、完成汽车锁单或使用米金（普通 / 白银 / 黄金会员 499 米金，铂金 / 黑钻会员 99 米金）均可兑换咖啡券。同时，部分智能穿戴及生态链产品支持到店镌刻定制服务，打造专属印记。",
+      "published": "2026-12-05T06:29:31+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "平台预警：异常！同一盒药，被卖了两次",
+      "link": "https://www.chinanews.com.cn/life/2026/12-05/10743281.shtml",
+      "summary": "北京数智赋能医保基金管理突出问题整治——",
+      "published": "2026-12-05T06:28:32+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "9 天帧率提升 30%：民间移植 PC 版《GTA6》进展神速，RTX 5080 上 1440P 可达 40FPS",
+      "link": "https://www.ithome.com/1/037/393.htm",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Wccftech 昨日（12 月 4 日）发布博文，报道称尽管 Rockstar Games 打压非官方移植 PC 版《侠盗猎车手 VI》（GTA 6），申请下架约 7900 个 GitHub 仓库，但民间移植进展神速，9 天实现 30% 性能提升。IT之家附上相关视频如下：博主 MxBenchmarkPC 发布的最新测试视频，测试平台为英特尔酷睿 i7-14700F 处理器、RTX 5080 显卡和 32GB DDR4-3600 内存。测试使用 1440p 分辨率，并开启 NVIDIA DLSS 4.5 质量模式。对比显示，11 月 27 日的旧版本",
+      "published": "2026-12-05T06:24:50+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "联力推出 U100R 机箱：悬浮舱体设计、黑白双色，599 元起",
+      "link": "https://www.ithome.com/1/037/392.htm",
+      "summary": "IT之家 12 月 5 日消息，联力现已在京东上架 U100R 机箱，该机箱使用悬浮舱体设计，提供黑白双色，其中黑色定价为 599 元，白色定价为 649 元。京东联力 U100R 电脑机箱 599 元起直达链接该机箱尺寸为 446mm x 239mm x 512.1mm，配备全景曲面玻璃与透侧板，主舱体与底座之间保留间隙形成悬浮式结构，并内置 4 条共 132 颗 LED 的环绕式 RGB 灯效与底部光量呈现，随附上方风扇盖与底部风扇遮罩，可遮挡框架或展现风扇细节。I/O 方面提供 2 个 USB-A、1 个 USB-C 3.1、1 个 3.5mm 音频接口。该机箱兼容背插式 ATX、Mic",
+      "published": "2026-12-05T06:22:31+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "国务院安委会决定对福建宁德福鼎段吉坑隧道车辆着火事故查处挂牌督办",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743280.shtml",
+      "summary": "12月5日上午，国务院安委会办公室召开全国安全防范工作视频会议。会议通报了福建宁德福鼎段吉坑隧道车辆着火事故，要求全力救治伤员，做好善后处置工作，尽快查明事故原因，严肃追究事故责任。国务院安委会决定对该起事故查处挂牌督办。",
+      "published": "2026-12-05T06:09:39+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "张雪机车新工厂正式动工，达产后预计年产摩托车 50 万辆、年产值突破百亿元",
+      "link": "https://www.ithome.com/1/037/391.htm",
+      "summary": "IT之家 12 月 5 日消息，据张雪机车官方公众号，张雪机车工厂开工活动于今天（5 日）正式举行，标志着张雪机车在产能扩张与全球战略布局上迈出重要一步。该工厂拥有智能化产线、一流实验室等设施，工厂全面达产后，预计将实现年产摩托车 50 万辆，年产值将突破 100 亿元。IT之家从官方公布的数据获悉，基地计划投资 9.5 亿元，占地面积可达 186.5 亩，拟建厂房及配套设施 19.5 万平方米。计划方面，工厂将于 2027 年底建成，并于 2028 年初实现生产基地搬迁入住，同年年中办公与研发全面就位。据悉，11 月 11 日，张雪机车官方宣布第 10 万台机车正式下线。根据张雪官方说明，第",
+      "published": "2026-12-05T06:07:53+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "英伟达推迟提交季报：董事会正彻查黄仁勋，财务内控触发美股最严重“重大缺陷”级",
+      "link": "https://www.ithome.com/1/037/390.htm",
+      "summary": "IT之家 12 月 5 日消息，全球 AI 芯片龙头英伟达昨日（12 月 4 日）向美国证券交易委员会（SEC）提交 12b‑25 延期通知，无法按时交出 2027 财年第三财季（2026 年 7 月 27 日到 2026 年 10 月 25 日）财报（10‑Q）。这份看似只是“财报交晚了”的官方文件，撕开了这家万亿 AI 巨头的多重危机：董事会独立调查 CEO 黄仁勋、公司官宣财务内控出现重大缺陷、出口管制合规被重新核查，甚至直接宣布过去几份财报的内控审计结论失效。根据延期通知内容，英伟达董事会已于 11 月 8 日对黄仁勋展开独立外部调查，本次调查由董事会独立董事聘请外部律师主导，至今仍在",
+      "published": "2026-12-05T06:05:40+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+      "published": "2026-12-05T06:05:01+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "published": "2026-12-05T06:02:51+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "盆土为什么硬得撬不动？世界土壤日 重新认识脚下的土",
+      "link": "https://www.chinanews.com.cn/life/2026/12-05/10743279.shtml",
+      "summary": "养花的盆土为什么会硬得撬不动？落叶要多久才能真正“化作春泥”？这些日常小疑问，都指向地下看不见的土壤世界。今天是“世界土壤日”，今年的主题是“解决土壤板结问题，促进发展粮食生产”。土壤板结是什么意思？是什么造成了土壤板结问题，怎样才能改善呢？",
+      "published": "2026-12-05T06:02:09+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "Hugh Jackman's Norwich City investment: how he fell for an unfashionable club",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
+      "published": "2026-12-05T06:02:09+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "沈海高速大量车辆滞留隧道内 事故路段仍封闭",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743278.shtml",
+      "summary": "今天0时许，一辆重型半挂牵引车在沈海高速福建福鼎段吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困，事故已造成26人遇难。事故发生后，多个部门的救援人员赶到现场展开救援和伤员救治工作。总台记者在现场发回事故救援处置的最新情况。",
+      "published": "2026-12-05T06:01:05+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "安克 160W 六合一胶囊桌面充电站发售：4C + 2A、屏幕提供时钟功能，534 元",
+      "link": "https://www.ithome.com/1/037/388.htm",
+      "summary": "IT之家 12 月 5 日消息，安克旗下 Anker 胶囊桌面充电站现已在京东发售，该产品是一款总输出为 160W 的六合一桌面供电设备，定价为 559 元，首发价 534 元。京东安克 160W 六合一胶囊桌面充电站券后 534 元领 25 元券该产品采用圆润胶囊造型，提供黑、白两种配色，表面触感细腻。产品含底座尺寸为 128×102.46×54.26mm，净重 653g。正面配备 2 英寸仰角设计彩屏，可实时显示各口功率，同时提供时钟样式、自定义屏保、日程提醒与每日首次唤醒随机动画功能。该机侧面配备一根 0.7 米 100W USB-C 线缆及一根 1 米 100W USB-C 线缆，背面",
+      "published": "2026-12-05T05:58:58+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "短池世锦赛 张展硕男子800米自由泳冲金 女子400米混三人会师决赛",
+      "link": "https://www.chinanews.com.cn/ty/2026/12-05/10743277.shtml",
+      "summary": "12月5日，北京2026年世界泳联短池游泳锦标赛将进入第五个比赛日，将进行男女400米个人混合泳、男女4×100米混合泳接力预赛和决赛、男女50米自由泳、50米蛙泳预赛和半决赛，男子800米自由泳、男女100米蝶泳决赛。",
+      "published": "2026-12-05T05:54:32+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "四川峨眉山：首届无人机竞演大会启幕 上万民众观演",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-05/10743269.shtml",
+      "summary": "图为夜空中，无人机编队变换出红油翻滚的火锅图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出机器人图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出飞天图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出大熊猫图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出三星堆青铜大面具图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出太阳神鸟金饰图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出鲸鱼图案。中新社记者 刘忠俊 摄\n\n图为夜空中，无人机编队变换出三星堆青铜神树图案。中新社记者 刘忠俊 摄",
+      "published": "2026-12-05T05:52:00+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "海外华文媒体代表福建柘荣体验竹钉鼓制作技艺",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-05/10743268.shtml",
+      "summary": "12月4日晚，海外华文媒体代表在工作人员(左二)指导下体验竹钉鼓制作技艺。中新社记者 张斌 摄\n\n12月4日晚，海外华文媒体代表体验竹钉鼓制作技艺。中新社记者 张斌 摄\n\n12月4日晚，海外华文媒体代表展示制作的竹钉鼓。中新社记者 张斌 摄\n\n12月4日晚，海外华文媒体代表体验剪纸艺术。中新社记者 张斌 摄",
+      "published": "2026-12-05T05:50:36+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "冬天手脚冰凉、颈肩僵硬，这样让身体“回暖”",
+      "link": "https://www.chinanews.com.cn/jk/2026/12-05/10743276.shtml",
+      "summary": "【健·妙招】",
+      "published": "2026-12-05T05:49:44+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "福建柘荣：百年山茶油作坊 老技艺走出新路子",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-05/10743267.shtml",
+      "summary": "为在现代化发展进程中守住这项传统技艺，油坊与高校合作开发山茶油衍生产品，同时采用线上线下融合的销售模式，把茶油制品推向更广阔的市场。图为油坊工作人员对茶籽进行脱壳处理。中新社记者 张斌 摄\n\n图为油坊工作人员对茶籽进行脱壳处理。中新社记者 张斌 摄\n\n图为油坊工作人员查看茶籽烘烤的火候。中新社记者 张斌 摄\n\n图为古老的油坊吸引参观者。如今，百年山茶油作坊也成为当地休闲旅游线路的一个参观点。中新社记者 张斌 摄\n\n图为油坊工作人员展示油坊销售的一款产品。中新社记者 张斌 摄",
+      "published": "2026-12-05T05:49:32+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "广州国际灯光节启幕 海丝古埠光影场景引游人",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-05/10743266.shtml",
+      "summary": "12月4日晚，2026广州国际灯光节在穗启幕。其中，黄埔分会场以循光千载·黄埔新篇为主题，依托扶胥古港千年海丝底蕴，融合科创产业特色，布设14组光影作品，再现海丝古埠文化场景，吸引市民游客前来观赏。图为灯光作品《金胥明珠》吸引市民游客。中新社记者 陈楚红 摄  \n\n12月4日晚，2026广州国际灯光节在穗启幕。其中，黄埔分会场以循光千载·黄埔新篇为主题，依托扶胥古港千年海丝底蕴，融合科创产业特色，布设14组光影作品，再现海丝古埠文化场景，吸引市民游客前来观赏。图为灯光作品《百花跃锦》吸引游客拍照打卡。中新社记者 陈楚红 摄  \n\n12月4日晚，2026广州国际灯光节在穗启幕。其中，黄埔分会场以",
+      "published": "2026-12-05T05:47:44+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "8000跑者共赴2026上海马拉松健身跑之约",
+      "link": "https://www.chinanews.com.cn/tp/2026/12-05/10743245.shtml",
+      "summary": "12月5日7时，2026上海马拉松健身跑在徐汇滨江龙腾大道Gate M西岸梦中心鸣枪起跑。8000名跑者在清晨出发，步履轻快，为这座城市留下一段属于普通跑者的奔跑印记。图为跑者从起点出发。中新社记者 殷立勤 摄\n\n12月5日7时，2026上海马拉松健身跑在徐汇滨江龙腾大道Gate M西岸梦中心鸣枪起跑。8000名跑者在清晨出发，步履轻快，为这座城市留下一段属于普通跑者的奔跑印记。图为跑者在起点做热身运动。中新社记者 殷立勤 摄\n\n12月5日7时，2026上海马拉松健身跑在徐汇滨江龙腾大道Gate M西岸梦中心鸣枪起跑。8000名跑者在清晨出发，步履轻快，为这座城市留下一段属于普通跑者的奔跑印记",
+      "published": "2026-12-05T05:46:58+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "月底前记得确认信息！这些证书能抵个税",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743275.shtml",
+      "summary": "2027年度个税专项附加扣除",
+      "published": "2026-12-05T05:39:16+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "把法条讲成日子：巴给娜·塔依尔的毡房普法路",
+      "link": "https://www.chinanews.com.cn/txy/2026/12-05/10743265.shtml",
+      "summary": "中新网北京12月5日电 (记者 谢雁冰)那拉提草原深处的空中草原毡房里，奶茶飘香，巴给娜·塔依尔正向牧民逐条讲解民族团结进步促进法。",
+      "published": "2026-12-05T05:35:35+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "驻南非使馆提醒中国公民、机构和项目加强假日季安全防范",
+      "link": "https://www.chinanews.com.cn/hr/2026/12-05/10743263.shtml",
+      "summary": "中新网约翰内斯堡12月5日电 中国驻南非使馆4日发布安全提醒，南非圣诞节、新年假日季和中国春节将至，往年同期治安形势复杂，各类案件多发。驻南非使馆提醒在南和来南中国公民、机构和项目切实加强安全防范。",
+      "published": "2026-12-05T05:34:57+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "253 页闭门问询笔录公开：英伟达黄仁勋说了 138 次“我不记得了”、122 次“我不知道”",
+      "link": "https://www.ithome.com/1/037/386.htm",
+      "summary": "IT之家 12 月 5 日消息，美国众议院外交委员会昨日（12 月 4 日）发布公告，公布了一份 253 页的笔录文字稿，表示在 2026 年 12 月 1 日举行的闭门听证会上，英伟达黄仁勋在作证期间说了 138 次“我不记得了”和 122 次“我不知道”。IT之家附上相关截图如下：在婚外情方面，黄仁勋宣誓否认“2023 年至今没有婚外情”这个说法，承认存在其它婚外情。彭博社昨日（12 月 4 日）报道，在昨日召开的公开听证会上，黄仁勋承认和 Megaspeed International 高管黄乐（Alice Huang）的恋情始于 2024 年下半年，大约一年后，即 2026 年初左右结",
+      "published": "2026-12-05T05:34:06+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "中俄学者合作编纂《丹尼索瓦人：起源、物质及精神》专刊",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743262.shtml",
+      "summary": "中新网北京12月5日电 (记者 孙自法)作为古人类演化、迁徙、扩散进程中的重要种群之一，丹尼索瓦人自16年前在西伯利亚丹尼索瓦洞穴遗址鉴定识别并命名以来，相关化石发现、分布范围以及其与同时期尼安德特人等其他古人类的关系等研究，广受关注。",
+      "published": "2026-12-05T05:33:51+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "海外华文媒体探访福建柘荣：千年信俗承孝善 指尖非遗传世界",
+      "link": "https://www.chinanews.com.cn/sh/2026/12-05/10743246.shtml",
+      "summary": "中新网宁德12月5日电 (记者 吕巧琴 叶茂)“山海交响·福聚宁德”——海外华文媒体宁德行4日走进福建省宁德市柘荣县，来自六大洲、10个国家的海外华文媒体代表在此调研马仙信俗文化、体验非遗技艺、感受乡村文旅发展。",
+      "published": "2026-12-05T05:33:43+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+      "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary.",
+      "published": "2026-12-05T05:33:26+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "新万吨大驱183舰亮相！专家解读",
+      "link": "https://www.chinanews.com.cn/gn/2026/12-05/10743274.shtml",
+      "summary": "12月5日上午，参加第十六届中国航展的三艘海军舰艇抵达位于珠海高栏港码头的海上装备展示区。除了此前已经公布的075型两栖攻击舰湖北舰和054A型导弹护卫舰黄山舰，舷号为183的055型导弹驱逐舰终于出现在公众视野。这不仅是183舰首次参加中国航展舰艇开放活动，也是中国海军055型万吨大驱首次向公众开放。",
+      "published": "2026-12-05T05:31:37+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "美国纽约通过法规，2029 年起禁止“三级电动自行车”上路",
+      "link": "https://www.ithome.com/1/037/385.htm",
+      "summary": "IT之家 12 月 5 日消息，纽约市议会近日投票通过一项新法规，决定禁止速度最快的“三级电动自行车”在市内公共道路、公园及其他公共场所使用。新规将于 2029 年 12 月 1 日正式生效。对于首次违规者，执法部门不会处以罚款；第二次违规最高罚款 50 美元（IT之家注：现汇率约合 334 元人民币），此后每次违规最高可罚款 200 美元（现汇率约合 1,336 元人民币）。根据美国纽约州现行规定，三级电动自行车是指配备电动机、能够完全依靠电机驱动车辆，并且最高辅助速度不超过 25 英里 / 小时（约 40.2 公里 / 小时）的自行车。相比之下，二级电动自行车的电机在车速达到 20 英里 ",
+      "published": "2026-12-05T05:31:27+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "特朗普宣布：美国常驻联合国代表将出任白宫新闻秘书",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743273.shtml",
+      "summary": "中新网12月5日电 据美联社、《华盛顿邮报》等美媒报道，美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+      "published": "2026-12-05T05:28:43+00:00",
+      "source": "中国新闻网",
+      "category": "时政"
+    },
+    {
+      "title": "英国多项社保线上服务逐步恢复 网络攻击事件仍在排查",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743229.shtml",
+      "summary": "中新网伦敦12月5日电 (记者 欧阳开宇)英国就业与养老金部(DWP)此前遭遇网络攻击，部分线上系统被迫下线。时隔一周后，该国国家养老金、子女抚养费线上服务于4日恢复运行，养老金抵免线上申请通道同步重启。此前两日，通用福利金线上平台已先行恢复。",
+      "published": "2026-12-05T05:25:49+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "published": "2026-12-05T05:25:10+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "The Papers: 'Irresponsible' not to pursue EU ties and King's 'Machina Carta' to curb AI",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vg7kpnzl3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A mix of stories make up Saturday's papers.",
+      "published": "2026-12-05T05:18:05+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "飞傲 BTR19 便携蓝牙解码耳机功率放大器发售：高通 QCC5181 芯片 + 双 ES9027SPRO DAC，1999 元",
+      "link": "https://www.ithome.com/1/037/384.htm",
+      "summary": "IT之家 12 月 5 日消息，飞傲现已在京东上架 BTR19 便携蓝牙解码耳机功率放大器，该产品采用高通 QCC5181 蓝牙芯片，提供 500mW 单端输出与 1600mW 平衡输出，定价为 1999 元。该机整体尺寸为 51.4 x 93.3 x 18.3mm，机身采用铝合金材质，搭配玻纤后盖，线条硬朗。正面设有 1.28 英寸圆形触摸屏与实体旋钮、拨动开关及音频接口，内置高强度磁铁并附带磁吸皮套，同时具备重力感应传感器以支持屏幕自动旋转。该机搭载高通 QCC5181 蓝牙芯片与双核 DSP SPV5068，支持 LDAC、aptX Lossless、LC3、LHDC V5 等蓝牙编码及",
+      "published": "2026-12-05T05:11:33+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "Mayor Luke Campbell quits Reform UK",
+      "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+      "summary": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
+      "published": "2026-12-05T05:10:55+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "海口⇌马来西亚新山航线加密至每周四班",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743240.shtml",
+      "summary": "中新网海口12月5日电 (蔡莲珠 林杉)12月4日，由九元航空运营的海口#8652;新山航线正式开通。至此，海口美兰国际机场(简称美兰机场)海口#8652;新山航线加密至每周4班。本次航线加密后，可为两地人员流动、文旅融合与经贸合作提供更多航班选择，进一步织密海南自贸港通往东盟国家的航线网络。",
+      "published": "2026-12-05T05:01:42+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "2026年EP电力展：电力装备折射我国能源转型新成就",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743236.shtml",
+      "summary": "中新网上海12月5日电 由中国电力企业联合会主办的第33届中国国际电力设备及技术展览会(以下简称“EP电力展”)12月3日至5日在上海新国际博览中心举办。",
+      "published": "2026-12-05T04:37:06+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "特朗普宣布美国常驻联合国代表出任白宫新闻秘书",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743257.shtml",
+      "summary": "美国总统特朗普4日宣布，美国常驻联合国代表迈克尔·华尔兹将出任白宫新闻秘书。",
+      "published": "2026-12-05T04:33:02+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "工业和信息化部发布汽车创新技术准入管理办法",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743256.shtml",
+      "summary": "记者从工业和信息化部获悉，《道路机动车辆生产企业及产品应用新技术、新工艺、新材料准入管理办法(试行)》正式发布，为采用创新技术的汽车产品明确了进入市场的条件和程序。",
+      "published": "2026-12-05T04:30:54+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "EA 确认《钢铁侠》实体版包含光盘，游戏内不含微交易",
+      "link": "https://www.ithome.com/1/037/382.htm",
+      "summary": "IT之家 12 月 5 日消息，EA 确认，《钢铁侠》将推出实体光盘版，游戏发售后也不会包含任何微交易。昨天（4 日），EA 与 Motive Studios 公布了《钢铁侠》的首支预告片，展示了钢铁侠标志性的飞行与战斗玩法。EA 还借此公布了发售计划：经过多年等待，《钢铁侠》终于确定将于明年推出，不过发售时间目前只有笼统的“2027 年”。EA 也向 IGN 确认，游戏发售时将同步提供实体版，供玩家购买，盒子里装的确实是一张实体光盘。EA 与 Motive 还计划于一个多月后的 2027 年 1 月 20 日举办《钢铁侠》Direct 直面会，并通过 YouTube 和 Disney+ 同步",
+      "published": "2026-12-05T04:26:58+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "【IT之家开箱】华为鸿蒙一亿感恩有礼实体纪念章图赏：铜材质打造、426 克重量，纪念 HarmonyOS 里程碑时刻",
+      "link": "https://www.ithome.com/1/037/381.htm",
+      "summary": "IT之家 12 月 5 日消息，华为今天开启华为鸿蒙一亿感恩有礼实体纪念章领取活动，目前IT之家已收到了这款纪念徽章，接下来就给大家带来图赏。该纪念章外盒厚实，具有一定质感，正面为华为烫金 Logo，背面印有制造信息，其生产商为深圳国宝造币有限公司，盒子尺寸为 155x149x30mm。打开盒子后即可看到纪念章本体，其采用铜材质打造，整体做工精致，正面印有“鸿蒙生态里程碑壹亿用户纪念”字样。纪念章背面印有“星河璀璨 因你闪耀 万象新生 与你同行”字样，下方为华为 Logo。IT之家实测重量 426g。以上，就是鸿蒙一亿感恩有礼实体纪念章图赏内容，本次实体纪念章领取活动中报名成功的用户可以在 1",
+      "published": "2026-12-05T04:24:59+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "《2026年雄安新区人才需求目录》今天发布",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743247.shtml",
+      "summary": "中新网12月5日电 据人社部网站消息，12月5日，《2026年雄安新区人才需求目录》在第十七届河北省高层次人才引进交流大会上正式发布。",
+      "published": "2026-12-05T04:15:35+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "《GTA 6》开发档案入藏法国国家图书馆",
+      "link": "https://www.ithome.com/1/037/380.htm",
+      "summary": "IT之家 12 月 5 日消息，《巴黎圣母院》作者维克多 · 雨果、荒诞派作家阿尔贝 · 加缪和《GTA 6》开发商 Rockstar，原本看起来毫无关联。而在 R 星向法国国家图书馆捐赠一批此前从未公开的《GTA 6》开发档案后，三者有了交集。据法国《巴黎人报》报道，R 星捐赠了一块存有《GTA 6》开发档案的硬盘，内容包括工作室内部文件、草图以及记录游戏创作过程的其他资料，均是此前从未对外公开的内容。当地时间 3 日，双方在巴黎举行正式移交活动。这批数字资料将于 2027 年初起，仅向研究人员开放。主办方称，这份数字档案将让研究人员得以完整梳理 Rockstar 的开发流程，从项目开始到最",
+      "published": "2026-12-05T04:14:07+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "加密货币全线暴跌！比特币创 3 年来最低价格，超 53 万人最近 24 小时爆仓",
+      "link": "https://www.ithome.com/1/037/379.htm",
+      "summary": "IT之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称比特币价格盘中跌破 42,000 美元（IT之家注：现汇率约合 28.1 万元人民币），创下过去 3 年以来的最低价格，市场抛售进一步加剧，报约 43,779.9 美元（现汇率约合 29.2 万元人民币），单日跌幅接近 20%，年内累计跌幅约 50%。彭博社指出导致本次恐慌性抛售的主要原因，是市场担忧量子计算可能威胁现有加密技术。Glassnode 数据显示，约 720 万枚比特币存放在公钥已暴露于区块链的地址中，占流通总量近三分之一；理论上，足够强大的量子计算机或可通过公钥推算私钥，进而转移相关资产。除了比特币外，",
+      "published": "2026-12-05T04:05:55+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "published": "2026-12-05T03:57:42+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+      "published": "2026-12-05T03:49:54+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "published": "2026-12-05T03:48:08+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "最高 250 次充放电：你补的维生素 B12，竟成为锌空气电池的“加速器”",
+      "link": "https://www.ithome.com/1/037/377.htm",
+      "summary": "IT之家 12 月 5 日消息，西班牙科尔多瓦大学上月（2026 年 11 月）发布博文，其研究团队成功研发可充电锌空气电池原型，以维生素 B12 作为催化剂，成功实现最高 250 次充放电循环，为更安全、轻便且可持续的储能技术提供了新思路。维生素 B12（又称钴胺素）是一种水溶性 B 族维生素，也是人体制造红细胞、维持神经系统正常运作和合成 DNA 不可缺少的营养素。它因分子中心含钴元素而得名，人体无法自行合成，必须通过食物或补充剂摄取。在实现方式上，研究人员将维生素 B12 共价固定在单壁碳纳米管上，制成一种双功能空气电极催化剂。它既能加速锌空气电池放电时的氧还原反应，也能促进充电时的析氧",
+      "published": "2026-12-05T03:46:46+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "published": "2026-12-05T03:44:06+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "11月中国大宗商品价格指数同比上涨15.5%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743212.shtml",
+      "summary": "中新社北京12月5日电 (记者 阮煜琳)中国物流与采购联合会5日发布的数据显示，11月份，中国大宗商品价格指数为131.9点，环比下降3.7%，同比上涨15.5%。",
+      "published": "2026-12-05T03:43:19+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "中国新型CR450动车组完成设计定型",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml",
+      "summary": "视频：CR450动车组完成设计定型来源：中国新闻网",
+      "published": "2026-12-05T03:36:31+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "甘肃亮出风光家底 明确延链强链",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml",
+      "summary": "中新网兰州12月5日电 (刘薛梅)甘肃的家底厚，风能、太阳能技术可开发量分别达4.7亿千瓦、13.86亿千瓦，规模均居全国前列，“十五五”开局，大力发展新能源及新能源装备制造产业不仅是能源绿色转型的重要支撑，更是甘肃培育壮大新质生产力的主攻方向。",
+      "published": "2026-12-05T03:34:23+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml",
+      "summary": "12月3日，河北金融学院、启牛学堂集团校企合作交流会暨校企合作签约仪式在河北保定举行。双方围绕深化产教融合和数智赋能、创新人才培养模式、拓展校企合作领域等方面进行深入交流，并签署校企合作备忘录，共同推动教育资源与产业资源优势互补，促进人才培养与行业需求有效衔接。",
+      "published": "2026-12-05T03:33:53+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
+      "summary": "中新网12月5日电 综合日媒报道，随着高市政府日前推动强化防卫力量，防卫预算大幅增长及其资金来源引发日本政界和社会争议。",
+      "published": "2026-12-05T03:30:43+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml",
+      "summary": "中新网12月5日电 据美联社消息以及美国司法部当地时间12月4日发布的公告，曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿因非法留存国防信息，被美国马里兰州联邦地区法院判处6个月监禁。",
+      "published": "2026-12-05T03:24:30+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "“最伟大游戏改编电影”：曝索尼 / 任天堂满意《塞尔达传说》真人电影",
+      "link": "https://www.ithome.com/1/037/376.htm",
+      "summary": "IT之家 12 月 5 日消息，在意大利索伦托举行的“电影专业日”活动，索尼和任天堂对《塞尔达传说》真人电影的表现感到满意。发行方 Eagle Pictures 向业界推介该片时，将这部作品形容为“史诗级”，并称其“可能是有史以来最伟大的游戏改编电影”。《塞尔达传说》真人电影由任天堂、Arad Productions 与索尼影业共同推进，索尼影业负责全球院线发行。据报道，任天堂与索尼方面对影片的最终呈现感到满意。影片正式定名为《塞尔达传说》，将基于任天堂经典动作冒险游戏系列的世界观、故事与创意进行原创改编，并非直接改编某一单款游戏。任天堂此前确认，影片将于 2027 年 4 月 30 日在全球",
+      "published": "2026-12-05T03:22:48+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "机构调查：英国建筑业指数回落 住宅建造大幅走弱",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743177.shtml",
+      "summary": "中新网伦敦12月5日电 (记者 欧阳开宇)标普全球4日公布一项采购经理人指数(PMI)调查显示，11月英国建筑业PMI降至43.0，低于10月的43.6，为今年6月以来最低。",
+      "published": "2026-12-05T03:14:42+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "路透社：英伟达 CEO 黄仁勋 12 月 10 日将再赴国会作证",
+      "link": "https://www.ithome.com/1/037/375.htm",
+      "summary": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文，报道称英伟达首席执行官黄仁勋将于 12 月 10 日出席美国众议院情报委员会举行的闭门听证会。这是他近期在国会山接受的第三次质询，外界关注其个人关系、公司治理，以及英伟达先进 AI 芯片出口等相关问题。IT之家此前报道，黄仁勋分别于美国当地时间 12 月 1 日、12 月 3 日参加听证会，接受美国众议院、参议院等问询。",
+      "published": "2026-12-05T03:07:03+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "卡普空内地首家官方直营周边旗舰店“上海卡普空中心”将于 12 月 14 日停止营业",
+      "link": "https://www.ithome.com/1/037/374.htm",
+      "summary": "IT之家 12 月 5 日消息，上海卡普空中心发文，宣布因门店运营安排调整，将于 12 月 14 日正式停止营业。公开信息显示，上海卡普空中心是卡普空（CAPCOM）在中国内地开设的首家官方直营周边旗舰店，也是其日本本土以外的第一家海外实体店铺。该店于 2023 年 6 月 28 日正式开业，坐落于上海市黄浦区南京西路 2-68 号新世界城 4 楼 B08。作为卡普空粉丝的线下圣地，该店主要售卖卡普空旗下众多经典游戏 IP 的正版官方周边，涵盖《怪物猎人》《生化危机》《逆转裁判》《街头霸王》《鬼泣》及《洛克人》等热门系列。",
+      "published": "2026-12-05T03:07:00+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "published": "2026-12-05T03:07:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "武汉升级算力券政策 年度补贴总额提至1亿元",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743181.shtml",
+      "summary": "中新网武汉12月5日电 (余哲 陈雅岚 熊欢)算力总规模达10460P，汇聚45家算力供给方；年度算力券补贴总额跃升至1亿元……在人工智能浪潮下，武汉正以“真金白银”与“硬核算力”筑牢数智发展基石。",
+      "published": "2026-12-05T03:05:39+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+      "summary": "中新社北京12月5日电 综合消息：乌克兰首都基辅当地时间4日遭弹道导弹和无人机袭击，造成至少2人死亡、12人受伤。欧盟、北约、乌克兰及五个欧洲国家的代表4日发表联合声明，呼吁俄罗斯尽快确定和平谈判的日期。",
+      "published": "2026-12-05T03:03:17+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "美军一架F-16战机在霍尔木兹海峡附近坠毁",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743201.shtml",
+      "summary": "中新社华盛顿12月4日电 多家美国媒体4日晚报道称，美军一架F-16战斗机当天在霍尔木兹海峡附近坠毁，飞行员已获救。美国总统特朗普随后向媒体证实了这一消息。",
+      "published": "2026-12-05T03:02:23+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "秦腔剧目《昭君行》亮相第十届巴黎中国戏曲节",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743189.shtml",
+      "summary": "中新网巴黎12月5日电 西安易俗社的秦腔剧目《昭君行》当地时间3日在法国吉美国立亚洲艺术博物馆剧场精彩上演。该剧作为第十届巴黎中国戏曲节的重要演出之一，为法国观众带来了一场具有鲜明中国西北地域特色的戏曲艺术盛宴。",
+      "published": "2026-12-05T03:01:47+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "台积电回应“对美投资追加 1000 亿美元”：未新增投资承诺",
+      "link": "https://www.ithome.com/1/037/373.htm",
+      "summary": "IT之家 12 月 5 日消息，路透社今天（12 月 5 日）发布博文，报道称台积电回应“对美投资追加 1,000 亿美元（IT之家注：现汇率约合 6,680.6 亿元人民币）”消息，表示目前官方公布的在美投资总额仍为 2,650 亿美元（现汇率约合 1.77 万亿元人民币），并未新增投资承诺。在台积电亚利桑那州厂区扩建暨第五期工程动土典礼上，美国总统特朗普表示新启动的南厂区，将让台积电在亚利桑那州的总投资达到 3,650 亿美元（现汇率约合 2.44 万亿元人民币），并称其为美国史上规模最大的工业投资案。台积电董事长兼总裁魏哲家在致词时提到，公司曾在今年 7 月宣布追加 1,000 亿美元（",
+      "published": "2026-12-05T02:55:52+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "“人生第一辆宝马”BMW Baby Racer 童车亮相：新世代设计加持，动力靠双腿蹬地",
+      "link": "https://www.ithome.com/1/037/371.htm",
+      "summary": "IT之家 12 月 5 日消息，宝马正逐步将 Neue Klasse 新世代设计语言应用于旗下更多车型，从 i3、iX3、iX4 到 2027 款 X5 SUV 均采用了这套设计，幼儿玩具车也不例外。今年圣诞及元旦期间的“假日购物季”中，宝马推出了新款 BMW Baby Racer 儿童骑乘车。这款迷你座驾面向 12 至 36 个月大的儿童，适用体重上限为 23kg。车辆没有踏板和电动机，只能靠孩子双腿蹬地前进。尽管如此，该车依旧配备了大尺寸方向盘、柔软坐垫，前后两端还可选装功能灯。BMW Baby Racer 最早于 2001 年问世，此后分别在 2009 年、2018 年和 2023 年迎",
+      "published": "2026-12-05T02:53:49+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "探厂鉴真章 透明铸品质——张涵予探厂直播解码“红星粮爽”的品质底气",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743193.shtml",
+      "summary": "光瓶酒赛道步入品质升级关键期，消费者对纯粮品质的诉求，正从“概念认证”转向“可感可验”。",
+      "published": "2026-12-05T02:42:28+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "11月份中国大宗商品价格指数同比上涨15.5%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743200.shtml",
+      "summary": "央视网消息：中国物流与采购联合会12月5日公布11月份中国大宗商品价格指数。从指数运行情况看，受中东局势缓和、美联储加息预期升温，以及部分产业进入传统淡季等影响，指数环比有所回落，但与去年同期相比，仍保持较大涨幅。",
+      "published": "2026-12-05T02:41:40+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "图解2026年11月中国仓储指数——指数重回扩张区间 需求回升行业向好",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743199.shtml",
+      "summary": "",
+      "published": "2026-12-05T02:38:28+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "link": "https://www.ithome.com/1/037/370.htm",
+      "summary": "IT之家 12 月 5 日消息，科技媒体 Windows Latest 昨日（12 月 4 日）发布博文，报道称在接受记者乔安娜 · 斯特恩（Joanna Stern）采访时，微软首席执行官萨蒂亚 · 纳德拉（Satya Nadella）表示已“氛围编程”（vibe-code）一款原生 Windows 11 应用程序。IT之家附上相关视频如下：在采访中，纳德拉表示自己没有编写任何代码，仅通过提示词让本地模型完成开发，可整合其 CRM、Outlook 邮件与待办清单，是他“梦想中的待办事项应用”。该应用会扫描过去 24 小时的邮件，提取他人等待其跟进的事项；演示中，它通过微软 Work IQ 扫",
+      "published": "2026-12-05T02:38:26+00:00",
+      "source": "IT之家",
+      "category": "AI"
+    },
+    {
+      "title": "“雄奇长城看河北”主题影像展在布鲁塞尔开展",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743179.shtml",
+      "summary": "中新网布鲁塞尔12月5日电 (记者 德永健)以总长两千余公里的河北省现存长城为主题，“美丽中国，雄奇长城看河北”主题影像展4日在布鲁塞尔开展，向比利时及欧洲民众展示河北长城的多元风貌。",
+      "published": "2026-12-05T02:09:30+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "2026年成英国有记录以来气候异常年份",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743169.shtml",
+      "summary": "中新网伦敦12月5日电 (记者 欧阳开宇)英国气象局与气象机构4日发布综合数据显示，2026年英国遭遇风暴、极端高温、大范围干旱、山林野火等多重极端天气轮番冲击，成为近现代英国气候最为异常的年份之一，年内整体气温大幅高于常年均值。",
+      "published": "2026-12-05T02:09:02+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "published": "2026-12-05T02:02:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "俄外交部：美国太空霸权图谋藏不住了",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
+      "summary": "中新网12月5日电 据俄罗斯国际文传电讯社等俄媒报道，当地时间12月4日，俄罗斯外交部发言人扎哈罗娃就美国领导层称美国正在太空测试武器发表评论，指责美国谋求太空霸权。",
+      "published": "2026-12-05T02:01:38+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "一架美F-16战机在霍尔木兹海峡附近坠毁 特朗普回应",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743174.shtml",
+      "summary": "中新网12月5日电 据路透社报道，当地时间12月4日，一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。",
+      "published": "2026-12-05T02:00:06+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "美国得州发生枪击事件致8人受伤 嫌疑人死亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743172.shtml",
+      "summary": "中新网12月5日电 据美国《休斯敦纪事报》等美媒当地时间12月4日报道，美国得克萨斯州蒙哥马利县当天发生枪击事件，共有8人受伤，其中包括4名警员，嫌疑人已死亡。",
+      "published": "2026-12-05T01:57:34+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "published": "2026-12-05T01:45:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "国际领先！CR450动车组完成设计定型",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+      "summary": "中新网12月5日电 据“中国铁路”微信公众号消息，近日，由中国国家铁路集团有限公司承担的国家“十四五”规划重大工程项目之一的CR450动车组经全面评审，圆满完成了设计定型。相关院士和专家组成的评审委员会一致认为CR450动车组顶层技术指标先进、技术体系完备、试验验证流程完整，整车性能和关键技术达到国际领先水平，标志着“CR450科技创新工程”取得决定性进展，我国在世界上率先构建起时速400公里高速列车技术体系。",
+      "published": "2026-12-05T01:34:11+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "published": "2026-12-05T01:32:28+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "published": "2026-12-05T01:29:08+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Trump uses Reagan forum speech to defend foreign policy record",
+      "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+      "summary": "“We can finish them off anytime we want, but we’re waiting for them. We’re trying to be nice,” Trump said about Iran.",
+      "published": "2026-12-05T01:27:28+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "前三季度科技活动获保险保障金额同比增63.9%",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743160.shtml",
+      "summary": "前三季度科技活动获保险保障金额同比增63.9%",
+      "published": "2026-12-05T01:03:09+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "中方敦促少数西方国家彻底取消单边强制措施",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743151.shtml",
+      "summary": "中新社联合国12月4日电 中国常驻联合国代表傅聪4日在纪念“反对单边强制措施国际日”联大会议上发言，敦促少数西方国家立即无条件彻底取消单边强制措施。",
+      "published": "2026-12-05T01:02:23+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+      "published": "2026-12-05T01:00:02+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "published": "2026-12-05T00:14:47+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "summary": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "published": "2026-12-05T00:11:33+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "summary": "Cheniere Energy and Roivant Sciences will join the S&amp;P 500 on Dec. 21.",
+      "published": "2026-12-04T23:38:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "published": "2026-12-04T23:30:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
+      "summary": "当地时间12月4日，央视记者获悉，据有关知情人士透露，当日一架F-16战斗机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。据悉，该飞行员当时正在这一水域附近执行任务，飞机随后坠毁。目前，美方仍在调查坠机原因。",
+      "published": "2026-12-04T23:28:04+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+      "published": "2026-12-04T23:08:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "published": "2026-12-04T23:07:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "published": "2026-12-04T23:01:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "published": "2026-12-04T23:00:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "种类繁多、功效不一 牙膏有了强制性国家标准",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-05/10743139.shtml",
+      "summary": "种类繁多、功效不一，消费者容易挑花眼",
+      "published": "2026-12-04T22:48:28+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems",
+      "link": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
+      "summary": "Anduril, Raft, and Snowflake will develop software prototypes to link the Space Force’s fragmented ground architecture.",
+      "published": "2026-12-04T22:36:52+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "英吉利海峡偷渡再酿悲剧 一名女童身亡",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743137.shtml",
+      "summary": "中新社伦敦12月4日电 (记者 欧阳开宇)当地时间12月4日，英吉利海峡发生一起偷渡险情并酿成致命悲剧，一名女童在小船跨海偷渡途中身亡。",
+      "published": "2026-12-04T22:35:33+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "拉加德将接任世界经济论坛主席",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743136.shtml",
+      "summary": "中新社柏林12月4日电 　世界经济论坛理事会当地时间4日一致投票决定，邀请现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。理事会提议，拉加德于2027年3月下半月开始履职，具体日期尚待确定，并须遵循欧洲央行相关程序。",
+      "published": "2026-12-04T22:34:31+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "英法领导人“通话记录”真伪难辨 俄方密集发声回应",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743135.shtml",
+      "summary": "中新社莫斯科12月4日电 (记者 田冰)针对网传英法领导人“通话记录”，俄罗斯外交部4日发表声明说，当天分别召见英国、法国驻俄大使，要求对方证实或否认通话记录内容的真实性。",
+      "published": "2026-12-04T22:33:37+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "美国11月非农就业减少6000人 失业率4.0%",
+      "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml",
+      "summary": "中新社华盛顿12月4日电 美国劳工部4日发布数据显示，美国11月非农就业环比减少6000人，失业率为4.0%。",
+      "published": "2026-12-04T22:32:47+00:00",
+      "source": "中国新闻网·国际",
+      "category": "时政"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "published": "2026-12-04T22:30:00+00:00",
+      "source": "MarketWatch",
+      "category": "金融"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "published": "2026-12-04T22:07:35+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "published": "2026-12-04T21:55:57+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "published": "2026-12-04T21:02:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Federal court allows Kennedy Center's main building to close for renovations",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+      "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+      "published": "2026-12-04T20:55:52+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
+      "link": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/",
+      "summary": "CEO Ed Mehr told Breaking Defense that the forthcoming Alabama facility will initially focus on producing components for the JASSM cruise missile, and that other defense platforms could follow. ",
+      "published": "2026-12-04T20:37:00+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
+      "link": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim",
+      "published": "2026-12-04T20:19:27+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "China tested a space-based interceptor: Report",
+      "link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+      "summary": "A Pentagon spokesperson confirmed the DoD is &#8220;aware&#8221; of a space weapons test by China, but would provide no other details. ",
+      "published": "2026-12-04T20:06:30+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Anthony Zurcher: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+      "published": "2026-12-04T20:03:12+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "Potential government shutdown could derail holiday travel",
+      "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "published": "2026-12-04T19:44:58+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+      "summary": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
+      "published": "2026-12-04T19:43:17+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "VCNO Kilby retires amid pending Skillman nomination in the Senate",
+      "link": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate/",
+      "summary": "Kilby has served as the vice chief of naval operations since January 2024. ",
+      "published": "2026-12-04T19:34:09+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+      "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+      "published": "2026-12-04T19:33:51+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "published": "2026-12-04T19:02:19+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "published": "2026-12-04T18:52:15+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "FBI cyber chief urges firms to prep for quantum-resistant encryption",
+      "link": "https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/",
+      "summary": "Leatherman said cyberattacks seem to have dipped after a crackdown on a group that breached the bureau earlier this year.",
+      "published": "2026-12-04T18:35:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+      "published": "2026-12-04T18:34:47+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "link": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T18:11:03+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+      "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+      "published": "2026-12-04T17:45:22+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+      "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
+      "published": "2026-12-04T17:42:40+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "link": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T17:21:24+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "The crime that saw 'Dexter' killer handed a life sentence",
+      "link": "https://www.bbc.co.uk/news/videos/cwx2ep92kmldo?at_medium=RSS&at_campaign=rss",
+      "summary": "Forensics student Benjamin Day has been jailed for more than 25 years for murdering a woman in a \"kill room\" based on TV drama Dexter.",
+      "published": "2026-12-04T16:57:58+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems",
+      "link": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+      "summary": "The Pentagon&#8217;s Defense Innovation Unit announced Project Hydra prototype awards to three software/AI firms: Anduril, DRS Raft and Snowflake, although the agency did not provide the value or duration of the contracts. ",
+      "published": "2026-12-04T16:42:29+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+      "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+      "published": "2026-12-04T16:21:45+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+      "link": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T16:16:12+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Remembering Oscar-winning actor Michael Caine",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+      "summary": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992 and 2010.",
+      "published": "2026-12-04T15:33:28+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+      "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
+      "published": "2026-12-04T15:32:43+00:00",
+      "source": "BBC News",
+      "category": "时政"
+    },
+    {
+      "title": "【中国游记】中式“量体裁衣”火了！外国人为啥爱来这里做衣服？",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743123.shtml",
+      "summary": "在全球知名旅游测评网站Tripadvisor(猫途鹰)发布的上海必玩榜上，一个名为“南外滩轻纺面料市场”的地方高居第二位，人气仅次于外滩，超93%的网友给这里打出满分评分。",
+      "published": "2026-12-04T15:31:08+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "从产地标签到“小时级”出海：义乌市场如何通联全球",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743118.shtml",
+      "summary": "中新网义乌12月4日电(陈文韬 董易鑫)在浙江义乌国际商贸城，选购一件毛绒玩具需要多久？",
+      "published": "2026-12-04T15:17:13+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+      "link": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T15:17:03+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+      "link": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+      "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。2026年12月4日，深圳全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产业双向",
+      "published": "2026-12-04T15:08:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
+      "link": "https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/",
+      "summary": "“This [project] kind of came together fast, and so we [have] got to work our way through the export process,” Tim Cahill, President of missiles and fire control at Lockheed Martin, told Breaking Defense. “We&#8217;ll be talking to your typical players” in different countries.",
+      "published": "2026-12-04T15:04:14+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
+      "link": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
+      "summary": "中新网珠海12月4日电 (记者 邓媛雯)珠海奕源半导体材料产业基地项目二期4日正式开工。该项目总投资约50亿元，规划建设年产50万片石英基板和40万片空白掩膜版的纵向一体化工厂，项目建成量产后，将形成规模化产供给能力，便于下游客户开展验证与批量导入，助力光刻材料产业配套体系完善。",
+      "published": "2026-12-04T14:41:53+00:00",
+      "source": "中国新闻网·财经",
+      "category": "金融"
+    },
+    {
+      "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "summary": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+      "published": "2026-12-04T14:25:02+00:00",
+      "source": "NPR News",
+      "category": "时政"
+    },
+    {
+      "title": "Going CAMPing: Air Force shares timeline for ‘low cost’ containerized missile program",
+      "link": "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program/",
+      "summary": "A service spokesperson also confirmed Anduril, Castelion and SNC have been awarded multi-million-dollar contracts.",
+      "published": "2026-12-04T14:11:42+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
+      "link": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T14:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of spac",
+      "published": "2026-12-04T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "link": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T13:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "published": "2026-12-04T13:00:00+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+      "link": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T12:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+      "link": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T11:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "AI Coding狂飙，离企业生产力还有多远？",
+      "link": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
+      "summary": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。”在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限制。但AI Coding是否已经像过去的软件行业一样，100%渗透到企业生产、制造和管理的各类场景中？“其实还没有。”在刘伟光看来，原因并不在于模",
+      "published": "2026-12-04T10:43:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "re:Invent 2026 世界开发者说 EP 03 | 海外技术专家看中国 AI：他们关注什么，又有哪些疑问？",
+      "link": "https://www.infoq.cn/video/iiYfFUQGbbC5XI5LEa2x?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T10:20:15+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Grafana 13.3 新增共享仪表板变量和 Notebooks 功能",
+      "link": "https://www.infoq.cn/article/D0Gdap8SePLfUIJshgRJ?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "StartLux-Decision 背后的后训练工程：RSI 实践｜AICon北京",
+      "link": "https://www.infoq.cn/article/k3hGq2X5wUd0hSqpXJIR?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the ",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "万人奔赴大会的InfoQ技术大会是如何策划的？",
+      "link": "https://www.infoq.cn/article/WHw8rB5veCS2EWjJO4d0?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T09:50:00+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
+      "link": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
+      "summary": "模型进入实验室的速度，正在追上它进入办公室的速度。&nbsp; &nbsp; 作者丨周蕾&nbsp; &nbsp; 编辑丨岑峰&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;",
+      "published": "2026-12-04T09:35:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "早咖啡 Day 4｜直击 re:Invent 2026，AI 正在重塑底层技术",
+      "link": "https://www.infoq.cn/article/JDTj4iFwxifPf4rLXsbG?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-04T09:30:07+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "2200MPa/2400MPa 小米超强钢获评“国际领先水平”",
+      "link": "https://www.leiphone.com/category/industrynews/ToowaQqwU6W8y2i3.html",
+      "summary": "12月4日，小米汽车宣布，在近期由中国汽车工程学会组织的专题科技成果评价中，2200MPa/2400MPa 小米超强钢与高韧性超强钢项目通过专家评审，项目技术成果被一致认定 “具有原创性，达到国际领先水平”，并获得《科技成果评价证书》。评价专家组由中国工程院院士干勇领衔，孙逢春、苑世剑院士等 11 位院士及行业专家组成。“我们的汽车、新能源汽车水平已经很高，现在材料研发也跟上了，2200MPa/2400MPa 都实现突破引领，这是令人鼓舞的事。” 干勇院士表示。2400MPa意味着在一平方厘米的面积上可承受约24吨的重量。在现代车身安全设计中，乘员舱是核心保护区，应用更高强度的材料可降低碰撞时",
+      "published": "2026-12-04T09:07:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
+      "link": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
+      "summary": "12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质量，自动保存在本地。即使云端改名或删除，本地文件也不受影响。目前，即梦桌面端已可通过官网下载，支持macOS与Windows系统。最近一段时间，即梦产品更新频繁，先后上线短剧工作室、动效工作室、营销工作室等功",
+      "published": "2026-12-04T08:47:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
+      "link": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
+      "summary": "2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量，杨士强、俞勇们则以学科带头人与学术布道者的身份……在人才与生态层面为这场浪潮蓄好了水位。这十年间，AI 从“下赢一盘棋”走到“看懂一张图”，从“说出一段话”走到“迈出一步、想出一个世界”，其间拥有狂热与幻灭的几次轮回，有寒冬与盛夏的交替。这条从感知到认知、从数字到物理、从模仿到理解的攀登之路上，每一处里程碑旁几乎都站着这批华人学者的身影，他们的青涩与成熟，每",
+      "published": "2026-12-04T08:45:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "MiniMax M4模型上架百度词元所",
+      "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+      "summary": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型。其在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。",
+      "published": "2026-12-04T07:57:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”",
+      "link": "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html",
+      "summary": "12月4日，全新一代大折叠华为Mate X8迎来首销。全渠道同步开售之后，线上平台迅速售罄，线下门店客流云集、购机队伍有序排起，市场热度远超预期。从预约阶段持续攀升的关注度，到首销当日集中释放的抢购热潮，华为Mate X8延续大折叠系列一贯强劲的市场号召力，以“眼前一亮，大不一样”的全方位焕新体验，回应消费者对“史上最强大折叠”的热切期待。这份高涨的市场反响，首先来自消费者对华为Mate X8外观设计的认可。新机推出青云锦、紫金锦、丹霞锦、苍穹黑、雪域白五款焕新配色，并对背板、摄像头模组、腰线进行全面重构，辨识度与高级感同步拉满，是华为大折叠史上外观升级幅度最大的一次。其中，紫金锦沉稳大气而不",
+      "published": "2026-12-04T07:49:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "2026稀土掘金JueJinXLab 年度大会观众报名开启",
+      "link": "https://www.leiphone.com/category/industrynews/7fKwYk54it56GKvV.html",
+      "summary": "聚焦「AI 带来的新生意」，2026JueJinXLab年度大会开放观众报名2026 年 12 月 26 日（周六）09:00–17:00，2026JueJinXLab年度大会将在深圳举行。本届大会由稀土掘金主办，以「AI 带来的新生意」为主题，通过主论坛、四个分论坛、现场开放麦和 AI 作品展区，探讨 AI 如何让过去成本过高的产品与服务成为可能，以及开发者和小团队如何找到第一批愿意付费的客户。大会已开放线下观众报名，活动免费，采用审核制。据主办方介绍，目前已超过几百人报名，报名者以 AI 深度使用者和 AI 行业从业者为主。上午主论坛：主题演讲与圆桌对谈月比特科技创始人、IDEA 研究院荣",
+      "published": "2026-12-04T07:43:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "亚马逊云科技年度技术合作伙伴奖揭晓，中美AI数据厂商OceanBase、Snowflake分获区域奖",
+      "link": "https://www.leiphone.com/category/industrynews/ZSSWtlt2l4WenC2M.html",
+      "summary": "近日，在拉斯维加斯举行的亚马逊云科技re:Invent 2026 大会上，OceanBase 获得亚马逊云科技大中华区年度技术合作伙伴奖。该奖项旨在表彰合作伙伴依托亚马逊云科技降低成本、提升业务敏捷性以及加快业务创新的落地成果与商业化表现。奖项由亚马逊云科技专家小组基于严格的标准和第三方调研机构Canalys对申报数据进行审计评选而出。该奖项是对OceanBase 在亚马逊云科技Marketplace 上的业务进展和全球客户增长的进一步肯定和认可。本届亚马逊云科技年度技术合作伙伴奖的六家得主中，有三家来自AI数据基础设施领域。MongoDB、Snowflake 和 OceanBase 分别获得",
+      "published": "2026-12-04T07:37:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "中国扫地机市场的「囚徒困境」：为什么越卖越不赚钱？",
+      "link": "https://www.leiphone.com/category/weiwu/5iy3ju1HJOwGAc5V.html",
+      "summary": "个体理性叠加起来，反而产生集体非理性。这是经典的「囚徒困境」。如今，这场博弈正发生在扫地机器人行业。扫地机已经是一个认知度非常高的清洁电器品类。IDC数据显示，2025年全球家用清洁机器人市场出货量达3272万台，同比增长20.1%，其中扫地机器人出货2412.4万台，增长17.1%。全球出货量前五，清一色是中国厂商的名字。但牌桌的另一边，却没有多少人真正赢得了这场竞争。就是这样一个如火如荼的品类，在自己的大本营中国市场，却呈现出截然不同的景象：头部上市公司增收不增利，部分企业国内业务陷入亏损，代理商连年亏损、关店离场。对每一个玩家来说，降价、压货、堆配置，都是眼前的理性选择；但当所有人同时这",
+      "published": "2026-12-04T07:19:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "link": "https://www.qbitai.com/2026/12/515018.html",
+      "summary": "",
+      "published": "2026-12-04T06:37:47+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "link": "https://www.qbitai.com/2026/12/514978.html",
+      "summary": "全组共用一个AI同事，超丝滑！",
+      "published": "2026-12-04T06:30:35+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "link": "https://www.qbitai.com/2026/12/514970.html",
+      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "published": "2026-12-04T06:29:50+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "link": "https://www.qbitai.com/2026/12/514935.html",
+      "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+      "published": "2026-12-04T06:24:02+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "超越eBay冲进前三，速卖通在欧盟关税下迎逆势增长",
+      "link": "https://www.leiphone.com/category/industrynews/x1jmgfwEAygIFZjs.html",
+      "summary": "欧盟税改之下，速卖通逆势拿下新的好成绩。&nbsp;据研究机构CBCommerce.eu最新发布的《2026欧洲跨境电商平台百强》报告显示，阿里旗下的跨境电商平台速卖通AliExpress超越eBay，冲进榜单前三。&nbsp;&nbsp;&nbsp;不仅如此，从单个国家来看速卖通表现更加稳定。据意大利电商研究机构Yocabe最新发布的《2026电商平台版图》显示：欧盟税改以来，多个跨境电商平台网站流量下滑明显，在这波集体遇冷下，速卖通仍以1800万次的月均访问量位列意大利电商平台第三，在西班牙位列第二、法国荷兰均进入前五，进一步巩固市场地位。&nbsp;值得注意的是，两份报告均将&quot;",
+      "published": "2026-12-04T06:23:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "link": "https://www.qbitai.com/2026/12/514932.html",
+      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+      "published": "2026-12-04T06:17:48+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "link": "https://www.qbitai.com/2026/12/514926.html",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "published": "2026-12-04T03:57:24+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
+      "link": "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html",
+      "summary": "2016 年的夏天，三百多人挤在一个会议厅里听 AI 方向的学者讲话。那一年，AlphaGo 刚刚击败李世石，整个行业都沉浸在“奇点要来了”的气氛里。中国工程院院士、鹏城实验室主任高文站上台，提醒在座各位，学术界和产业界之间，沟通平台太少了。他是大会主席，也是 GAIR 的发起人之一。那届大会，200 多位演讲者，话题横跨机器人、计算机视觉、语音识别、金融科技。边界很宽，野心很大。试图在学产之间架一座桥，这是第一届全球人工智能与机器人大会（GAIR）的底色。此后，大会没有停下脚步。2017 年，主题转向产业落地；2018 年，拆分成十几个垂直专场；2019 年，以人工智能四十周年为节点，把历史",
+      "published": "2026-12-04T03:30:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "link": "https://www.qbitai.com/2026/12/514914.html",
+      "summary": "许华哲创业最新交卷",
+      "published": "2026-12-04T03:23:36+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "2026广州车展：小米HAD新版本发布，小米澎程系列累计交付超6万台",
+      "link": "https://www.leiphone.com/category/industrynews/DGjJ7zcxRoG5AOf1.html",
+      "summary": "11月27日，第二十四届广州国际汽车展览会在广交会展馆拉开帷幕。小米汽车在D区17号馆 · 17202设展，并在发布会上正式发布小米辅助驾驶（Xiaomi HAD）最新版本，小米澎程N70以「智能可变大五座SUV」亮相，成为展台核心车型。自上市以来，小米澎程全系市场表现持续强劲，截至11月26日，累计交付已突破6万台。在刚刚过去的10月份，小米澎程全系延续热销态势：N70斩获增程车及中大型SUV销量冠军，N90荣获大型SUV销量冠军。小米汽车调研数据显示，小米澎程用户中50.3%此前开的是燃油车，家庭用户也占比达87.8%。N70：智能可变大五座SUVN70作为小米澎程系列的主力车型，共Pro",
+      "published": "2026-12-04T02:38:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "碳硅道统｜Getty诉Stability AI案复盘：当“术”的狂奔撞上“道”的滞后",
+      "link": "https://www.leiphone.com/category/industrynews/46v8mlUJh2xUU6JG.html",
+      "summary": "2025年11月4日英国高等法院就Getty Images诉Stability-AI知识产权纠纷作出一审判决（基于英国高等法院2025年11月一审判决）。Getty Images在审判阶段主动放弃训练与开发、输出侵权及数据库权利侵权等多项主张；法院驳回了Getty“模型权重构成版权法意义上侵权复制品”的二次侵权主张。商标层面，法院认定v1.x、v2.x部分特定生成实例构成有限、历史性商标侵权，但未能证明SD XL、v1.6在英国真实用户场景下产生同类侵权水印。截至2026-12-03，本案仍处于上诉阶段。Getty Images获得上诉许可，试图重新界定模型权重的法律属性；Stability-",
+      "published": "2026-12-04T02:20:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "published": "2026-12-04T02:13:48+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSeek发布AI风险管理政策；特斯拉叫停车载AI芯片项目",
+      "link": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html",
+      "summary": "要闻提示1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完2.DeepSeek发布AI系统性风险管理政策3.微信正式适配iPhone Duo！苹果折叠屏公摊大黑边消失4.MiniMax、月之暗面开始招聘具身智能人才5.安克创新回应3C证书暂停：系标识印刷问题，不涉电芯安全6.奈雪的茶创始人夫妇已申报缴纳个税：企业生产运营未受影响7.冲上热搜！苹果输入法被指输入“学校”会自动联想到贵阳某中学，客服回应8.特斯拉已叫停车载AI芯片项目：开发过程遇阻，马斯克放弃AI4.5芯片今日头条巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完当地时间12",
+      "published": "2026-12-04T02:12:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "碳硅道统案例库｜Air Canada案：自动化系统的规则失守与校验启示",
+      "link": "https://www.leiphone.com/category/industrynews/3URytRMcNPiXdWNF.html",
+      "summary": "一个聊天机器人，让航空公司赔了812加元，也赔上了信任。这是碳硅道统案例库首篇标杆复盘，我们用“道术错位”框架，拆解这起AI事故的深层逻辑。2022年11月，加拿大乘客杰克·莫法特的祖母离世，他需要安排丧亲出行，于是在加拿大航空官网咨询丧亲优惠票价，与网站内置聊天机器人展开交互。这款机器人是官网自动化客服渠道，负责政策答疑，但其内部考核指标、成本目标与底层技术细节并未对外公开。机器人告知莫法特，如果需要即刻出行，或是已经完成旅行，可以在机票签发日起90天之内提交丧亲优惠票价申请。但就在同个官网的政策页面，白纸黑字写明：旅行结束之后，不再受理丧亲票价的追溯申请。同一企业的官方渠道，输出了两套互相",
+      "published": "2026-12-04T02:11:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "碳硅道统｜Uber亚利桑那州自动驾驶致死案：当算法在生死边缘“犹豫”",
+      "link": "https://www.leiphone.com/category/industrynews/5xVeYD1DMCTrdIpn.html",
+      "summary": "2018年3月18日，美国亚利桑那州坦佩市。夜色中，一名推着自行车的行人横穿马路，被一台搭载Uber开发阶段自动驾驶系统的测试SUV撞击，行人当场死亡。依据NTSB调查报告记录：碰撞发生前5.6秒传感器已经探测到该行人，但系统始终未能将其准确识别为行人，也无法可靠预测行进轨迹；直至碰撞前约1.2秒，系统才判定碰撞迫近，而此时工况已经超出系统制动响应规格。同时系统在自动驾驶模式下被设计为禁止执行紧急制动与碰撞缓解动作，全部避险责任被移交车内安全员。这起悲剧的根源，并非某一个孤立算法bug，而是一套多层安全闸门连环崩塌的复合闸门失效。如果说Getty案是数字世界里规则定义的博弈，Uber事故则是物",
+      "published": "2026-12-04T02:03:00+00:00",
+      "source": "雷锋网",
+      "category": "AI"
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "link": "https://www.qbitai.com/2026/12/514888.html",
+      "summary": "让认知与“感知行动”高效协作",
+      "published": "2026-12-04T01:39:44+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "published": "2026-12-04T00:35:52+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "published": "2026-12-04T00:14:12+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "link": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+      "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+      "published": "2026-12-03T23:08:47+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "2026-12-03T22:22:38+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
+      "link": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
+      "summary": "Senators grilled Jensen Huang Thursday, asking why a Chinese businesswoman’s close access to him hadn’t raised alarms. He claimed officials never warned him she might have ties to Chinese intelligence.",
+      "published": "2026-12-03T22:06:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "link": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-03T21:47:44+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "link": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-03T21:42:25+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
+      "link": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products/",
+      "summary": "&#8220;Industry, my ask to you, is team with each other, come up with the collaborative solutions so that we can actually design, build, operate together and deploy it as fast as humanly possible to make sure it actually meets our training objectives,” Alex Miller said. ",
+      "published": "2026-12-03T21:21:25+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-03T19:59:55+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "published": "2026-12-03T19:52:11+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
+      "link": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges/",
+      "summary": "An official from ATEC said 150 companies have indicated they&#8217;d like to participate in the program, and thus far, the Army has completed around two dozen test actions and is gearing up to hold 93 more. ",
+      "published": "2026-12-03T19:21:43+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "link": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+      "summary": "点击查看原文>",
+      "published": "2026-12-03T18:34:15+00:00",
+      "source": "InfoQ中文",
+      "category": "AI"
+    },
+    {
+      "title": "Could Congress derail Trump’s plans for steam-powered catapults?",
+      "link": "https://breakingdefense.com/2026/12/could-congress-derail-trumps-plans-for-steam-powered-catapults/",
+      "summary": "Two key senators are pushing back on plans to abandon electromagnetic aircraft launch systems.",
+      "published": "2026-12-03T17:55:39+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "published": "2026-12-03T17:36:34+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "published": "2026-12-03T16:40:08+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "published": "2026-12-03T16:27:49+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+      "published": "2026-12-03T16:24:42+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+      "link": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+      "summary": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+      "published": "2026-12-03T16:03:07+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
+      "link": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
+      "summary": "&#8220;We&#8217;re using some very advanced tools now to speed our targeting,&#8221; said Maj. Gen. Christopher Norrie, Acting Commanding General, US Army Europe and Africa Command. ",
+      "published": "2026-12-03T15:55:01+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "published": "2026-12-03T15:17:42+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "published": "2026-12-03T14:20:33+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+      "link": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
+      "summary": "Under a &#8220;multimillion dollar contract,&#8221; Ursa will design and develop a mid-size solid rocket motor from scratch, the company&#8217;s president told Breaking Defense.",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "link": "https://www.qbitai.com/2026/12/514860.html",
+      "summary": "",
+      "published": "2026-12-03T13:41:53+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "link": "https://www.qbitai.com/2026/12/514845.html",
+      "summary": "奇点真的存在",
+      "published": "2026-12-03T13:39:44+00:00",
+      "source": "量子位",
+      "category": "AI"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths co",
+      "published": "2026-12-03T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Trump heads to Reagan: What to expect from the president, and the conference",
+      "link": "https://breakingdefense.com/2026/12/trump-heads-to-reagan-what-to-expect-from-the-president-and-the-conference/",
+      "summary": "Make sure you are prepped ahead of this weekend&#8217;s Reagan National Defense Forum.",
+      "published": "2026-12-03T13:00:00+00:00",
+      "source": "Breaking Defense",
+      "category": "军事"
+    },
+    {
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more",
+      "link": "https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/",
+      "summary": "",
+      "published": "2026-12-03T10:03:38+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "published": "2026-12-03T02:10:36+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "China’s recent space test adds to orbital weapon drumbeat",
+      "link": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
+      "summary": "The test comes a month after the U.S. disclosed the existence of its own orbital space weapons.",
+      "published": "2026-12-03T01:44:46+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "published": "2026-12-02T20:46:53+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "published": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "published": "2026-12-02T20:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "NSA urges faster shift to quantum-resistant encryption",
+      "link": "https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/",
+      "summary": "Adversaries are already collecting encrypted communications, the agency says, and warns that some equipment bought today may be impossible to secure later.",
+      "published": "2026-12-02T20:00:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "published": "2026-12-02T19:29:16+00:00",
+      "source": "TechCrunch AI",
+      "category": "AI"
+    },
+    {
+      "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+      "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
+      "summary": "Allegiant Air is adding Amazon Leo in-flight Wi-Fi, the last of the major U.S. carriers to pick an internet provider.",
+      "published": "2026-12-02T19:07:17+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "How renewables can work together for cheaper power",
+      "link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+      "published": "2026-12-02T17:01:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
+      "link": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+      "summary": "AI was used in recent penetrations of U.S., Canadian systems—and is being used by alliance defenders to find weaknesses in their own systems.",
+      "published": "2026-12-02T17:00:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+      "published": "2026-12-02T13:10:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+      "published": "2026-12-02T10:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Is the Defense Department really cutting 20% of its generals?",
+      "link": "https://www.defenseone.com/policy/2026/12/defense-department-really-cutting-20-its-generals/417493/",
+      "summary": "Neither Hegseth’s office nor the military services would say anything about meeting the secretary’s two-month-old mandate.",
+      "published": "2026-12-01T21:23:38+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Ukraine is finding workarounds for Starlink. Its NATO allies want their own",
+      "link": "https://www.defenseone.com/technology/2026/12/ukraine-starlink-allies-workaround/417490/",
+      "summary": "Elon Musk’s limits on key satellite communications has militaries scrambling for alternatives.",
+      "published": "2026-12-01T21:14:43+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Post-post-quantum encryption? Research suggests AI might break some 'unbreakable' algorithms",
+      "link": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
+      "summary": "The theoretical findings don’t threaten current systems, but experts say they underscore the need to be able to quickly change encryption schemes.",
+      "published": "2026-12-01T19:00:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+      "published": "2026-12-01T18:16:10+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+      "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+      "published": "2026-12-01T16:30:18+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published": "2026-12-01T16:30:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
+      "published": "2026-12-01T15:07:46+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+      "published": "2026-12-01T15:00:00+00:00",
+      "source": "MIT Technology Review",
+      "category": "AI"
+    },
+    {
+      "title": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
+      "link": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+      "summary": "If approved, the money will go to Hadrian Automation to build factories for defense production. The company recently received a major investment from Trump Jr.’s venture-capital firm.",
+      "published": "2026-11-30T21:30:25+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "published": "2026-11-30T20:58:36+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "published": "2026-11-30T08:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "published": "2026-11-29T13:00:01+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+      "published": "2026-11-27T22:00:57+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit",
+      "link": "https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit/",
+      "summary": "The M-346 jets configured for display team flying will be delivered to the Frecce Tricolori team between 2027 and 2028, Leonardo said in a statement.",
+      "published": "2026-11-27T11:32:10+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
+      "link": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
+      "summary": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
+      "published": "2026-11-26T18:27:43+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
+      "link": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
+      "summary": "Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
+      "published": "2026-11-25T22:26:56+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "Defense Business Brief: Building warships; Drones; Neighborhood watch; and more...",
+      "link": "https://www.defenseone.com/business/2026/11/defense-business-brief-building-warships-drones-neighborhood-watch-and-more/417441/",
+      "summary": "",
+      "published": "2026-11-25T15:00:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "US Air Force buys final KC-46 lot under Boeing’s original tanker deal",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
+      "summary": "The Pentagon announced a $2.82 billion Boeing contract for 15 more KC-46A Pegasus tankers, the final production lot under the program's original 2011 contract.",
+      "published": "2026-11-25T14:58:13+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "Program looks to build shipbuilding, defense manufacturing capability in Hawaii",
+      "link": "https://www.defenseone.com/business/2026/11/program-looks-build-shipbuilding-defense-manufacturing-capability-hawaii/417440/",
+      "summary": "One training initiative received a $7 million investment from DOD’s Industrial Base Analysis and Sustainment program.",
+      "published": "2026-11-24T22:58:06+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "CIA, ODNI unclassified intelligence system hacked",
+      "link": "https://www.defenseone.com/threats/2026/11/cia-odni-unclassified-intelligence-system-hacked/417445/",
+      "summary": "A person familiar with the matter confirmed the breach, while a second said the disruption was resolved and did not affect classified systems.",
+      "published": "2026-11-24T22:46:00+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Retail turnarounds are taking hold just in time for the holiday season",
+      "link": "https://www.cnbc.com/2026/11/24/retail-turnarounds-holiday-season.html",
+      "summary": "Retail earnings reports on Tuesday pointed to a mix of factors behind the strong results, including a resilient consumer and stronger execution.",
+      "published": "2026-11-24T19:26:39+00:00",
+      "source": "CNBC Markets",
+      "category": "金融"
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "published": "2026-11-24T13:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "Searching for distant planets with Astra",
+      "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "published": "2026-11-24T11:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "published": "2026-11-24T00:00:00+00:00",
+      "source": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "title": "White House sets limits on contractors' contacts with Congress",
+      "link": "https://www.defenseone.com/policy/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417411/",
+      "summary": "Companies must report congressional requests and withhold what the administration deems privileged, or risk losing their contracts.",
+      "published": "2026-11-23T17:36:44+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Trump’s contractor gag order is an affront to Congressional oversight",
+      "link": "https://www.defenseone.com/ideas/2026/11/trumps-contractor-order-affront-congress-oversight/417410/",
+      "summary": "Contractors will bear the brunt of the White House’s political gamesmanship, but the public will be harmed as well.",
+      "published": "2026-11-23T16:04:47+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Canada joins NATO innovation fund, promises ‘business as usual’ with US",
+      "link": "https://www.defenseone.com/policy/2026/11/canada-joins-nato-innovation-fund-promises-business-usual-us/417391/",
+      "summary": "But the investment is a pointed reaction to the Trump administration’s dwindling cooperation with its northern ally.",
+      "published": "2026-11-21T23:16:41+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "The military lacks an ‘overarching plan’ to improve munition stockpiles—partly because it’s no one’s job",
+      "link": "https://www.defenseone.com/threats/2026/11/military-lacks-munitions-plan/417390/",
+      "summary": "Pentagon officials largely concurred with GAO’s recommendations.",
+      "published": "2026-11-21T01:18:33+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "Europeans, with Ukraine’s help, brace for more Russian attacks",
+      "link": "https://www.defenseone.com/threats/2026/11/europeans-ukraines-help-brace-more-russian-attacks/417389/",
+      "summary": "Meanwhile, Trump greets Putin as “my friend” and downplays Russian missiles in Poland.",
+      "published": "2026-11-21T00:58:14+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "New guide lays out how Army installations can coordinate with local agencies before disaster strikes",
+      "link": "https://www.defenseone.com/threats/2026/11/new-guide-lays-out-how-army-installations-can-coordinate-local-agencies-disaster-strikes/417377/",
+      "summary": "The handbook was released after the Army’s second Defense Critical Infrastructure summit.",
+      "published": "2026-11-20T19:42:56+00:00",
+      "source": "Defense One",
+      "category": "军事"
+    },
+    {
+      "title": "US missile shortages create a range problem, report shows",
+      "link": "https://www.defensenews.com/air/2026/11/19/us-missile-shortages-create-a-range-problem-report-shows/",
+      "summary": "A new CSIS report warns that the Iran war has strained US missile stockpiles, raising concerns about America's readiness for a potential conflict with China.",
+      "published": "2026-11-19T21:23:13+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "F-35C completes first launch and recovery trials on a Ford-class carrier",
+      "link": "https://www.defensenews.com/air/2026/11/19/f-35c-completes-first-launch-and-recovery-trials-on-a-ford-class-carrier/",
+      "summary": "Two Navy F-35C Lightning II fighters have completed the jet’s first round of launch and recovery testing aboard the future USS John F. Kennedy.",
+      "published": "2026-11-19T17:38:00+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "First permanently assigned F-15EXs touch down at Kadena Air Base",
+      "link": "https://www.defensenews.com/air/2026/11/16/first-permanently-assigned-f-15exs-touch-down-at-kadena-air-base/",
+      "summary": "Kadena Air Base received their first permanently assigned F-15EX Eagle IIs, becoming the first installation abroad and second Air Force location to field the jet.",
+      "published": "2026-11-16T23:23:56+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "Italy backs rapid German membership path into GCAP fighter program",
+      "link": "https://www.defensenews.com/global/europe/2026/11/16/italy-backs-rapid-german-membership-path-into-gcap-fighter-program/",
+      "summary": "Italy has strongly denied a press report suggesting it opposes granting Germany partner status on the GCAP fighter program, claiming instead it fully backs German membership.",
+      "published": "2026-11-16T14:37:54+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "US Air Force adopts new Force Design focusing on sensors and autonomy",
+      "link": "https://www.defensenews.com/air/2026/11/13/us-air-force-adopts-new-force-design-focusing-on-sensors-and-autonomy/",
+      "summary": "The Air Force's new Force Design 2026 outlines a shift toward artificial intelligence, autonomy and integrated sensors to counter emerging threats.",
+      "published": "2026-11-13T18:43:45+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "Britain says its bases are safe after US refueling planes evacuated",
+      "link": "https://www.defensenews.com/global/europe/2026/11/10/britain-says-its-bases-are-safe-after-us-refueling-planes-evacuated/",
+      "summary": "Commercially available flight tracking data showed at least 10 Boeing KC-135R Stratotanker refueling planes left the Royal Air Force base in Mildenhall, eastern England, on Monday.",
+      "published": "2026-11-10T14:11:56+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "Russia is giving its drones bigger antennas to beat Ukrainian jamming",
+      "link": "https://www.defensenews.com/global/europe/2026/11/02/russia-is-giving-its-drones-bigger-antennas-to-beat-ukrainian-jamming/",
+      "summary": "Kyiv now needs roughly twice as many jammers to stop each upgraded Shahed, intel officials and experts said.",
+      "published": "2026-11-02T18:00:00+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    },
+    {
+      "title": "US Air Force awards Lockheed Martin $694M hypersonic missile production contract",
+      "link": "https://www.defensenews.com/industry/techwatch/2026/10/27/us-air-force-awards-lockheed-martin-694m-hypersonic-missile-production-contract/",
+      "summary": "The Air Force granted Lockheed Martin a $694 million contract in late September for the production and fielding of the AGM-183A Air-Launched Rapid Response Weapon, or ARRW.",
+      "published": "2026-10-27T19:53:42+00:00",
+      "source": "Defense News",
+      "category": "军事"
+    }
+  ]
+}
