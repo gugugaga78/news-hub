@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>统计学 · 统计指数（一）：综合指数的编制 · 2026-12-08</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">统计学</span>统计指数（一）：综合指数的编制</h1>
+<div class="meta">第 <b>14</b> 周 · 周二 · 2026-12-08 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：物价涨了 5%，但你可能感觉涨了 15%——因为「涨多少」取决于用哪组商品、哪个权重。指数就是把这件事标准化的工具。</div><h2>本节要掌握什么</h2><ul><li>指数：反映不能直接加总的复杂现象总变动的相对数</li><li>个体指数 vs 总指数；数量指标指数 vs 质量指标指数</li><li>拉氏指数（L）：权数固定在基期，侧重「基期消费结构的成本变化」</li><li>帕氏指数（P）：权数固定在报告期，侧重「当期消费结构的成本变化」</li><li>同度量因素：把不能相加的东西变成能相加（价格×销量=销售额）</li></ul><div class="formula">拉氏物量指数：K_q = Σp₀q₁ / Σp₀q₀</div><div class="formula">帕氏物价指数：K_p = Σp₁q₁ / Σp₀q₁</div><div class="formula">拉氏物价指数：K_p = Σp₁q₀ / Σp₀q₀</div><h2>推导 / 解题路径</h2><ol><li>① 判断是数量指标（产量、销量）还是质量指标（价格、成本）</li><li>② 拉氏：权数用基期（p₀ 或 q₀）；帕氏：权数用报告期</li><li>③ 编制数量指数时，同度量因素固定价格；编制质量指数时固定数量</li><li>④ 算完检查：分子分母的经济含义是否说得通</li></ol><div class="example">📝 <b>例题</b><br>三种商品基期价格 p₀ 与销量 q₀、报告期 p₁ 与 q₁ 已知。拉氏物价指数 = Σp₁q₀/Σp₀q₀——用基期销量加权，问「按原来的消费结构，现在买东西要多花多少」。帕氏则用报告期销量加权。</div><div class="warn">⚠️ 拉氏指数倾向于高估物价上涨（因为没考虑消费者会转向便宜替代品），帕氏倾向于低估。这是指数编制固有的偏差，不是算错。</div><div class="tip">💡 记住「拉基帕报」四个字：拉氏权数在基期，帕氏权数在报告期。这一条能解决 90% 的指数计算题。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · 帕氏物价指数的权数是？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 那是拉氏物价指数。">基期数量 q₀</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。帕氏公式 K_p=Σp₁q₁/Σp₀q₁，分母和分子都用报告期数量加权。">报告期数量 q₁</button><button onclick="check(this)" data-ok="0" data-fb="❌ 价格是研究对象不是权数。">基期价格 p₀</button><button onclick="check(this)" data-ok="0" data-fb="❌ 同上。">报告期价格 p₁</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 编制数量指标指数时，同度量因素应固定在？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。研究数量变动时把价格固定在基期，才能单独反映数量变化。">基期质量指标</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那会把价格变动混进来。">报告期质量指标</button><button onclick="check(this)" data-ok="0" data-fb="❌ 数量是研究对象。">报告期数量指标</button><button onclick="check(this)" data-ok="0" data-fb="❌ 固定在哪一期会得出不同指数，不能随意。">任意期均可</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第5章 §1-2 p141-165<br>
+<b>下一节预告</b>：S09 统计指数（二）：指数体系与因素分析<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>
