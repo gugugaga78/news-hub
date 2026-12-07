@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02 07:00",
-  "total": 199,
+  "last_updated": "2026-12-08 07:00",
+  "total": 200,
   "resources": [
     {
       "title": "fighting41love/funNLP",
@@ -456,6 +456,14 @@
         "提示词",
         "工具"
       ]
+    },
+    {
+      "title": "hheydarian/Gitab",
+      "link": "https://github.com/hheydarian/Gitab",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 58,
+      "summary": "A curated hub for Persian translations of classic software engineering and AI books."
     },
     {
       "title": "ad3002/masters-course-2025-vibe-coding",
