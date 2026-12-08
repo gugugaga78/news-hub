@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08 07:00",
-  "total": 200,
+  "last_updated": "2026-12-09 07:00",
+  "total": 201,
   "resources": [
     {
       "title": "fighting41love/funNLP",
@@ -486,6 +486,14 @@
         "工具",
         "工作流"
       ]
+    },
+    {
+      "title": "aanio-org/masters-course-vibe-coding",
+      "link": "https://github.com/aanio-org/masters-course-vibe-coding",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 56,
+      "summary": "Open university course on AI-native software engineering and shipping (AI Talent Hub / aanio.org)"
     },
     {
       "title": "08820048/-LLM-Prompt-Engineering-Google",
