@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财务管理 · 资本成本：个别、综合与边际 · 2026-12-09</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">财务管理</span>资本成本：个别、综合与边际</h1>
+<div class="meta">第 <b>14</b> 周 · 周三 · 2026-12-09 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：资本成本是「用钱的价钱」，也是投资决策的及格线——项目收益率必须高于资本成本才值得做。三个层次：单项、加权平均、新增一元钱的边际成本。</div><h2>本节要掌握什么</h2><ul><li>资本成本 = 用资费用 / 净筹资额，是投资者要求报酬率的企业视角</li><li>个别资本成本：债务（税后）、优先股、普通股、留存收益</li><li>综合资本成本 WACC = Σ 各类资本成本 × 其权重（权重按市场价值最准）</li><li>边际资本成本：新增筹资部分的成本，用于「追加投资」决策</li><li>WACC 是项目取舍的折现率下限（同风险项目）</li></ul><div class="formula">WACC = Σ Wᵢ × Kᵢ</div><div class="formula">普通股成本（股利增长模型）：K = D₁/P₀ + g</div><div class="formula">债务成本：K_d = i × (1 − T)</div><div class="formula">留存收益成本 ≈ 普通股成本（但不含发行费用）</div><h2>推导 / 解题路径</h2><ol><li>① 分别算各类资本的成本（债务记得乘 (1−T)）</li><li>② 确定权重：题目一般给账面价值，但市场价值更准</li><li>③ 加权求和得 WACC</li><li>④ 项目 IRR &gt; WACC 才接受</li></ol><div class="example">📝 <b>例题</b><br>某公司债务 400 万（成本 6%）、股权 600 万（成本 12%）。WACC = 0.4×6% + 0.6×12% = 2.4% + 7.2% = 9.6%。若有个项目 IRR 只有 8%，虽然高于债务成本 6%，但仍应拒绝——因为它没跑赢整体资本成本。</div><div class="warn">⚠️ 判断项目不能只看「比借款利率高」。要用 WACC 作门槛，因为项目资金来自整个资本池，不只是债。这是最常错的判断。</div><div class="tip">💡 WACC 就是「及格线」。所有投资决策题，第一步先算 WACC，后面全用它当折现率。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · 债务占比 40%、成本 5%；股权占比 60%、成本 15%。WACC=？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。0.4×5% + 0.6×15% = 2% + 9% = 11%。">11%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是简单算术平均 (5+15)/2，忽略了权重。">10%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 权重配反了。">9%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是成本相加。">20%</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 某项目 IRR=8%，公司 WACC=10%，债务成本=5%。应该？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 典型错误。门槛是 WACC 不是债务成本。">接受，因为 8%&gt;5%</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。项目收益跑不赢整体资本成本，做了就是毁价值。">拒绝，因为 8%&lt;10%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 股东的钱也有成本。">接受，只要能覆盖利息就行</button><button onclick="check(this)" data-ok="0" data-fb="❌ 有 WACC 就能判断。">无法判断</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第6章 §2 p102-111<br>
+<b>下一节预告</b>：F09 杠杆原理（第6章§3）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>
