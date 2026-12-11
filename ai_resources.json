@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-09 07:00",
-  "total": 201,
+  "last_updated": "2026-12-12 07:00",
+  "total": 203,
   "resources": [
     {
       "title": "fighting41love/funNLP",
@@ -494,6 +494,22 @@
       "type": "仓库",
       "stars": 56,
       "summary": "Open university course on AI-native software engineering and shipping (AI Talent Hub / aanio.org)"
+    },
+    {
+      "title": "Hazrat-Ali9/TypeScript-With-AI",
+      "link": "https://github.com/Hazrat-Ali9/TypeScript-With-AI",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 54,
+      "summary": "🦧 TypeScript 🐱 With 🐯 AI 🐵 is 🦥 a 🐸 comprehensive 🐳 engineering 🐿 knowledge 🦨 hub 🐏 exploring 🦬 how 🦆 TypeScript 🦖 can 🌺 be 🌼 used 🪲 to 🐞 design  🐍 de"
+    },
+    {
+      "title": "Hazrat-Ali9/AI-Powered-Full-Stack-Project",
+      "link": "https://github.com/Hazrat-Ali9/AI-Powered-Full-Stack-Project",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 54,
+      "summary": "🏖 AI 🏜 Powered 🏟 Full 🏘 Stack 🕌 Project 🏬 is 🏯 a 🏦 software 🎪 engineering 🏥 knowledge 🧱 hub 🏚 focused ⛺ on 🏢 designing 🪵developing 🚟 intelligent 🚠 sca"
     },
     {
       "title": "08820048/-LLM-Prompt-Engineering-Google",
