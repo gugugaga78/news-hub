@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI基础与理论 · Agent 的自我进化：从经验中变强 · 2026-12-17</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">AI基础与理论</span>Agent 的自我进化：从经验中变强</h1>
+<div class="meta">第 <b>15</b> 周 · 周四 · 2026-12-17 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：模型参数不能天天改，但 Agent 可以通过「记住经验、改自己的提示词、沉淀技能」变强。这是不重训模型也能持续提升的路径。</div><h2>本节要掌握什么</h2><ul><li>进化的三个层次：改上下文（记忆）→ 改提示/技能（不重训）→ 改参数（重训/微调）</li><li>经验沉淀：把成功案例写成可复用的「技能文件」</li><li>自我反思：失败后分析原因并写入下次的约束</li><li>技能库：能力按需加载（渐进式披露），避免上下文爆炸</li><li>风险：错误经验被固化、技能库膨胀失控、自我修改引入回归</li></ul><div class="formula">进化循环：执行 → 评估 → 归因（哪一步错）→ 沉淀（写进记忆/技能）→ 下次复用</div><h2>推导 / 解题路径</h2><ol><li>① 记录每次任务的轨迹（做了什么、结果如何）</li><li>② 定期复盘：成功模式是什么、失败模式是什么</li><li>③ 把稳定模式写成技能文件（含触发条件和使用步骤）</li><li>④ 加了新技能必须跑回归测试，防功能倒退</li></ol><div class="example">📝 <b>例题</b><br>Hermes 的 skills 目录就是技能库：每次解决一个新类型的问题，就把方法沉淀成一个 SKILL.md，下次遇到同类问题直接加载。这就是「不改参数也能进化」的实例。</div><div class="warn">⚠️ 自我进化最大风险是「把错误经验当规律固化」。必须有人审或强评估把关，否则会越学越偏。</div><div class="tip">💡 判断一个 Agent 系统是否真的会进化：看它的技能库/记忆是否在增长且被复用。只涨不用的，是日志不是进化。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · 不重训模型也能让 Agent 变强的方式是？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 无关。">提高 API 调用频率</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。这是「上下文/技能层进化」，成本最低见效最快。">沉淀记忆与技能，按需加载复用</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是换引擎不是进化。">换更大的模型</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那需要重训。">增加训练数据</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 自我进化的主要风险是？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 通常是快得失控。">速度太慢</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。必须有评估与审查机制，否则越学越偏。">错误经验被固化、技能库失控膨胀</button><button onclick="check(this)" data-ok="0" data-fb="❌ 不是主要问题。">消耗太多存储</button><button onclick="check(this)" data-ok="0" data-fb="❌ 版本管理可回滚。">无法回滚</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：《AI Agents 设计原理》第8章 p234-247<br>
+<b>下一节预告</b>：A10 多 Agent 协作<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>
