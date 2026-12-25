@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-12 07:00",
-  "total": 203,
+  "last_updated": "2026-12-26 07:00",
+  "total": 204,
   "resources": [
     {
       "title": "fighting41love/funNLP",
@@ -375,6 +375,14 @@
         "LLM",
         "工具包"
       ]
+    },
+    {
+      "title": "muyang520/MuProbe-Agent",
+      "link": "https://github.com/muyang520/MuProbe-Agent",
+      "source": "GitHub",
+      "type": "仓库",
+      "stars": 168,
+      "summary": "MuProbe Agent — AI-Native Mobile Reverse Engineering Workbench for macOS, Windows & Linux (60FPS iOS/Android Mirroring, Go MITM Proxy, 18 AI Clients H"
     },
     {
       "title": "yunwei37/Awesome-Prompt-Engineering-ZH-CN",
