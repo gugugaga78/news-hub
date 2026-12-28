@@ -8,7 +8,7 @@
 :root{--navy:#0f3460;--red:#e94560;--ink:#1a1a2e;--bg:#f5f7fb;--line:#e3e8f2;--soft:#6b7280}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","SimHei",-apple-system,sans-serif;line-height:1.7}
+body{background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","SimHei",-apple-system,sans-serif;line-height:1.7;overflow-x:hidden}
 a{color:var(--navy)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
 .hero{background:linear-gradient(135deg,#0b1b33 0%,#0f3460 60%,#1c4e80 100%);color:#edf3ff;padding:26px 0 0}
@@ -32,8 +32,8 @@ main{padding:22px 0 70px}
 .view{display:none}
 .view.active{display:block}
 .graph-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:16px;align-items:start}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 2px 10px rgba(15,52,96,.05)}
-.graph-card{padding:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 2px 10px rgba(15,52,96,.05);min-width:0}
+.graph-card{padding:12px;min-width:0}
 .graph-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
 .chip{border:1px solid #cfd8ea;background:#fff;border-radius:99px;padding:3px 10px;font-size:12px;cursor:pointer;color:#25466e}
@@ -65,7 +65,7 @@ svg#kg.dragging{cursor:grabbing}
 .edge.hl{stroke:#ffd54f;opacity:1;stroke-width:2}
 .edge.dim{opacity:.08}
 /* detail */
-.detail{position:sticky;top:14px}
+.detail{position:sticky;top:14px;min-width:0}
 .detail-empty{color:#8a95a8;font-size:14px;padding:14px 4px}
 .dtag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;color:#fff;margin-bottom:8px}
 .detail h2{font-size:20px;line-height:1.35;color:var(--navy);margin-bottom:6px}
@@ -107,6 +107,8 @@ svg#kg.dragging{cursor:grabbing}
 @media (max-width:900px){
   .graph-layout{grid-template-columns:1fr}
   .detail{position:static}
+  .progress-row .bar{min-width:110px}
+  .search{min-width:0}
   .hero h1{font-size:24px}.hero h1 .sub{display:block;margin-left:0}
   .daybar{grid-template-columns:repeat(2,1fr)}
   .tips{grid-template-columns:1fr}
