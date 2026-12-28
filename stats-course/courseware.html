@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>统计学原理 · 三天速通课</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","SimHei",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;
+   border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;
+   border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:18px 0 8px}
+h4{color:#0f3460;font-size:14.5px;margin:14px 0 6px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:12px 16px;margin:12px 0;
+         font-size:16px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;
+         box-shadow:0 1px 4px rgba(0,0,0,.06);overflow-x:auto}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;
+      border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;
+     border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;
+         border-radius:0 6px 6px 0;font-size:14.5px;white-space:pre-wrap}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px;}
+.story b{color:#ffd54f}
+.station{background:#fff;border:1.5px solid #e0e3ec;border-radius:12px;padding:16px 18px;margin:16px 0;
+         box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.station .num{display:inline-block;background:#e94560;color:#fff;font-size:12px;font-weight:700;
+              padding:2px 10px;border-radius:99px;margin-right:8px}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;background:#fff}
+th{background:#0f3460;color:#fff;padding:9px 10px;text-align:left;font-weight:600}
+td{padding:8px 10px;border-bottom:1px solid #e8e8f0;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h4{margin-top:0;color:#0f3460;font-size:15px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;
+  border-radius:8px;cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;
+  transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;
+     border-radius:99px;margin-right:8px;vertical-align:2px}
+.toc{background:#fff;border:1.5px solid #e0e3ec;border-radius:10px;padding:14px 18px;margin:16px 0;font-size:14px}
+.toc a{color:#0f3460;text-decoration:none;font-weight:600}
+.toc a:hover{border-bottom:2px solid #e94560}
+details{margin:10px 0;background:#fff;border:1px solid #e0e3ec;border-radius:8px;padding:8px 14px}
+summary{cursor:pointer;font-weight:600;color:#0f3460}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+@media print{.quiz .options button,.checkin{display:none}.station{break-inside:avoid}}
+</style></head><body><div class="wrap">
+
+<h1><span class="tag">统计学原理</span>三天速通课</h1>
+<div class="meta">教材：李洁明、祁新娥《统计学原理》（第 9 版，复旦大学出版社）· 2026 秋 · 周三考试 · 配套讲义同名 docx</div>
+<div class="story">🎯 三天不按教材顺序磨，按<b>得分性价比</b>排：先过概念（1、2 章）→ 攻四个计算大户（第 3、4、5、6 章）→
+收回归与 GDP（7、8 章）→ 最后只留公式卡和错题。<br>
+📖 <b>开卷考</b>：不用背公式，先花 90 分钟按「目录 → 骨架 → 定位」三遍熟悉教材，考场上靠标签 30 秒翻到公式；
+每章一张卡片：一句话定位 → 必考公式 → 例题 → 易错点。看完就做下面的 12 道自测。</div>
+
+<div class="toc">
+<b>八章速查：</b>
+<a href="#ch1">1 绪论</a> · <a href="#ch2">2 调查与整理</a> · <a href="#ch3">3 综合指标</a> ·
+<a href="#ch4">4 动态数列</a> · <a href="#ch5">5 统计指数</a> · <a href="#ch6">6 抽样调查</a> ·
+<a href="#ch7">7 相关回归</a> · <a href="#ch8">8 国民经济核算</a> · <a href="#quiz">12 题自测</a>
+</div>
+
+<h2>三天怎么排</h2>
+<table>
+<tr><th>时段</th><th>内容</th><th>学完能做到</th></tr>
+<tr><td>开考前 90 分钟</td><td>教材三遍法</td><td>目录 → 骨架 → 定位，公式贴好标签（见下）</td></tr>
+<tr><td>D1 上午</td><td>第 1–2 章</td><td>分清总体/样本、标志/指标；会算组中值、累计频数</td></tr>
+<tr><td>D1 下午 + 晚上</td><td>第 3 章 综合指标</td><td>六种相对指标、三种平均数、变异指标 + 组距数列全套</td></tr>
+<tr><td>D2 上午</td><td>第 4 章 动态数列</td><td>序时平均、速度、最小二乘、季节比率</td></tr>
+<tr><td>D2 下午</td><td>第 5 章 统计指数</td><td>综合指数、指数体系、平均指标指数</td></tr>
+<tr><td>D2 晚上</td><td>第 6 章 抽样调查</td><td>抽样误差、区间估计、样本量、假设检验</td></tr>
+<tr><td>D3 考前</td><td>第 7–8 章 + 公式卡 + 错题</td><td>回归方程、GDP 三法；公式能在书里定位</td></tr>
+</table>
+<div class="warn">若周三上午考试：把 D3 内容提前到 D2 晚上，周三早上只留 30 分钟过公式卡和错题。老师划了范围就以老师为准；本页章节优先级是通用规律，不是你们班的考纲。</div>
+
+<h2>非标开卷考 5 条纪律</h2>
+<ul>
+<li><b>先看分值和题量</b>：按 1 分 ≈ 1 分钟分时间，先做会的。</li>
+<li><b>计算题写四行</b>：公式 → 代入 → 结果（带单位）→ 结论。</li>
+<li><b>概念题写三件套</b>：定义 + 要点 + 区别或例子。</li>
+<li><b>不会的题也写</b>：已知条件、依据、公式写上去，争步骤分。</li>
+<li><b>先找公式再代数字</b>：按标签定位到章，再按小节标题找公式；计算器提前试键，书里贴好公式标签。</li>
+</ul>
+
+<h2>开卷考第一步：90 分钟熟悉教材（教材三遍法）</h2>
+<div class="tip">开卷考不是「不用学」，而是考场上要能 30 秒内翻到公式、认得出用哪条、套得对。目标从「背下来」变成「找得到 + 会套用」。</div>
+<table>
+<tr><th>遍</th><th>时间</th><th>做什么</th><th>完成标志</th></tr>
+<tr><td>第 1 遍 目录</td><td>15 分钟</td><td>通读目录，看清八章顺序与章名</td><td>合上书能说出八章顺序</td></tr>
+<tr><td>第 2 遍 骨架</td><td>40 分钟</td><td>逐章快翻：节标题、黑体词、公式框、例题（不抠细节）</td><td>每章贴一个标签，说出这章讲什么</td></tr>
+<tr><td>第 3 遍 定位</td><td>35 分钟</td><td>拿公式卡逐条在教材里找位置，写页码、贴便签</td><td>12 个核心公式都能 30 秒翻到</td></tr>
+</table>
+<div class="example">书签四色：红 = 公式页；黄 = 例题页；绿 = 概念/定义页；蓝 = 统计表/附表、目录页。
+每章一个章标签，外露写「章号 + 核心词」：如「3 综合指标」「5 指数」「6 抽样」。第 3、5、6 章贴最密。
+翻书演练（10 个关键词，限时找页码）：组中值 / 加权调和平均 / 离散系数 / 首末折半 / 平均发展速度 /
+季节比率 / 拉氏帕氏指数 / 抽样平均误差与 Δ=tμ / 相关系数与回归方程 / 支出法 GDP。</div>
+<div class="station" id="ch1"><span class="num">1</span><h3>绪论（20 分钟）</h3>
+<div class="tip">一句话：统计学研究「总体现象的数量特征」。本章只考概念辨析，送分题。</div>
+<ul>
+<li>统计三种含义：统计工作、统计资料、统计学；统计工作四阶段：设计→调查→整理→分析。</li>
+<li><b>总体</b> vs <b>总体单位</b>（全体 / 每个单位）；<b>标志</b>（说明单位）vs <b>指标</b>（说明总体）。</li>
+<li>标志：品质标志（文字，如性别） / 数量标志（数值，如年龄）。</li>
+<li>参数（总体） vs 统计量（样本）；连续变量 vs 离散变量。</li>
+</ul>
+<div class="warn">易错：同一件事物在不同研究范围下，总体和总体单位可以互换。</div>
+</div><div class="station" id="ch2"><span class="num">2</span><h3>统计调查与整理（35 分钟）</h3>
+<div class="tip">一句话：调查负责取数，整理负责把数变成表。</div>
+<ul>
+<li>五种调查方式：统计报表、普查、重点调查（选总量占比大的单位）、典型调查（选有代表性的单位）、抽样调查（随机原则）。</li>
+<li>分组原则：互斥、完备。组距 = 上限 − 下限；组数 k ≈ 1 + 3.322 lg N；组中值 = (上限+下限)/2。</li>
+<li>开口组：缺下限 = 上限 − 邻组组距/2；缺上限 = 下限 + 邻组组距/2。</li>
+<li>频数 f、频率 f/Σf；向上累计、向下累计。</li>
+</ul>
+<div class="formula">组距 = 上限 − 下限　　组中值 =（上限 + 下限）÷ 2</div>
+</div><div class="station" id="ch3"><span class="num">3</span><h3>综合指标 ★★★★★（90 分钟）</h3>
+<div class="tip">一句话：总量打底，相对比大小，平均看水平，变异看稳定。</div>
+<h4>六种相对指标</h4>
+<table>
+<tr><th>名称</th><th>子 ÷ 母</th></tr>
+<tr><td>结构相对</td><td>部分 ÷ 总体</td></tr>
+<tr><td>比例相对</td><td>部分 ÷ 另一部分</td></tr>
+<tr><td>比较相对</td><td>某空间 ÷ 另一空间</td></tr>
+<tr><td>动态相对</td><td>报告期 ÷ 基期</td></tr>
+<tr><td>强度相对</td><td>某总量 ÷ 另一有联系的总量（人均GDP、人口密度）</td></tr>
+<tr><td>计划完成程度</td><td>实际 ÷ 计划（提高率：(1+实际)/(1+计划)；降低率：(1−实际)/(1−计划)）</td></tr>
+</table>
+<div class="formula">x̄ = Σxf ÷ Σf　　x̄<sub>h</sub> = Σm ÷ Σ(m/x)　　x̄<sub>G</sub> = ⁿ√(x₁·x₂·…·xₙ)</div>
+<div class="formula">σ = √[Σ(x − x̄)²f ÷ Σf]　　V<sub>σ</sub> = σ ÷ x̄ × 100%</div>
+<ul>
+<li>已知 f 用加权算术平均；已知 m（= xf）用加权调和平均；比率连乘用几何平均。</li>
+<li>组距数列：中位数 Me = L + (Σf/2 − S<sub>m−1</sub>) ÷ f<sub>m</sub> × i；众数 Mo = L + (f<sub>m</sub>−f<sub>m−1</sub>) ÷ [(f<sub>m</sub>−f<sub>m−1</sub>)+(f<sub>m</sub>−f<sub>m+1</sub>)] × i。</li>
+<li>偏态：右偏（正偏）Mo &lt; Me &lt; x̄；左偏（负偏）x̄ &lt; Me &lt; Mo；x̄ − Mo ≈ 3(x̄ − Me)。</li>
+<li>均值不同时比较稳定性 → 用离散系数（小者更稳）。</li>
+</ul>
+<div class="example">例题：50 名职工月工资组距数列（1500–4000，人数 5/10/20/10/5，组距 500）
+组中值 1750/2250/2750/3250/3750 → x̄ = 137500 ÷ 50 = 2750 元
+Me = 2500 + (25−15)/20×500 = 2750 元；Mo = 2500 + 10/(10+10)×500 = 2750 元
+σ² = 300000，σ = 547.72；V = 547.72 ÷ 2750 = 19.92%</div>
+</div><div class="station" id="ch4"><span class="num">4</span><h3>动态数列 ★★★★★（90 分钟）</h3>
+<div class="tip">一句话：水平 → 速度 → 趋势 → 季节。</div>
+<div class="formula">首末折半：ā = (a₁/2 + a₂ + … + aₙ/2) ÷ (n − 1)</div>
+<div class="formula">平均发展速度 = ⁿ√(aₙ ÷ a₀)；平均增长速度 = 平均发展速度 − 1</div>
+<div class="formula">Σt = 0 时：b = Σty ÷ Σt²，a = Σy ÷ n</div>
+<ul>
+<li>环比连乘积 = 定基发展速度；增长速度 = 发展速度 − 1。</li>
+<li>移动平均用奇数项；首尾各损失 (N−1)/2 项。</li>
+<li>季节比率 = 同月（季）平均数 ÷ 总平均数 × 100%，合计要调整到 1200%（月）或 400%（季）。</li>
+</ul>
+<div class="example">例题：2018 年 GDP 500 亿 → 2023 年 800 亿
+平均发展速度 = (800/500)^(1/5) = 1.0986 → 平均增长率 9.86%
+趋势：2019–2023 销售额 200/220/250/280/310，t = −2…2
+Σty = 280，Σt² = 10 → b = 28，a = 252 → ŷ = 252 + 28t；2024 年 t=3 → 336 万元</div>
+</div><div class="station" id="ch5"><span class="num">5</span><h3>统计指数 ★★★★★（90 分钟）</h3>
+<div class="tip">一句话：指数解决「不能直接相加怎么比」；指数体系解决「各因素出了多少力」。</div>
+<div class="formula">数量综合指数（拉氏）：I<sub>q</sub> = Σp₀q₁ ÷ Σp₀q₀</div>
+<div class="formula">质量综合指数（帕氏）：I<sub>p</sub> = Σp₁q₁ ÷ Σp₀q₁</div>
+<div class="formula">Σp₁q₁ − Σp₀q₀ = (Σp₀q₁ − Σp₀q₀) + (Σp₁q₁ − Σp₀q₁)</div>
+<ul>
+<li>口诀「数基质报」：数量指数用基期质量作同度量；质量指数用报告期数量作同度量。</li>
+<li>平均指标指数：可变构成 = 固定构成 × 结构变动影响。</li>
+</ul>
+<div class="example">例题：Σp₀q₀ = 4400，Σp₀q₁ = 5060，Σp₁q₁ = 4950
+销量指数 115.00%，价格指数 97.83%，销售额指数 112.50%
+增加 550 元 = 销量影响 660 元 + 价格影响（−110 元）</div>
+</div><div class="station" id="ch6"><span class="num">6</span><h3>抽样调查 ★★★★★（120 分钟）</h3>
+<div class="tip">一句话：随机抽样 → 算误差 → 给区间 → 必要时做假设检验。</div>
+<div class="formula">重复：μ<sub>x̄</sub> = σ ÷ √n　　μ<sub>p</sub> = √[p(1−p) ÷ n]</div>
+<div class="formula">不重复：μ = √[σ² ÷ n × (1 − n/N)]　　Δ = t × μ</div>
+<div class="formula">n = t²σ² ÷ Δ²（均值，重复）；n = t²σ²N ÷ (Δ²N + t²σ²)（均值，不重复）</div>
+<div class="formula">n = t²p(1−p) ÷ Δ²（成数，重复）；n = N·t²p(1−p) ÷ [Δ²N + t²p(1−p)]（成数，不重复）</div>
+<div class="formula">Z = (x̄ − μ₀) ÷ (σ/√n)　　Z = (p − p₀) ÷ √[p₀(1−p₀) ÷ n]</div>
+<ul>
+<li>t 与概率：t=1→68.27%；t=1.96→95%；t=2→95.45%；t=2.58→99%；t=3→99.73%。</li>
+<li>α = 弃真（第一类错误），β = 取伪（第二类错误）；双侧 |Z| &gt; 1.96（α=0.05）拒绝 H₀。</li>
+<li>不拒绝 H₀ ≠ H₀ 正确；结论写「拒绝/不拒绝 H₀」。</li>
+</ul>
+<div class="example">例题：n=100，σ=20，x̄=500 → μ=2，t=2/Δ=4 → 区间 [496, 504]
+p=240/400=60%，μ=2.45%，t=2 → Δ=4.90% → [55.10%, 64.90%]
+Δ≤3%、95% → n = 1.96²×0.24/0.03² ≈ 1024.4 → 1025 人
+螺母：Z = (9.95−10)/(0.2/10) = −2.5，|Z|&gt;1.96 → 拒绝 H₀</div>
+</div><div class="station" id="ch7"><span class="num">7</span><h3>相关与回归分析 ★★★★（60 分钟）</h3>
+<div class="tip">一句话：相关看关系强不强；回归看 X 变 1 个单位，Y 平均变多少。</div>
+<div class="formula">r = Σ(x−x̄)(y−ȳ) ÷ √[Σ(x−x̄)²·Σ(y−ȳ)²]</div>
+<div class="formula">b = Σ(x−x̄)(y−ȳ) ÷ Σ(x−x̄)²，a = ȳ − b·x̄，ŷ = a + bx</div>
+<div class="formula">S<sub>yx</sub> = √[Σ(y−ŷ)² ÷ (n−2)]，r² = 1 − Σ(y−ŷ)² ÷ Σ(y−ȳ)²</div>
+<ul>
+<li>−1 ≤ r ≤ 1；r=0 只说明不存在线性相关；r 与 b 同号；r 无单位，b 有单位。</li>
+<li>估计标准误差分母 n−2；相关不等于因果。</li>
+</ul>
+<div class="example">例题：x=1,2,3,4,5；y=10,14,16,20,25
+Σx=15，Σy=85，Σxy=291，Σx²=55
+b = 180/50 = 3.6，a = 17 − 3.6×3 = 6.2 → ŷ = 6.2 + 3.6x
+r = 0.9909，r² = 0.9818，S = 0.894 万元</div>
+</div><div class="station" id="ch8"><span class="num">8</span><h3>国民经济核算 ★★★（30 分钟）</h3>
+<div class="tip">一句话：一个总量（GDP）+ 三种方法 + 一组指标关系。</div>
+<div class="formula">生产法：GDP = 总产出 − 中间投入</div>
+<div class="formula">收入法：GDP = 劳动者报酬 + 生产税净额 + 固定资产折旧 + 营业盈余</div>
+<div class="formula">支出法：GDP = 最终消费支出 + 资本形成总额 + 货物和服务净出口</div>
+<ul>
+<li>资本形成总额 = 固定资本形成总额 + 存货增加；净出口 = 出口 − 进口。</li>
+<li>GNI = GDP + 来自国外的净要素收入；GDP 国土原则，GNI 国民原则。</li>
+<li>经济增长率 =（报告期不变价 GDP ÷ 基期不变价 GDP − 1）× 100%。</li>
+</ul>
+<div class="example">例题：最终消费 6000 + 资本形成 3000 + (出口 1500 − 进口 1200) = 9300 亿元
+收入法：5000 + 800 + 1000 + 2500 = 9300 亿元（对上）</div>
+</div>
+<h2>公式速查（考前 10 分钟）</h2>
+<details><summary>综合指标 · 动态数列 · 指数</summary>
+<div class="formula">x̄ = Σxf/Σf　　x̄<sub>h</sub> = Σm/Σ(m/x)　　x̄<sub>G</sub> = ⁿ√Πx</div>
+<div class="formula">Me = L + (Σf/2 − S<sub>m−1</sub>)/f<sub>m</sub> × i</div>
+<div class="formula">Mo = L + (f<sub>m</sub>−f<sub>m−1</sub>)/[(f<sub>m</sub>−f<sub>m−1</sub>)+(f<sub>m</sub>−f<sub>m+1</sub>)] × i</div>
+<div class="formula">σ = √[Σ(x−x̄)²f/Σf]　　V = σ/x̄ × 100%</div>
+<div class="formula">ā = (a₁/2 + a₂ + … + aₙ/2)/(n−1)（间隔相等时点数列）</div>
+<div class="formula">平均发展速度 = ⁿ√(aₙ/a₀)；Σt=0 时 b = Σty/Σt²，a = Σy/n</div>
+<div class="formula">I<sub>q</sub> = Σp₀q₁/Σp₀q₀　　I<sub>p</sub> = Σp₁q₁/Σp₀q₁</div>
+</details>
+<details><summary>抽样 · 回归 · 国民经济核算</summary>
+<div class="formula">μ<sub>x̄</sub> = σ/√n（重复）；μ = √[σ²/n × (1−n/N)]（不重复）</div>
+<div class="formula">Δ = tμ　　n = t²σ²/Δ²（均值·重复）　　n = t²σ²N/(Δ²N + t²σ²)（均值·不重复）</div>
+<div class="formula">n = t²p(1−p)/Δ²（成数·重复）　　n = N·t²p(1−p)/[Δ²N + t²p(1−p)]（成数·不重复）</div>
+<div class="formula">Z = (x̄−μ₀)/(σ/√n)　　Z = (p−p₀)/√[p₀(1−p₀)/n]</div>
+<div class="formula">r = Σ(x−x̄)(y−ȳ)/√[Σ(x−x̄)²Σ(y−ȳ)²]</div>
+<div class="formula">b = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)²，a = ȳ − bx̄</div>
+<div class="formula">S<sub>yx</sub> = √[Σ(y−ŷ)²/(n−2)]　　r² = 1 − Σ(y−ŷ)²/Σ(y−ȳ)²</div>
+<div class="formula">GDP 三法；GNI = GDP + 国外净要素收入</div>
+</details>
+<h2 id="quiz">12 题自测（点选项就有反馈）</h2><div class="quiz"><h4>Q1 下列属于数量指标的是：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="平均工资是平均数，属于质量指标。">A. 平均工资</button>
+<button onclick="check(this)" data-ok="0" data-fb="人口密度是强度相对指标，属于质量指标。">B. 人口密度</button>
+<button onclick="check(this)" data-ok="0" data-fb="这是结构相对指标，属于质量指标。">C. 第三产业比重</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。GDP 是总量指标，属于数量指标。">D. 国内生产总值</button></div><div class="fb"></div></div><div class="quiz"><h4>Q2 某企业计划单位成本降低 4%，实际降低 6%，成本计划完成程度为：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="这个数不对，重新算：降低率情形用 (1−实际)/(1−计划)。">A. 98%</button>
+<button onclick="check(this)" data-ok="0" data-fb="符号弄反了——成本降低是好事，完成程度应小于 100%。">B. 102%</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。(1−6%)/(1−4%) = 0.94/0.96 = 97.92%。">C. 97.92%</button>
+<button onclick="check(this)" data-ok="0" data-fb="那是「提高率」情形的算法（110%/108%）。">D. 101.85%</button></div><div class="fb"></div></div><div class="quiz"><h4>Q3 重复抽样条件下，样本平均数的抽样平均误差为：</h4><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。重复抽样样本均值的标准误就是 σ/√n。">A. σ/√n</button>
+<button onclick="check(this)" data-ok="0" data-fb="这是样本均值的方差，不是标准差（误差）。">B. σ²/n</button>
+<button onclick="check(this)" data-ok="0" data-fb="样本方差的分母是 n−1，这里求的是抽样平均误差。">C. σ/√(n−1)</button>
+<button onclick="check(this)" data-ok="0" data-fb="这是不重复抽样的公式，多乘了有限总体修正系数。">D. σ/√n × √(1−n/N)</button></div><div class="fb"></div></div><div class="quiz"><h4>Q4 检验得 |Z| = 2.0，在 α = 0.05 的双侧检验下（临界值 1.96），应：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="|Z| 已经超过临界值，应该拒绝。">A. 不拒绝 H₀</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。2.0 > 1.96，拒绝原假设。">B. 拒绝 H₀</button>
+<button onclick="check(this)" data-ok="0" data-fb="统计量和临界值都有了，可以直接判断。">C. 无法判断</button>
+<button onclick="check(this)" data-ok="0" data-fb="规范说法是「拒绝 H₀」，不写「接受 H₁」。">D. 接受 H₁</button></div><div class="fb"></div></div><div class="quiz"><h4>Q5 一元线性回归方程 ŷ = a + bx 中，回归系数 b 的含义是：</h4><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。b 是 x 对 y 的平均边际影响。">A. x 每增加 1 个单位，y 平均增加 b 个单位</button>
+<button onclick="check(this)" data-ok="0" data-fb="方向反了，b 是 y 对 x 的回归系数。">B. y 每增加 1 个单位，x 平均增加 b 个单位</button>
+<button onclick="check(this)" data-ok="0" data-fb="相关系数是 r，与 b 不同（但二者同号）。">C. 相关系数</button>
+<button onclick="check(this)" data-ok="0" data-fb="这不是回归系数的含义。">D. x 与 y 的比值</button></div><div class="fb"></div></div><div class="quiz"><h4>Q6 支出法 GDP 中，资本形成总额包括：</h4><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。资本形成总额 = 固定资本形成总额 + 存货增加。">A. 固定资本形成总额 + 存货增加</button>
+<button onclick="check(this)" data-ok="0" data-fb="这两项是支出法的另外两个组成部分。">B. 最终消费 + 净出口</button>
+<button onclick="check(this)" data-ok="0" data-fb="这些是收入法的构成项。">C. 劳动者报酬 + 营业盈余</button>
+<button onclick="check(this)" data-ok="0" data-fb="支出法用的是净出口 = 出口 − 进口。">D. 出口 + 进口</button></div><div class="fb"></div></div><div class="quiz"><h4>Q7 关于时点指标，下列说法正确的是：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="时点指标相加减没有意义。">A. 可以跨期相加</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。时点指标只反映某一时点的存量。">B. 数值大小与时间间隔长短无关</button>
+<button onclick="check(this)" data-ok="0" data-fb="时期指标可加、与时期间隔有关；时点指标相反。">C. 与时期指标完全一样</button>
+<button onclick="check(this)" data-ok="0" data-fb="时点指标是存量。">D. 只包括流量</button></div><div class="fb"></div></div><div class="quiz"><h4>Q8 平均发展速度应该用哪种平均方法计算？</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="平均发展速度有连乘关系，不能用算术平均。">A. 算术平均</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。ⁿ√(aₙ/a₀)，等价于环比发展速度的几何平均。">B. 几何平均</button>
+<button onclick="check(this)" data-ok="0" data-fb="调和平均适用「已知标志总量 m」的情形。">C. 调和平均</button>
+<button onclick="check(this)" data-ok="0" data-fb="众数是位置平均数，不用于计算平均发展速度。">D. 众数</button></div><div class="fb"></div></div><div class="quiz"><h4>Q9 组距数列中某组下限 100、上限 150，则该组组中值为：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="那是下限，不是组中值。">A. 100</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。(100 + 150) ÷ 2 = 125。">B. 125</button>
+<button onclick="check(this)" data-ok="0" data-fb="那是上限。">C. 150</button>
+<button onclick="check(this)" data-ok="0" data-fb="把两个数相加了，忘了除以 2。">D. 250</button></div><div class="fb"></div></div><div class="quiz"><h4>Q10 某商品价格指数 105%，销售量指数 110%，则销售额指数为：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="只是价格指数。">A. 105%</button>
+<button onclick="check(this)" data-ok="0" data-fb="只是销售量指数。">B. 110%</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。销售额指数 = 价格指数 × 销售量指数 = 105% × 110%。">C. 115.5%</button>
+<button onclick="check(this)" data-ok="0" data-fb="把两个指数相加了；应相乘。">D. 215%</button></div><div class="fb"></div></div><div class="quiz"><h4>Q11 若相关系数 r = 0，说明：</h4><div class="options"><button onclick="check(this)" data-ok="0" data-fb="r = 0 只能说明不存在线性相关，可能存在非线性关系。">A. 两变量之间不存在任何关系</button>
+<button onclick="check(this)" data-ok="1" data-fb="✅ 对。这是相关系数的准确解读。">B. 两变量之间不存在线性相关关系</button>
+<button onclick="check(this)" data-ok="0" data-fb="负相关时 r < 0，不是 0。">C. 两变量一定负相关</button>
+<button onclick="check(this)" data-ok="0" data-fb="完全相关时 |r| = 1。">D. 两变量一定完全相关</button></div><div class="fb"></div></div><div class="quiz"><h4>Q12 平均指标指数体系的关系是：</h4><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。总平均变动 = 各组水平变动 × 结构变动。">A. 可变构成指数 = 固定构成指数 × 结构变动影响指数</button>
+<button onclick="check(this)" data-ok="0" data-fb="指数之间是相乘关系，不是相加。">B. 可变构成指数 = 固定构成指数 + 结构变动影响指数</button>
+<button onclick="check(this)" data-ok="0" data-fb="位置弄错了。">C. 固定构成指数 = 可变构成指数 × 结构变动影响指数</button>
+<button onclick="check(this)" data-ok="0" data-fb="位置弄错了。">D. 结构变动影响指数 = 可变构成指数 × 固定构成指数</button></div><div class="fb"></div></div>
+<h2>打卡清单（做到就打勾）</h2>
+<div class="checkin">
+<label><input type="checkbox" id="c1" onchange="mark('c1',this)"> Day 1：第 1–3 章读完 + 做完第 3 章组距数列例题</label>
+<label><input type="checkbox" id="c2" onchange="mark('c2',this)"> Day 2：第 4–6 章读完 + 指数体系、抽样误差各手算一遍</label>
+<label><input type="checkbox" id="c3" onchange="mark('c3',this)"> Day 3：第 7–8 章读完 + 回归方程、GDP 三法各练一道</label>
+<label><input type="checkbox" id="c4" onchange="mark('c4',this)"> 默写附录 A 公式卡（卡住的回看对应章节）</label>
+<label><input type="checkbox" id="c5" onchange="mark('c5',this)"> 做完 12 题自测并弄懂每一道错题</label>
+<label><input type="checkbox" id="c6" onchange="mark('c6',this)"> 考前最后 30 分钟：公式卡 + 易混对比 + 错题</label>
+</div>
+
+<div class="ref">
+<b>配套资料</b>：《统计学原理_三天速通课.docx》（含完整例题、20 题综合自测、公式速查卡、易混对比表、考前 24 小时清单）<br>
+<b>教材依据</b>：李洁明、祁新娥《统计学原理》（第 9 版，复旦大学出版社）：1 绪论 / 2 统计调查与整理 / 3 综合指标 / 4 动态数列 / 5 统计指数 / 6 抽样调查 / 7 相关与回归分析 / 8 国民经济核算<br>
+<b>说明</b>：章节优先级与「必考」字样为通用命题规律，非本校考纲；老师划的重点优先。
+</div>
+</div>
+<script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('button').forEach(function(b){b.className='';});
+  btn.className=ok?'right':'wrong';
+  fb.textContent=btn.getAttribute('data-fb');
+  fb.style.color=ok?'#28a745':'#e94560';
+}
+function mark(id, el){
+  try{ localStorage.setItem('stats-'+id, el.checked ? '1':'0'); }catch(e){}
+}
+(function(){
+  try{
+    ['c1','c2','c3','c4','c5','c6'].forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && localStorage.getItem('stats-'+id)==='1'){ el.checked=true; }
+    });
+  }catch(e){}
+})();
+</script>
+</body></html>
+
