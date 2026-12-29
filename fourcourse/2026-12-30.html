@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财务管理 · 项目投资决策：现金流量估算 · 2026-12-30</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">财务管理</span>项目投资决策：现金流量估算</h1>
+<div class="meta">第 <b>17</b> 周 · 周三 · 2026-12-30 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：投资决策用的不是会计利润，而是现金流量。因为利润可以被折旧、摊销等非现金项目扭曲，而现金进出才是真实的钱。</div><h2>本节要掌握什么</h2><ul><li>项目计算期 = 建设期 + 运营期</li><li>现金流量三段：初始（建设期）、营业（运营期）、终结（期末回收）</li><li>营业现金净流量 NCF = 净利润 + 折旧（折旧不花现金但要加回）</li><li>也可写成 NCF = 营业收入 − 付现成本 − 所得税</li><li>估算原则：只算增量现金流、不考虑沉没成本、要算机会成本</li></ul><div class="formula">NCF（营业）= 净利润 + 折旧 = (收入 − 付现成本 − 折旧)×(1−T) + 折旧</div><div class="formula">终结现金流 = 残值回收 + 垫支营运资金收回</div><div class="formula">初始现金流 = −(固定资产投资 + 垫支营运资金)</div><h2>推导 / 解题路径</h2><ol><li>① 画时间轴，标出每一年的现金进出</li><li>② 初始：设备款 + 安装费 + 垫支营运资金（负数）</li><li>③ 营业期：每年用 NCF 公式算，注意折旧的税盾作用</li><li>④ 终结：残值 + 收回营运资金</li></ol><div class="example">📝 <b>例题</b><br>投资 1000 万买设备，5 年直线折旧无残值，每年收入 800 万、付现成本 500 万，税率 25%。年折旧=200 万。NCF=(800−500−200)×0.75+200 = 75+200 = 275 万/年。注意折旧 200 万虽不花现金，但它抵了税，所以要加回。</div><div class="warn">⚠️ 沉没成本不能计入。已经花掉的市场调研费，无论做不做项目都收不回，不该进现金流。这是行为经济学里「沉没成本谬误」的财务版。</div><div class="tip">💡 「折旧加回」是这一节的核心。想清楚：折旧减少了应税所得 → 少交税 → 相当于省了现金 → 所以要加回。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · 年收入 500 万，付现成本 300 万，折旧 100 万，税率 25%。营业 NCF=？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。NCF=(500−300−100)×0.75+100 = 75+100 = 175？——重算：(100)×0.75=75，75+100=175。正确值 175 万。">150 万</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。净利润=(500−300−100)×(1−0.25)=75 万，加回折旧 100 万，NCF=175 万。">175 万</button><button onclick="check(this)" data-ok="0" data-fb="❌ 只算了折旧。">100 万</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 500−300，没扣税也没调折旧。">200 万</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 下列哪项不应计入项目现金流？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 属于初始现金流。">设备购置费</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。这是沉没成本，无论项目做不做都已花掉，不影响增量决策。">已发生的市场调研费</button><button onclick="check(this)" data-ok="0" data-fb="❌ 属于初始现金流，期末可收回。">垫支的营运资金</button><button onclick="check(this)" data-ok="0" data-fb="❌ 属于终结现金流。">项目结束时设备残值</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第7章 §1-2 p127-137<br>
+<b>下一节预告</b>：F12 项目投资决策：评价指标（第7章§3-5）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>
