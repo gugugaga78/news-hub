@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>概率论与数理统计 · 方差与切比雪夫不等式 · 2026-12-07</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">概率论与数理统计</span>方差与切比雪夫不等式</h1>
+<div class="meta">第 <b>14</b> 周 · 周一 · 2026-12-07 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：期望告诉你「中心在哪」，方差告诉你「散得多开」。投资里前者是预期收益，后者是风险——这就是方差的现实意义。</div><h2>本节要掌握什么</h2><ul><li>定义：D(X)=E{[X−E(X)]²}=E(X²)−[E(X)]²（后者是计算式，更常用）</li><li>标准差 σ=√D(X)，与 X 同量纲，比较离散程度时用标准差</li><li>性质：D(aX+b)=a²D(X)（常数 b 不影响方差）；D(X+Y)=D(X)+D(Y)+2Cov（独立时退化为相加）</li><li>切比雪夫不等式：P(|X−E(X)|≥ε) ≤ D(X)/ε²，给出概率上界（不需要知道分布）</li><li>D(X)=0 ⟺ X 几乎处处等于常数</li></ul><div class="formula">D(X) = E(X²) − [E(X)]²</div><div class="formula">D(aX+b) = a² D(X)</div><div class="formula">切比雪夫：P(|X−μ| ≥ ε) ≤ σ²/ε²</div><h2>推导 / 解题路径</h2><ol><li>① 算 D(X) 一律走 E(X²)−[E(X)]²，比按定义算快得多</li><li>② 求 E(X²)：连续型 ∫x²f(x)dx，离散型 Σxᵢ²pᵢ</li><li>③ 线性变换用 D(aX+b)=a²D(X)，注意是 a 的平方不是 a</li><li>④ 切比雪夫题给定 ε 求上界，或给定上界反求 ε</li></ol><div class="example">📝 <b>例题</b><br>X 密度 f(x)=2x（0&lt;x&lt;1）。E(X)=∫₀¹x·2x dx=2/3。E(X²)=∫₀¹x²·2x dx=1/2。D(X)=1/2−4/9=1/18≈0.056，σ≈0.236。</div><div class="warn">⚠️ D(2X)=4D(X) 而不是 2D(X)。方差对系数是平方关系，这是最高频的计算错误。</div><div class="tip">💡 记住一句话：期望对常数「线性」，方差对常数「平方」。所有的方差公式错误都能用这句话自查。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · D(X)=4，则 D(3X−2)=？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 3×4−2，方差没有这种运算。">10</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。D(aX+b)=a²D(X)=9×4=36。常数项 −2 不影响方差。">36</button><button onclick="check(this)" data-ok="0" data-fb="❌ 忘了平方。">12</button><button onclick="check(this)" data-ok="0" data-fb="❌ 忽略了系数。">4</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 已知 E(X)=10，D(X)=4，用切比雪夫不等式估计 P(|X−10|≥6) 的上界是？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。σ²/ε² = 4/36 = 1/9 ≈ 0.111。">1/9</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 σ/ε=2/6，忘了平方。">2/3</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无对应计算。">1/3</button><button onclick="check(this)" data-ok="0" data-fb="❌ 上界不是常数 1（虽然平凡成立，但不是最优估计）。">1</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第4章 §4.2 p110-120<br>
+<b>下一节预告</b>：P15 协方差与相关系数（§4.3-4.5）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>概率论与数理统计 · 常见离散型分布：0-1、二项、泊松 · 2026-11-13</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">概率论与数理统计</span>常见离散型分布：0-1、二项、泊松</h1>
+<div class="meta">第 <b>10</b> 周 · 周五 · 2026-11-13 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：三个分布覆盖了绝大多数「计数型」随机现象：做一次成不成（0-1）、做 n 次成几次（二项）、一段时间来几个（泊松）。</div><h2>本节要掌握什么</h2><ul><li>0-1 分布：只做一次试验，成功概率 p，E(X)=p，D(X)=p(1−p)</li><li>二项分布 B(n,p)：n 次独立重复试验的成功次数，P(X=k)=C(n,k)p^k(1−p)^(n−k)</li><li>泊松分布 P(λ)：单位时间/空间的稀有事件计数，P(X=k)=λ^k e^(−λ)/k!</li><li>二项 → 泊松：n 大、p 小、λ=np 适中（经验 n≥20, p≤0.05）时可近似</li><li>三个分布的期望方差要背下来，考试直接用</li></ul><div class="formula">二项：P(X=k)=C(n,k)p^k(1−p)^{n−k}，E=np，D=np(1−p)</div><div class="formula">泊松：P(X=k)=λ^k e^{−λ}/k!，E=D=λ</div><div class="formula">0-1：E=p，D=p(1−p)</div><h2>推导 / 解题路径</h2><ol><li>① 判断是不是「n 次独立重复」——是则二项</li><li>② 判断是不是「单位时间计数且稀有」——是则泊松</li><li>③ 二项求『至少 k 个』用 1−P(X≤k−1)，或用对立算</li><li>④ 二项近似泊松时令 λ=np，再套泊松公式</li></ol><div class="example">📝 <b>例题</b><br>某批次产品次品率 0.02，抽 10 件。求恰有 1 件次品的概率：C(10,1)×0.02×0.98⁹ = 10×0.02×0.834 ≈ 0.167。若抽 100 件、次品率 0.01，可用泊松 λ=1 近似：P(X=1)=1×e⁻¹≈0.368。</div><div class="warn">⚠️ 二项分布要求「每次试验独立且 p 不变」。不放回抽样严格来说不满足，只有总体远大于样本量（n/N&lt;0.1）时才可近似当二项处理。</div><div class="tip">💡 「n 次」「独立重复」「每次概率相同」三个词同时出现 = 二项。「单位时间内」「稀有事件」「计数」= 泊松。先认词再套公式。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · X~B(10, 0.2)，E(X) 和 D(X) 分别是？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。E=np=10×0.2=2，D=np(1−p)=10×0.2×0.8=1.6。">2 和 1.6</button><button onclick="check(this)" data-ok="0" data-fb="❌ 方差不是 np，是 np(1−p)。">2 和 2</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 0-1 分布的期望方差。">0.2 和 0.16</button><button onclick="check(this)" data-ok="0" data-fb="❌ 混淆了 n 和 p 的位置。">10 和 0.2</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 某路口平均每分钟通过 2 辆车（泊松），一分钟内恰好通过 2 辆的概率约是？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 P(X=1)=2e⁻²≈0.271 的对立混淆，或用错 λ。">0.135</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。λ=2，P(X=2)=2²e⁻²/2! = 4×0.1353/2 ≈ 0.271。">0.271</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无对应计算。">0.541</button><button onclick="check(this)" data-ok="0" data-fb="❌ 概率不能大于 1。">2</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第2章 §2.2 p38-48<br>
+<b>下一节预告</b>：P08 常见连续型分布：均匀、指数、正态（§2.4）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>

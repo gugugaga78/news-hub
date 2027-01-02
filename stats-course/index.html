@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>统计学原理 · 可视化学习中心</title>
+<style>
+:root{--navy:#0f3460;--red:#e94560;--ink:#1a1a2e;--bg:#f5f7fb;--line:#e3e8f2;--soft:#6b7280}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","SimHei",-apple-system,sans-serif;line-height:1.7;overflow-x:hidden}
+a{color:var(--navy)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#0b1b33 0%,#0f3460 60%,#1c4e80 100%);color:#edf3ff;padding:26px 0 0}
+.kicker{font-size:12px;letter-spacing:.12em;color:#8fd3ff;font-weight:700}
+.hero h1{font-size:30px;line-height:1.3;margin:6px 0 4px;color:#fff}
+.hero h1 .sub{font-size:15px;font-weight:400;color:#a9c4e6;margin-left:8px}
+.hero .lead{font-size:14px;color:#c6d6ee;max-width:860px}
+.progress-row{display:flex;align-items:center;gap:12px;margin:14px 0 20px;flex-wrap:wrap}
+.progress-row .bar{flex:1;min-width:180px;height:8px;background:#1d3b61;border-radius:99px;overflow:hidden}
+.progress-row .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#22c55e,#84cc16);border-radius:99px;transition:width .3s}
+.progress-row b{color:#fff}
+.progress-row .pct{font-size:12px;color:#9fc0e6}
+.btn{cursor:pointer;border:1px solid #d5dcec;background:#fff;color:var(--navy);border-radius:8px;padding:6px 12px;font:inherit;font-size:13px}
+.btn:hover{border-color:var(--navy)}
+.btn.small{padding:4px 9px;font-size:12px}
+.btn.solid{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{background:transparent;border:none;color:#a9c4e6;padding:10px 16px;font:inherit;font-size:14px;cursor:pointer;border-bottom:3px solid transparent}
+.tab.active{color:#fff;font-weight:700;border-bottom-color:var(--red)}
+main{padding:22px 0 70px}
+.view{display:none}
+.view.active{display:block}
+.graph-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);gap:16px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 2px 10px rgba(15,52,96,.05);min-width:0}
+.graph-card{padding:12px;min-width:0}
+.graph-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid #cfd8ea;background:#fff;border-radius:99px;padding:3px 10px;font-size:12px;cursor:pointer;color:#25466e}
+.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.search{flex:1;min-width:170px;border:1px solid #cfd8ea;border-radius:8px;padding:6px 10px;font:inherit;font-size:13px}
+.graph-wrap{position:relative;background:radial-gradient(circle at 50% 45%,#14345c 0%,#0b1b33 70%);border-radius:12px;overflow:hidden}
+svg#kg{display:block;width:100%;height:auto;touch-action:none;cursor:grab}
+svg#kg.dragging{cursor:grabbing}
+.zoom-btns{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.zoom-btns button{width:32px;height:32px;border-radius:8px;border:1px solid #3c5f8f;background:rgba(11,27,51,.72);color:#e8f1ff;font-size:16px;cursor:pointer}
+.graph-hint{position:absolute;left:12px;bottom:10px;color:#9fc0e6;font-size:12px;background:rgba(11,27,51,.55);padding:2px 8px;border-radius:6px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--soft);margin-top:8px}
+.legend i{display:inline-block;width:16px;height:0;border-top:2px solid #9aa7bd;vertical-align:middle;margin-right:4px}
+.legend i.dash{border-top:2px dashed var(--red)}
+/* svg */
+.node{cursor:pointer}
+.node circle{transition:stroke .15s, filter .15s}
+.node:hover circle{stroke:#fff;stroke-width:2.5}
+.node.dim{opacity:.13}
+.node.hidden{display:none}
+.node text.tlabel{opacity:0;pointer-events:none;font-size:11px;fill:#e8f1ff;font-weight:600;
+  paint-order:stroke;stroke:#0b1b33;stroke-width:3.5px;stroke-linejoin:round}
+.node:hover text.tlabel,.node.sel text.tlabel,svg.show-labels text.tlabel{opacity:1}
+.node.sel circle{stroke:#fff;stroke-width:3}
+.node.mastered circle.st-main{stroke:#4ade80;stroke-width:3}
+.node .check{font-size:12px;fill:#4ade80;font-weight:900;pointer-events:none}
+.node .hotstar{font-size:11px;fill:#ffd54f;font-weight:900;pointer-events:none}
+.edge{stroke:#3d5f8a;stroke-width:1.1;opacity:.55;fill:none}
+.edge.pre{stroke:#e94560;stroke-dasharray:4 5;opacity:.6;stroke-width:1.2}
+.edge.hl{stroke:#ffd54f;opacity:1;stroke-width:2}
+.edge.dim{opacity:.08}
+/* detail */
+.detail{position:sticky;top:14px;min-width:0}
+.detail-empty{color:#8a95a8;font-size:14px;padding:14px 4px}
+.dtag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:99px;color:#fff;margin-bottom:8px}
+.detail h2{font-size:20px;line-height:1.35;color:var(--navy);margin-bottom:6px}
+.dshort{font-size:14.5px;margin:6px 0 10px}
+.badge{display:inline-block;background:#f59e0b;color:#fff;font-size:11.5px;padding:1px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
+.explain{background:#eff8ff;border-left:4px solid #38bdf8;padding:9px 12px;margin:9px 0;border-radius:0 8px 8px 0;font-size:14px}
+.hard{background:#fff7ed;border-left:4px solid #f59e0b;padding:9px 12px;margin:9px 0;border-radius:0 8px 8px 0;font-size:14px;color:#8a4b04}
+.steps{margin:6px 0 6px 20px;font-size:13.5px}
+.steps li{margin:3px 0}
+.mf{background:#0b1b33;color:#ffe7a8;border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.9;overflow-x:auto;white-space:pre-wrap;font-weight:600}
+.detail ul{margin:8px 0 8px 20px;font-size:14px}
+.detail li{margin:4px 0}
+.dline{font-size:12.5px;color:var(--soft);margin-top:4px}
+.pchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pchip{border:1px solid #f3b6c2;color:#b02344;background:#fff5f7;border-radius:99px;padding:2px 10px;font-size:12px;cursor:pointer}
+.pchip:hover{background:#ffe9ee}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.actions .btn.master{background:#e7f7ee;border-color:#72c99a;color:#12733e}
+.actions .btn.master.on{background:#16a34a;color:#fff;border-color:#16a34a}
+.chapter-topics{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.ct{border:1px solid var(--line);border-radius:9px;padding:7px 10px;cursor:pointer;font-size:13.5px;background:#fff}
+.ct:hover{border-color:var(--navy);background:#f6f9ff}
+.ct small{color:#7a879b;display:block;margin-top:1px}
+.ct.done{border-left:4px solid #16a34a}
+/* path */
+.path-grid{display:grid;gap:12px}
+.chcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.chcard h3{font-size:17px;color:var(--navy);display:flex;align-items:center;gap:8px}
+.chcard h3 .dot{width:12px;height:12px;border-radius:99px;display:inline-block}
+.chcard p{font-size:13.5px;color:#44506a;margin:2px 0 8px}
+.topics{display:flex;flex-wrap:wrap;gap:6px}
+.tbtn{border:1px solid #d5dcec;border-radius:99px;padding:4px 11px;font-size:12.5px;cursor:pointer;background:#fff;color:#23456e}
+.tbtn:hover{background:#eef4ff;border-color:var(--navy)}
+.tbtn.done{background:#e7f7ee;border-color:#7fd3a4;color:#0f6b38}
+.daybar{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+.day{background:#0b1b33;color:#e9f1ff;border-radius:12px;padding:10px 12px}
+.day b{color:#ffd54f}
+.day ul{margin:4px 0 0 16px;font-size:12.5px}
+.three{color:var(--soft);font-size:13px}
+.tips{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+.tipcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14px}
+.tipcard h3{color:var(--navy);font-size:15px;margin-bottom:4px}
+.foot{margin-top:26px;color:var(--soft);font-size:12.5px}
+@media (max-width:900px){
+  .graph-layout{grid-template-columns:1fr}
+  .detail{position:static}
+  .progress-row .bar{min-width:110px}
+  .search{min-width:0}
+  .hero h1{font-size:24px}.hero h1 .sub{display:block;margin-left:0}
+  .daybar{grid-template-columns:repeat(2,1fr)}
+  .tips{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">统计学原理 · 2026 秋 · 开卷考</div>
+    <h1>可视化学习中心 <span class="sub">知识图谱 × 学习路径 × 开卷方法</span></h1>
+    <p class="lead" id="lead"></p>
+    <div class="progress-row">
+      <div class="bar"><i id="pbar"></i></div>
+      <b id="pcnt">0 / 39</b>
+      <span class="pct" id="ppct">已掌握 0%</span>
+      <button class="btn small" id="resetBtn">重置进度</button>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-view="graph">知识图谱</button>
+      <button class="tab" data-view="path">学习路径</button>
+      <button class="tab" data-view="open">开卷三遍法</button>
+      <button class="tab" data-view="help">怎么用</button>
+    </nav>
+  </div>
+</div>
+<main class="wrap">
+  <!-- ================= graph ================= -->
+  <section id="view-graph" class="view active">
+    <div class="graph-layout">
+      <div class="card graph-card">
+        <div class="graph-tools">
+          <div class="chips" id="chips"></div>
+          <input id="search" class="search" placeholder="搜索知识点，如：标准差 / 指数 / GDP">
+          <label class="three"><input type="checkbox" id="showLabels"> 显示全部标签</label>
+          <label class="three"><input type="checkbox" id="hotOnly"> 只看重难点</label>
+        </div>
+        <div class="graph-wrap">
+          <svg id="kg" viewBox="0 0 1200 860" role="img" aria-label="统计学原理知识图谱"></svg>
+          <div class="zoom-btns">
+            <button id="zin" title="放大">＋</button>
+            <button id="zout" title="缩小">－</button>
+            <button id="zreset" title="复位" style="font-size:12px">⟲</button>
+          </div>
+          <div class="graph-hint">点击节点看讲解 · 拖动空白处平移 · 右上角缩放</div>
+        </div>
+        <div class="legend">
+          <span><i></i>章 → 知识点（包含）</span>
+          <span><i class="dash"></i>前置依赖（建议先学）</span>
+          <span>● 颜色 = 章</span>
+          <span>★ 高频重难点</span>
+          <span>✓ 绿圈 = 已掌握</span>
+        </div>
+      </div>
+      <aside class="detail card" id="detail">
+        <div class="detail-empty">← 在图上点一个节点开始。<br>建议从第 1 章「总体与总体单位」走起；<br>也可以点上方「学习路径」按章节看。</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= path ================= -->
+  <section id="view-path" class="view">
+    <div class="card">
+      <h2 style="font-size:19px;color:var(--navy)">从 0 开始的三天路线</h2>
+      <div class="daybar">
+        <div class="day"><b>Day 1 · 上午</b><ul><li>第 1–2 章：概念 + 分组</li><li>会算组中值、看累计频数</li></ul></div>
+        <div class="day"><b>Day 1 · 下午 + 晚上</b><ul><li>第 3 章：综合指标</li><li>六种相对 + 平均数 + 变异</li></ul></div>
+        <div class="day"><b>Day 2</b><ul><li>第 4 章 动态数列</li><li>第 5 章 统计指数</li><li>第 6 章 抽样调查</li></ul></div>
+        <div class="day"><b>Day 3 · 考前</b><ul><li>第 7–8 章</li><li>公式卡 + 错题</li></ul></div>
+      </div>
+      <p class="three">顺序不是死规定：开卷考最重要的是「知道每章在哪、公式在哪」。点任意知识点会跳回图谱并打开讲解。</p>
+    </div>
+    <div class="path-grid" id="pathGrid" style="margin-top:14px"></div>
+  </section>
+
+  <!-- ================= open ================= -->
+  <section id="view-open" class="view">
+    <div class="card">
+      <h2 style="font-size:19px;color:var(--navy)">开卷考 · 教材三遍法（90 分钟）</h2>
+      <table style="width:100%;border-collapse:collapse;margin:12px 0;font-size:14px">
+        <tr><th style="background:var(--navy);color:#fff;padding:8px;text-align:left">遍</th><th style="background:var(--navy);color:#fff;padding:8px;text-align:left">时间</th><th style="background:var(--navy);color:#fff;padding:8px;text-align:left">做什么</th><th style="background:var(--navy);color:#fff;padding:8px;text-align:left">完成标志</th></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)">第 1 遍 目录</td><td style="padding:8px;border-bottom:1px solid var(--line)">15 分钟</td><td style="padding:8px;border-bottom:1px solid var(--line)">通读目录，看清八章顺序与章名</td><td style="padding:8px;border-bottom:1px solid var(--line)">合上书能说出八章顺序</td></tr>
+        <tr><td style="padding:8px;border-bottom:1px solid var(--line)">第 2 遍 骨架</td><td style="padding:8px;border-bottom:1px solid var(--line)">40 分钟</td><td style="padding:8px;border-bottom:1px solid var(--line)">逐章快翻：节标题、黑体词、公式框、例题（不抠细节）</td><td style="padding:8px;border-bottom:1px solid var(--line)">每章贴一个标签，说出这章讲什么</td></tr>
+        <tr><td style="padding:8px">第 3 遍 定位</td><td style="padding:8px">35 分钟</td><td style="padding:8px">拿公式卡逐条在教材里找位置，用铅笔写页码、贴便签</td><td style="padding:8px">12 个核心公式都能 30 秒翻到</td></tr>
+      </table>
+      <div class="tips">
+        <div class="tipcard"><h3>四色书签</h3>红 = 公式页（第 3、5、6 章贴最密）<br>黄 = 例题页<br>绿 = 概念/定义页<br>蓝 = 统计表/附表、目录页<br>每章一个章标签：「章号 + 核心词」，如「5 指数」「6 抽样」。</div>
+        <div class="tipcard"><h3>翻书演练 10 个关键词</h3>组中值 / 加权调和平均 / 离散系数 / 首末折半 / 平均发展速度 / 季节比率 / 拉氏帕氏指数 / 抽样平均误差与 Δ=tμ / 相关系数与回归方程 / 支出法 GDP</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= help ================= -->
+  <section id="view-help" class="view">
+    <div class="card">
+      <h2 style="font-size:19px;color:var(--navy)">怎么用这个页面</h2>
+      <ul style="margin:10px 0 0 20px;font-size:14px">
+        <li><b>知识图谱</b>：点大圆（章）看本章知识点清单；点小圆（知识点）看「一句话 + 精讲 + 公式 + 步骤 + 重难点 + 前置」。带 ★ 的是高频重难点；点「标记已掌握」记录进度，存在本机浏览器里。</li>
+        <li><b>学习路径</b>：按 Day 1 → Day 3 的路线点知识点，自动跳回图谱并打开讲解。</li>
+        <li><b>开卷三遍法</b>：先熟悉教材，再回来按图谱过一遍。</li>
+        <li>配套资料：<a href="./courseware.html">《三天速通课》互动版（12 题自测）</a> · 本地还有 Word 讲义与《开卷教材熟悉地图》。</li>
+      </ul>
+      <p style="margin-top:10px;font-size:13px;color:var(--soft)">说明：内容按教材八章整理；章节优先级与「必考」为通用命题规律，非本校考纲。老师划的范围优先。</p>
+      <p style="margin-top:6px;font-size:12.5px;color:var(--soft)">重难点/精讲点整理来源：①《统计学原理》李洁明、祁新娥课件合集（人人文库，610 页，旧版）；② 安徽新华学院 2026 专升本《统计学》考试大纲（参照李洁明第 8 版）的考核知识点。只取内容要点，未迁移旧版页码；与第 9 版不一致处，以你手里的教材为准。小红书“学霸笔记”帖抓取时已 404，未作为内容来源。</p>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h2 style="font-size:19px;color:var(--navy)">从 0 开始学：学习 Skill 推荐（已装到云端 Hermes）</h2>
+      <ul style="margin:10px 0 0 20px;font-size:14px">
+        <li><b>learning-coach</b>（MIT）—— 证据导向的学习教练：诊断 → 排计划 → 检索优先 → 苏格拉底式提问；带间隔复习排程脚本。
+          <a href="https://github.com/SaifMHAlrefay/learning-coach" target="_blank" rel="noopener">仓库</a></li>
+        <li><b>the-learning-skill</b>（MIT）—— 把 agent 变成学习教练：F1–F8 第一性原理底座；可产出笔记、闪卡、测验、学习路线、Anki 卡组。
+          <a href="https://github.com/3239941736/the-learning-skill" target="_blank" rel="noopener">仓库</a></li>
+        <li><b>awesome-claude-study-skills</b>（MIT，6 个小 skill）—— <b>study-session</b>（一次主动回忆学习）、<b>flashcard-writer</b>（闪卡）、<b>exam-quiz</b>（考前 10 题限时测验）、<b>mind-map</b>（思维导图）、<b>study-guide</b>（一页复习指南）、<b>infographic-cheatsheet</b>（信息图速查页）。
+          <a href="https://github.com/Calvinkub/awesome-claude-study-skills" target="_blank" rel="noopener">仓库</a></li>
+        <li><b>tutor</b>（MIT，基于 Matt Pocock 的 teach）—— 多节课的实时 HTML 导师（需 lavish-axi 环境，适合长期课）。
+          <a href="https://github.com/sinitsky96/tutor-skill" target="_blank" rel="noopener">仓库</a></li>
+      </ul>
+      <p style="margin-top:8px;font-size:13px;color:var(--soft)">用法示例：在云 Hermes 里说「用 learning-coach 带我过第 3 章」「用 exam-quiz 给我出统计学测验」「用 mind-map 整理第 5 章」。</p>
+    </div>
+  </section>
+  <div class="foot">统计学原理 · 可视化学习中心　|　数据：8 章 / 39 个知识点 / 20 个高频重难点 / 90 条关系　|　进度保存在本机浏览器（localStorage）</div>
+</main>
+
+<script>
+const DATA = {"chapters": [{"id": "1", "name": "绪论", "sub": "统计是什么、研究谁", "color": "#7C83FD", "goal": "分清总体/样本、标志/指标、参数/统计量"}, {"id": "2", "name": "统计调查与整理", "sub": "数据从哪来、怎么分组", "color": "#38BDF8", "goal": "会算组中值、看累计频数、选对调查方式"}, {"id": "3", "name": "综合指标", "sub": "描述数据：总量、相对、平均、变异", "color": "#E94560", "goal": "六种相对指标 + 三种平均数 + 变异指标"}, {"id": "4", "name": "动态数列", "sub": "同一指标随时间怎么变", "color": "#F59E0B", "goal": "序时平均、速度、最小二乘、季节比率"}, {"id": "5", "name": "统计指数", "sub": "多项目综合变动与因素分解", "color": "#10B981", "goal": "拉氏/帕氏、指数体系、可变构成指数"}, {"id": "6", "name": "抽样调查", "sub": "用样本推断总体", "color": "#8B5CF6", "goal": "抽样误差、区间估计、样本量、Z 检验"}, {"id": "7", "name": "相关与回归", "sub": "两个变量之间有没有关系", "color": "#14B8A6", "goal": "相关系数、回归方程、估计标准误差"}, {"id": "8", "name": "国民经济核算", "sub": "GDP 与国民经济总量", "color": "#FB923C", "goal": "GDP 三种方法、GNI、经济增长率"}], "topics": [{"id": "1-1", "ch": "1", "title": "总体与总体单位", "short": "总体是研究对象的全体；总体单位是组成总体的每一个单位。", "formula": "", "keys": ["总体特征：同质性、大量性、差异性", "总体与总体单位是相对的：研究范围变了，角色可以互换"], "pre": [], "explain": "判断时先问「要研究谁」：被研究的全体是总体，构成它的每个个体是总体单位；研究范围一变，两者可以互换。", "hard": "总体与总体单位是相对而言的：研究全国高校时每所高校是单位，研究某所高校时它就是总体。", "hot": false}, {"id": "1-2", "ch": "1", "title": "标志与指标", "short": "标志说明总体单位的特征；指标说明总体的数量特征。", "formula": "", "keys": ["品质标志（文字，如性别）/ 数量标志（数值，如年龄）", "指标 = 概念 + 数值；数量指标是总量，质量指标是相对数/平均数"], "pre": ["1-1"], "explain": "标志是贴在总体单位身上的标签，指标是站在总体高度算出来的数值；数量标志汇总后可以得到指标数值。", "hard": "易混辨析：品质标志 vs 数量标志；标志说明总体单位，指标说明总体且一定带数值。", "hot": true}, {"id": "1-3", "ch": "1", "title": "参数与统计量", "short": "参数描述总体（通常未知）；统计量是样本的函数，用来推断参数。", "formula": "", "keys": ["总体均值 μ、总体成数 P 是参数", "样本均值 x̄、样本成数 p 是统计量"], "pre": ["1-1"], "explain": "参数是总体的「真值」（通常未知），统计量是样本算出来的值（随样本而变）；推断就是拿会变的统计量去估计不变的参数。", "hard": "μ、P 是参数，x̄、p 是统计量；参数不变，统计量随样本变化。", "hot": false}, {"id": "1-4", "ch": "1", "title": "统计工作过程", "short": "统计设计 → 统计调查 → 统计整理 → 统计分析。", "formula": "", "keys": ["四个阶段按顺序记", "统计工作的成果是统计资料，统计学是方法论"], "pre": [], "explain": "统计调查是基础，统计整理是承前启后的中间环节，统计分析让感性认识上升到理性认识。", "hard": "按顺序记：统计设计 → 统计调查 → 统计整理 → 统计分析；调查是基础，整理是中间。", "hot": false}, {"id": "2-1", "ch": "2", "title": "统计调查方式", "short": "统计报表、普查、重点调查、典型调查、抽样调查。", "formula": "", "keys": ["重点调查：选总量占比大的单位；典型调查：选有代表性的单位", "抽样调查：随机原则，用样本推断总体"], "pre": ["1-4"], "explain": "按「调查范围 + 选单位方式」记：普查是全面调查；抽样调查按随机原则；重点调查选在总量中占大头的单位；典型调查选有代表性的单位。", "hard": "易混：重点调查（量大）vs 典型调查（有代表性）；调查单位（登记标志的承担者）vs 填报单位（上报资料的单位）。", "hot": false}, {"id": "2-2", "ch": "2", "title": "统计分组", "short": "按一种或多种标志把总体分成若干组；原则是互斥、完备。", "formula": "", "keys": ["品质标志分组 / 数量标志分组", "数量标志分组：单项式分组（一个值一组）/ 组距式分组（一个区间一组）"], "pre": ["1-2"], "explain": "分组标志要把现象的本质差异分开：品质分组按属性，数量分组按数值；选择标志看研究目的、本质特征和具体经济条件。", "hard": "基本原则：组内同质、组间异质（互斥、完备）；简单分组 vs 复合分组。", "hot": false}, {"id": "2-3", "ch": "2", "title": "组距与组中值", "short": "组距数列用组中值代表这一组的数值。", "formula": "组距 = 上限 − 下限　　组中值 =（上限 + 下限）÷ 2", "keys": ["开口组：缺下限 = 上限 − 邻组组距/2；缺上限 = 下限 + 邻组组距/2", "组数 k ≈ 1 + 3.322 lg N"], "pre": ["2-2"], "explain": "组中值是假定组内均匀分布时的代表值：上下限取中点；开口组借用相邻组组距推算。", "hard": "高频计算：组距=上限−下限；组中值=(上限+下限)/2；开口组组中值；组数 k≈1+3.322lgN。", "steps": ["① 写组距 = 上限 − 下限", "② 算组中值 = (上限 + 下限) ÷ 2", "③ 开口组用邻组组距的一半补齐"], "hot": true}, {"id": "2-4", "ch": "2", "title": "分配数列与累计频数", "short": "各组频数按顺序排列；累计频数分向上累计和向下累计。", "formula": "频率 = f ÷ Σf", "keys": ["向上累计：该组上限以下；向下累计：该组下限以上", "频数 f 可以做权数，频率也可以"], "pre": ["2-2", "2-3"], "explain": "向上累计是「小于该组上限」的合计；向下累计是「大于等于某组下限」的合计，常用来找中位数所在组。", "hard": "易混：向上累计（小于该组上限）/ 向下累计（大于等于该组下限）；频率合计为 100%（或 1）。", "hot": false}, {"id": "2-5", "ch": "2", "title": "统计表", "short": "统计表 = 总标题 + 行标题（主词）+ 列标题（宾词）+ 指标数值。", "formula": "", "keys": ["主宾分明、标题简明、数字对齐、计量单位标清楚"], "pre": ["2-4"], "explain": "统计表先分区主词（说明谁）与宾词（说明什么指标），再填数值；结构包括表头、表体、表外附加。", "hard": "主词（横行标题）vs 宾词（纵栏标题）；单位、时间、总标题别丢。", "hot": false}, {"id": "3-1", "ch": "3", "title": "总量指标：时期与时点", "short": "总量指标反映总体规模；分时期指标和时点指标。", "formula": "", "keys": ["时期指标可加、与时期长短有关（GDP、产量）", "时点指标不同时点直接相加无意义、与时间间隔无关（人口、库存）"], "pre": ["1-2"], "explain": "判断时期还是时点，看数值是不是「一段时间的累计」：GDP、产量是时期指标；人口、库存是时点指标。", "hard": "时期指标可加、与时期长短有关；时点指标不可直接相加、与时间间隔无关。", "hot": false}, {"id": "3-2", "ch": "3", "title": "六种相对指标", "short": "用两个有联系的指标对比，反映结构、比例、速度、强度等。", "formula": "结构=部分/总体；比例=部分/另一部分；比较=某空间/另一空间；动态=报告期/基期；强度=某总量/另一有联系的总量", "keys": ["强度相对指标：人均 GDP、人口密度（有正指标、逆指标）", "相对指标计算要注意可比性"], "pre": ["3-1"], "explain": "先看分子分母关系：部分/总体=结构，部分/部分=比例，空间对比=比较，时间对比=动态，两个性质不同但有联系的总量=强度；结构相对数合计应为 100%，可自检。", "hard": "易混：比例相对（部分/部分）vs 比较相对（空间对比）；强度相对有正指标、逆指标。", "hot": false}, {"id": "3-3", "ch": "3", "title": "计划完成程度", "short": "实际完成数 ÷ 计划数；计划以增减率给出时用 (1±实际)÷(1±计划)。", "formula": "提高率：(1 + 实际提高率) ÷ (1 + 计划提高率)　　降低率：(1 − 实际降低率) ÷ (1 − 计划降低率)", "keys": ["成本降低类指标：完成程度 < 100% 说明超额完成"], "pre": ["3-2"], "explain": "计划给的是增减率时，把基期看作 100%：提高看 (1+实际)/(1+计划)，降低看 (1−实际)/(1−计划)。", "hard": "易错：成本降低类指标完成程度 <100% 才是超额完成。", "steps": ["① 看计划是提高率还是降低率", "② 套 (1±实际)/(1±计划)", "③ 写百分数并说明是否超额完成"], "hot": true}, {"id": "3-4", "ch": "3", "title": "算术平均数", "short": "总量 ÷ 单位数；加权形式 x̄ = Σxf ÷ Σf。", "formula": "x̄ = Σx ÷ n（简单）　　x̄ = Σxf ÷ Σf（加权）", "keys": ["Σ(x − x̄) = 0；Σ(x − x̄)² 最小", "已知各组单位数 f 时用加权算术平均；权数同比例变化，平均数不变"], "pre": ["2-3"], "explain": "加权算术平均 =（各组标志值×权数）之和 ÷ 权数之和；权数可以是频数或频率；已知各组单位数 f 时用算术平均。", "hard": "重难点：权数选择（给 f 用算术、给 m=xf 用调和）；Σ(x−x̄)=0、Σ(x−x̄)² 最小。", "steps": ["① 用组中值代表各组", "② 列表算 Σxf 与 Σf", "③ x̄ = Σxf ÷ Σf"], "hot": true}, {"id": "3-5", "ch": "3", "title": "调和平均与几何平均", "short": "已知标志总量 m 时用调和平均；比率连乘时用几何平均。", "formula": "x̄_h = Σm ÷ Σ(m/x)　　x̄_G = 〈ⁿ√(x₁·x₂·…·xₙ)〉", "keys": ["已知 f 用算术，已知 m 用调和", "平均发展速度用几何平均"], "pre": ["3-4"], "explain": "题目给的是「每斤多少钱 + 总金额」而非斤数时用调和平均；比率连乘、平均发展速度用几何平均。", "hard": "应用情景：买菜例题（2 元/斤、2.5 元/斤 → 调和平均）；平均速度 → 几何平均。", "hot": false}, {"id": "3-6", "ch": "3", "title": "中位数与众数", "short": "中位数是位置居中的数；众数是出现次数最多的数。", "formula": "Me = L + (Σf/2 − Sₘ₋₁)/f_m × i；Mo = L + (f_m−fₘ₋₁)/[(f_m−fₘ₋₁)+(f_m−fₘ₊₁)] × i", "keys": ["右偏（正偏）Mo < Me < x̄；左偏（负偏）x̄ < Me < Mo", "经验关系：x̄ − Mo ≈ 3(x̄ − Me)"], "pre": ["2-4", "3-4"], "explain": "中位数按位置找：Σf/2 落在哪组就是中位数组，再用插值公式；众数找最高频组，等距分组用前后组频数差插值（不等距用频数密度 f/i）。", "hard": "高频计算：组距数列 Me、Mo；偏态关系 x̄ − Mo ≈ 3(x̄ − Me)。", "steps": ["① 算累计频数，找 Σf/2 所在组", "② Me = L + (Σf/2 − Sₘ₋₁)/f_m × i", "③ 找最高频组，代入 Mo 公式"], "hot": true}, {"id": "3-7", "ch": "3", "title": "变异指标", "short": "衡量数据离散程度：全距、平均差、方差、标准差、离散系数。", "formula": "σ = √[Σ(x − x̄)²f ÷ Σf]　　V = σ ÷ x̄ × 100%", "keys": ["均值相同比标准差；均值不同比离散系数（小者更稳定）", "是非标志（0–1）：σ² = p(1 − p)"], "pre": ["3-4"], "explain": "方差是离差平方的平均，标准差是它的平方根；比较稳定程度：同量纲同均值比标准差，否则比离散系数 V=σ/x̄。", "hard": "重难点：离散系数（无量纲）比较不同均值/量纲；A.D. ≤ σ；是非标志 σ²=p(1−p)；四分位差 Q.D.=Q₃−Q₁。", "hot": true}, {"id": "4-1", "ch": "4", "title": "序时平均数", "short": "时间数列的平均水平；时点数列用首末折半。", "formula": "时期数列 ā = Σa/n；间断时点（间隔相等）ā = (a₁/2 + a₂ + … + aₙ/2) ÷ (n − 1)", "keys": ["首末折半的分母是 n − 1（n 为时点个数）", "相对数/平均数数列：分子、分母分别求序时平均再相除"], "pre": ["3-4"], "explain": "时期数列直接平均；时点数列是「某一时刻的存量」，间隔相等时首末折半（两端各取一半，除以 n−1），间隔不等时用间隔长度加权。", "hard": "重难点：首末折半（间隔相等）/ 加权（间隔不等）；相对数、平均数数列要分子分母分别算再相除。", "steps": ["① 判时期数列还是时点数列", "② 时点看间隔是否相等", "③ 选公式：Σa/n 或 (a₁/2+…+aₙ/2)/(n−1) 或加权"], "hot": true}, {"id": "4-2", "ch": "4", "title": "增长量", "short": "增长量 = 报告期水平 − 基期水平；分逐期与累计。", "formula": "逐期 aᵢ − aᵢ₋₁；累计 aᵢ − a₀；平均增长量 = (aₙ − a₀)/n", "keys": ["逐期增长量之和 = 累计增长量"], "pre": ["4-1"], "explain": "逐期增长量是本期减上期，累计增长量是本期减最初；逐期之和正好等于累计，可以自检。", "hard": "易错：平均增长量的分母是期数 n；年距增长量 = 报告期 − 上年同期。", "hot": false}, {"id": "4-3", "ch": "4", "title": "发展速度与增长速度", "short": "发展速度 = 报告期/基期；增长速度 = 发展速度 − 1。", "formula": "环比 aᵢ/aᵢ₋₁；定基 aᵢ/a₀", "keys": ["环比发展速度连乘 = 定基发展速度（同一基期）", "「翻 m 番」= 变为原来的 2ᵐ 倍"], "pre": ["4-2"], "explain": "发展速度=报告期/基期；增长速度=发展速度−1。定基发展速度等于各期环比发展速度的连乘。", "hard": "定基与环比换算（环比连乘=定基）；增长 1% 的绝对值=基期水平/100。", "hot": false}, {"id": "4-4", "ch": "4", "title": "平均发展速度", "short": "各期环比发展速度的几何平均数。", "formula": "ⁿ√(aₙ ÷ a₀)；平均增长速度 = 平均发展速度 − 1", "keys": ["平均增长速度 ≠ 各期增长速度的算术平均"], "pre": ["3-5", "4-3"], "explain": "平均发展速度是环比发展速度的几何平均（水平法），只保证最后一年达到水平；若计划按累计总量制定，用方程法（累计法）。", "hard": "必考：ⁿ√(aₙ/a₀)，别用算术平均；平均增长速度=平均发展速度−1。", "hot": true}, {"id": "4-5", "ch": "4", "title": "最小二乘趋势", "short": "用直线 ŷ = a + bt 拟合时间趋势并预测。", "formula": "b = Σ(t − t̄)(y − ȳ)/Σ(t − t̄)²；a = ȳ − b·t̄；Σt = 0 时 b = Σty/Σt²，a = Σy/n", "keys": ["t 取对称值使 Σt = 0；奇数项 t=0 是中间年，偶数项 t=0 落在中间两期之间"], "pre": ["4-1"], "explain": "最小二乘让 Σ(y−ŷ)² 最小；t 对称取值使 Σt=0 时，b=Σty/Σt²、a=Σy/n。", "hard": "重难点：t 的对称取法（奇数项 0 在中间；偶数项 0 落在中间两期之间）；预测时对齐年份。", "steps": ["① 取 t 使 Σt=0", "② 算 Σty、Σt²", "③ b=Σty/Σt²、a=Σy/n", "④ 写方程，代目标年份预测"], "hot": true}, {"id": "4-6", "ch": "4", "title": "季节比率", "short": "各月（季）平均水平与总平均水平的比值。", "formula": "季节比率 = 同月平均数 ÷ 总平均数 × 100%　（合计调整到 1200% 或 400%）", "keys": ["总平均数分母 = 年数 × 每年期数（月 12 期 / 季 4 期）"], "pre": ["4-1"], "explain": "季节比率 = 同月（季）平均数 ÷ 全期总平均数；季节比率合计应等于 1200%（月）或 400%（季），不等就按比例调整。", "hard": "易错：总平均分母 = 年数 × 每年期数（月 12 / 季 4）；调整系数 = 目标合计（月 1200% / 季 400%）÷ 实际合计。", "steps": ["① 求同月（季）平均数", "② 求总平均数 = 全部数据 ÷ (年数×每年期数)", "③ 季节比率 = 同月平均 ÷ 总平均 × 100%", "④ 合计不为 1200%/400% 就调整"], "hot": false}, {"id": "5-1", "ch": "5", "title": "统计指数概念", "short": "指数是反映现象数量对比的相对数；狭义指复杂现象综合变动的相对数。", "formula": "", "keys": ["个体指数 vs 总指数；数量指标指数 vs 质量指标指数", "定基指数、环比指数"], "pre": ["4-3"], "explain": "指数是相对数；狭义指数专门衡量不能直接相加的复杂现象的综合变动。个体指数是单项对比，总指数是综合对比。", "hard": "易混：数量指标指数（产量、销量）vs 质量指标指数（价格、成本）；同度量因素。", "hot": false}, {"id": "5-2", "ch": "5", "title": "综合指数（拉氏/帕氏）", "short": "把不能直接相加的现象化成可加的总值再对比。", "formula": "I_q = Σp₀q₁ ÷ Σp₀q₀（数量，拉氏）；I_p = Σp₁q₁ ÷ Σp₀q₁（质量，帕氏）", "keys": ["口诀「数基质报」：数量指数用基期质量作同度量，质量指数用报告期数量作同度量"], "pre": ["5-1"], "explain": "综合指数先「综合」再对比：用同度量因素把不能加的指标乘成总值；数量指数固定基期价格（拉氏），质量指数固定报告期数量（帕氏）。", "hard": "必背：I_q=Σp₀q₁/Σp₀q₀（数量·拉氏）；I_p=Σp₁q₁/Σp₀q₁（质量·帕氏）；口诀「数基质报」。", "steps": ["① 判数量指标还是质量指标", "② 选同度量因素的固定期", "③ 算 Σp₀q₀、Σp₀q₁、Σp₁q₁", "④ 写指数并验算"], "hot": true}, {"id": "5-3", "ch": "5", "title": "平均指标指数（平均数指数）", "short": "对个体指数加权平均，是综合指数的变形。", "formula": "算术平均指数 Σ[(q₁/q₀)p₀q₀] ÷ Σp₀q₀；调和平均指数 Σp₁q₁ ÷ Σ[(p₀/p₁)p₁q₁]", "keys": ["权数：算术平均用 p₀q₀；调和平均用 p₁q₁"], "pre": ["5-2"], "explain": "平均指标指数（平均数指数）是对个体指数加权平均：数量指数用基期总值 p₀q₀ 作权数（加权算术），质量指数用报告期总值 p₁q₁ 作权数（加权调和）。", "hard": "易混：平均指数是综合指数的变形；权数选基期还是报告期要与指数类型匹配。", "hot": false}, {"id": "5-4", "ch": "5", "title": "平均指标对比指数", "short": "总平均数变动 = 各组水平变动 × 结构变动。", "formula": "可变 = 固定 × 结构影响；固定构成用报告期人数 f₁", "keys": ["可变构成 = (Σx₁f₁/Σf₁)/(Σx₀f₀/Σf₀)", "固定构成 = (Σx₁f₁/Σf₁)/(Σx₀f₁/Σf₁)；结构影响 = (Σx₀f₁/Σf₁)/(Σx₀f₀/Σf₀)"], "pre": ["3-4", "5-3"], "explain": "总平均工资变了，可能因为各组工资变了（固定构成），也可能因为人多去了高工资组（结构影响）：可变构成=固定构成×结构影响。", "hard": "公式：固定构成指数用报告期人数 f₁ 作权数；结构影响指数固定各组水平为基期 x₀；三指数乘积关系要会验算。", "hot": true}, {"id": "5-5", "ch": "5", "title": "指数体系与因素分析", "short": "总变动 = 各因素变动的乘积；差额也对应分解。", "formula": "Σp₁q₁/Σp₀q₀ = I_q × I_p；Σp₁q₁ − Σp₀q₀ = (Σp₀q₁ − Σp₀q₀) + (Σp₁q₁ − Σp₀q₁)", "keys": ["销售额指数 = 销售量指数 × 价格指数"], "pre": ["5-2"], "explain": "销售额指数=销售量指数×价格指数，绝对额也满足同样的分解；按「先数量后质量」做因素分析。", "hard": "重难点：差额分解方向：销量影响=Σp₀q₁−Σp₀q₀；价格影响=Σp₁q₁−Σp₀q₁；两影响相加=总变动。", "steps": ["① 算三个总值", "② 算三个指数", "③ 验算乘积", "④ 差额分解并写结论"], "hot": true}, {"id": "6-1", "ch": "6", "title": "抽样平均误差", "short": "样本统计量的标准差，衡量抽样误差的一般水平。", "formula": "重复 μ = σ/√n；不重复 μ = √[σ²/n × (1 − n/N)]；成数 μ_p = √[p(1−p)/n]", "keys": ["σ 未知用样本标准差代替；不重复乘有限总体修正系数"], "pre": ["3-7"], "explain": "抽样平均误差是样本统计量的标准差：σ/√n（重复），不重复乘 √(1−n/N)；它衡量样本估计值的精度。", "hard": "重难点：重复 vs 不重复公式；σ 未知用样本标准差代替；有限总体修正系数。", "steps": ["① 判重复 / 不重复", "② 选公式算 μ", "③ 核对 σ 是否未知（未知用样本标准差）"], "hot": true}, {"id": "6-2", "ch": "6", "title": "极限误差与区间估计", "short": "区间估计 = 点估计 ± 极限误差（Δ = tμ）。", "formula": "Δ = t·μ；x̄ − Δ ≤ X̄ ≤ x̄ + Δ", "keys": ["t=1.96 → 95%；t=2 → 95.45%；t=2.58 → 99%", "成数区间同理：p ± Δ"], "pre": ["6-1"], "explain": "极限误差 Δ=t·μ；区间=点估计±Δ。t=1.96 对应 95%，t=2 对应 95.45%，t=2.58 对应 99%。", "hard": "易混：置信度与 t 的对应；均值区间和成数区间的形式；置信区间的频率解释。", "hot": true}, {"id": "6-3", "ch": "6", "title": "必要样本容量", "short": "给定误差和置信度下所需的最少样本量。", "formula": "均值重复：n = t²σ²/Δ²；均值不重复：n = t²σ²N/(Δ²N + t²σ²)；成数重复：n = t²p(1−p)/Δ²", "keys": ["结果不是整数时向上取整；p 未知取 0.5"], "pre": ["6-2"], "explain": "由 Δ=t·μ 反解 n：误差要求越小、置信度越高、总体越分散，需要的样本越大；结果向上取整。", "hard": "公式：n=t²σ²/Δ²（重复）；n=t²σ²N/(Δ²N+t²σ²)（不重复）；成数未知取 p=0.5。", "hot": true}, {"id": "6-4", "ch": "6", "title": "假设检验", "short": "先设 H₀、H₁，再算统计量与临界值比较。", "formula": "Z = (x̄ − μ₀)/(σ/√n)；Z = (p − p₀)/√[p₀(1−p₀)/n]", "keys": ["α 是弃真概率；双侧 |Z| > 1.96（α=0.05）拒绝 H₀", "“不拒绝 H₀”不等于“H₀ 正确”"], "pre": ["6-1"], "explain": "先设 H₀/H₁，再算统计量；与临界值比：落在拒绝域就拒绝 H₀。α 是弃真概率；不拒绝 H₀ 不等于 H₀ 正确。", "hard": "重难点：Z 统计量（均值/成数）；单双侧临界值（0.05 双侧 1.96、单侧 1.645）；α 与 β。", "steps": ["① 写 H₀、H₁", "② 选统计量并算值", "③ 定临界值/拒绝域", "④ 比较并写结论"], "hot": true}, {"id": "6-5", "ch": "6", "title": "抽样组织方式", "short": "简单随机、分层、等距、整群、多阶段五种概率抽样方式。", "formula": "", "keys": ["分层抽样误差通常最小；整群抽样误差取决于群间差异（群间差异大则误差大）"], "pre": ["6-1"], "explain": "分层抽样层内差异小、层间差异大，误差通常最小；整群抽样以群为单位抽，若群内差异大、群间差异小（每群像总体的缩影）误差较小，反之群内同质、群间差异大时误差较大；等距抽样按固定间隔抽取。", "hard": "易混：分层 vs 整群；等距（机械）抽样；多阶段抽样。", "hot": false}, {"id": "7-1", "ch": "7", "title": "相关系数", "short": "衡量两个变量线性相关的方向和强度。", "formula": "r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² · Σ(y − ȳ)²]", "keys": ["−1 ≤ r ≤ 1；r = 0 只说明不存在线性相关", "r 无单位；r 与 b 同号"], "pre": ["3-7"], "explain": "r 只看线性相关的方向与强度：r>0 正相关，r<0 负相关，|r| 越接近 1 越强；r=0 只说明没有线性相关。", "hard": "重难点：r 的取值/符号/强度；相关≠因果；用简化式 (nΣxy−ΣxΣy)/√[(nΣx²−(Σx)²)(nΣy²−(Σy)²)] 计算。", "steps": ["① 列表算 Σx, Σy, Σxy, Σx², Σy²", "② 代 r 的简化公式", "③ 看符号与绝对值判断方向与强度"], "hot": true}, {"id": "7-2", "ch": "7", "title": "一元线性回归", "short": "用一条直线方程描述 x 对 y 的平均影响。", "formula": "ŷ = a + bx；b = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)²；a = ȳ − b·x̄", "keys": ["b 的含义：x 每增 1 单位，y 平均变动 b 个单位（b>0 增加、b<0 减少）", "回归直线经过 (x̄, ȳ)；Σ(y − ŷ) = 0"], "pre": ["3-4", "7-1"], "explain": "最小二乘找一条使残差平方和最小的直线；b=Σ(x−x̄)(y−ȳ)/Σ(x−x̄)²，a=ȳ−b·x̄；b 是「x 每增 1 单位，y 平均变化 b」。", "hard": "重难点：b 的解释（必须带「平均」）；回归线过 (x̄,ȳ)；r 与 b 同号。", "steps": ["① 算 Σx, Σy, Σxy, Σx²", "② b=(nΣxy−ΣxΣy)/(nΣx²−(Σx)²)", "③ a=ȳ−b·x̄", "④ 写方程并解释 b"], "hot": true}, {"id": "7-3", "ch": "7", "title": "估计标准误差与可决系数", "short": "估计标准误差衡量拟合误差；r² 衡量解释比例。", "formula": "S_yx = √[Σ(y − ŷ)²/(n − 2)]；r² = 1 − Σ(y − ŷ)²/Σ(y − ȳ)²", "keys": ["r² 表示 y 的变动中能被 x 解释的比例；估计标准误差分母是 n − 2"], "pre": ["7-2"], "explain": "r² 是回归能解释的变异占总变异的比例；估计标准误差 S_yx 衡量残差平均大小，分母是 n−2。", "hard": "易错：估计标准误差分母 n−2；一元线性回归中 r² = r 的平方。", "hot": true}, {"id": "7-4", "ch": "7", "title": "曲线回归", "short": "非线性关系通过变量变换化为一元线性回归。", "formula": "指数曲线 ŷ = a·bˣ 取对数后线性化", "keys": ["常见：二次曲线、指数曲线、幂函数；用相关指数 R² 看拟合优度"], "pre": ["7-2"], "explain": "非线性曲线可先做变量变换（如取对数），化成线性回归后再还原参数；用相关指数 R² 评价拟合。", "hard": "了解：二次曲线、指数曲线、幂函数；变换后注意参数还原。", "hot": false}, {"id": "8-1", "ch": "8", "title": "GDP 三种核算方法", "short": "生产法、收入法、支出法三个角度看同一个 GDP。", "formula": "生产法 = 总产出 − 中间投入　　收入法 = 劳动者报酬 + 生产税净额 + 固定资产折旧 + 营业盈余　　支出法 = 最终消费支出 + 资本形成总额 + 货物和服务净出口", "keys": ["资本形成总额 = 固定资本形成 + 存货增加；净出口 = 出口 − 进口", "三种方法理论上结果一致"], "pre": ["3-1"], "explain": "同一笔 GDP 可从三面看：生产（总产出−中间投入）、收入（劳动者报酬+生产税净额+固定资产折旧+营业盈余）、支出（最终消费+资本形成总额+净出口）。", "hard": "必考：收入法四项；支出法「净出口=出口−进口」；三种方法理论相等。", "steps": ["① 看题目给的是产值、收入还是支出", "② 选对应公式", "③ 代入计算，核对是否相等"], "hot": true}, {"id": "8-2", "ch": "8", "title": "GNI 等总量指标", "short": "GNI = GDP + 来自国外的净要素收入。", "formula": "GNI = GDP + 来自国外的净要素收入；NNI = GNI − 固定资产折旧", "keys": ["GDP 国土原则（常住单位）；GNI 国民原则（按本国常住单位核算，不以国籍为准）"], "pre": ["8-1"], "explain": "GDP 按国土原则（常住单位）核算；GNI 按国民原则（同样按常住单位核算，不以国籍为准）= GDP + 来自国外的净要素收入。", "hard": "易混：GDP vs GNI；NNI = GNI − 固定资产折旧；国民可支配收入 = GNI + 国外经常转移净额。", "hot": false}, {"id": "8-3", "ch": "8", "title": "经济增长率", "short": "按不变价 GDP 计算的实际增长速度。", "formula": "经济增长率 =（报告期不变价 GDP ÷ 基期不变价 GDP − 1）× 100%", "keys": ["不变价（可比价）剔除价格变动影响；与平均发展速度联系"], "pre": ["4-4", "8-1"], "explain": "实际增长率要用不变价（可比价）GDP 计算，剔除价格变动；公式=(报告期不变价 GDP ÷ 基期不变价 GDP − 1)。", "hard": "易混：现价 vs 不变价；经济增长率与平均发展速度的联系。", "hot": false}], "edges": [{"a": "root", "b": "1", "type": "root"}, {"a": "root", "b": "2", "type": "root"}, {"a": "root", "b": "3", "type": "root"}, {"a": "root", "b": "4", "type": "root"}, {"a": "root", "b": "5", "type": "root"}, {"a": "root", "b": "6", "type": "root"}, {"a": "root", "b": "7", "type": "root"}, {"a": "root", "b": "8", "type": "root"}, {"a": "1", "b": "1-1", "type": "part"}, {"a": "1", "b": "1-2", "type": "part"}, {"a": "1-1", "b": "1-2", "type": "pre"}, {"a": "1", "b": "1-3", "type": "part"}, {"a": "1-1", "b": "1-3", "type": "pre"}, {"a": "1", "b": "1-4", "type": "part"}, {"a": "2", "b": "2-1", "type": "part"}, {"a": "1-4", "b": "2-1", "type": "pre"}, {"a": "2", "b": "2-2", "type": "part"}, {"a": "1-2", "b": "2-2", "type": "pre"}, {"a": "2", "b": "2-3", "type": "part"}, {"a": "2-2", "b": "2-3", "type": "pre"}, {"a": "2", "b": "2-4", "type": "part"}, {"a": "2-2", "b": "2-4", "type": "pre"}, {"a": "2-3", "b": "2-4", "type": "pre"}, {"a": "2", "b": "2-5", "type": "part"}, {"a": "2-4", "b": "2-5", "type": "pre"}, {"a": "3", "b": "3-1", "type": "part"}, {"a": "1-2", "b": "3-1", "type": "pre"}, {"a": "3", "b": "3-2", "type": "part"}, {"a": "3-1", "b": "3-2", "type": "pre"}, {"a": "3", "b": "3-3", "type": "part"}, {"a": "3-2", "b": "3-3", "type": "pre"}, {"a": "3", "b": "3-4", "type": "part"}, {"a": "2-3", "b": "3-4", "type": "pre"}, {"a": "3", "b": "3-5", "type": "part"}, {"a": "3-4", "b": "3-5", "type": "pre"}, {"a": "3", "b": "3-6", "type": "part"}, {"a": "2-4", "b": "3-6", "type": "pre"}, {"a": "3-4", "b": "3-6", "type": "pre"}, {"a": "3", "b": "3-7", "type": "part"}, {"a": "3-4", "b": "3-7", "type": "pre"}, {"a": "4", "b": "4-1", "type": "part"}, {"a": "3-4", "b": "4-1", "type": "pre"}, {"a": "4", "b": "4-2", "type": "part"}, {"a": "4-1", "b": "4-2", "type": "pre"}, {"a": "4", "b": "4-3", "type": "part"}, {"a": "4-2", "b": "4-3", "type": "pre"}, {"a": "4", "b": "4-4", "type": "part"}, {"a": "3-5", "b": "4-4", "type": "pre"}, {"a": "4-3", "b": "4-4", "type": "pre"}, {"a": "4", "b": "4-5", "type": "part"}, {"a": "4-1", "b": "4-5", "type": "pre"}, {"a": "4", "b": "4-6", "type": "part"}, {"a": "4-1", "b": "4-6", "type": "pre"}, {"a": "5", "b": "5-1", "type": "part"}, {"a": "4-3", "b": "5-1", "type": "pre"}, {"a": "5", "b": "5-2", "type": "part"}, {"a": "5-1", "b": "5-2", "type": "pre"}, {"a": "5", "b": "5-3", "type": "part"}, {"a": "5-2", "b": "5-3", "type": "pre"}, {"a": "5", "b": "5-4", "type": "part"}, {"a": "3-4", "b": "5-4", "type": "pre"}, {"a": "5-3", "b": "5-4", "type": "pre"}, {"a": "5", "b": "5-5", "type": "part"}, {"a": "5-2", "b": "5-5", "type": "pre"}, {"a": "6", "b": "6-1", "type": "part"}, {"a": "3-7", "b": "6-1", "type": "pre"}, {"a": "6", "b": "6-2", "type": "part"}, {"a": "6-1", "b": "6-2", "type": "pre"}, {"a": "6", "b": "6-3", "type": "part"}, {"a": "6-2", "b": "6-3", "type": "pre"}, {"a": "6", "b": "6-4", "type": "part"}, {"a": "6-1", "b": "6-4", "type": "pre"}, {"a": "6", "b": "6-5", "type": "part"}, {"a": "6-1", "b": "6-5", "type": "pre"}, {"a": "7", "b": "7-1", "type": "part"}, {"a": "3-7", "b": "7-1", "type": "pre"}, {"a": "7", "b": "7-2", "type": "part"}, {"a": "3-4", "b": "7-2", "type": "pre"}, {"a": "7-1", "b": "7-2", "type": "pre"}, {"a": "7", "b": "7-3", "type": "part"}, {"a": "7-2", "b": "7-3", "type": "pre"}, {"a": "7", "b": "7-4", "type": "part"}, {"a": "7-2", "b": "7-4", "type": "pre"}, {"a": "8", "b": "8-1", "type": "part"}, {"a": "3-1", "b": "8-1", "type": "pre"}, {"a": "8", "b": "8-2", "type": "part"}, {"a": "8-1", "b": "8-2", "type": "pre"}, {"a": "8", "b": "8-3", "type": "part"}, {"a": "4-4", "b": "8-3", "type": "pre"}, {"a": "8-1", "b": "8-3", "type": "pre"}]};
+const chapters = DATA.chapters, topics = DATA.topics, edges = DATA.edges;
+const byId = {};
+chapters.forEach(c => byId[c.id] = c);
+topics.forEach(t => byId[t.id] = t);
+const CHCOLOR = {};
+chapters.forEach(c => CHCOLOR[c.id] = c.color);
+const chTopics = {};
+topics.forEach(t => { (chTopics[t.ch] = chTopics[t.ch] || []).push(t); });
+
+/* ---------- progress ---------- */
+let mastered = new Set();
+try { mastered = new Set(JSON.parse(localStorage.getItem('statskg_mastered') || '[]')); } catch(e) {}
+function saveMastered(){ try { localStorage.setItem('statskg_mastered', JSON.stringify([...mastered])); } catch(e){} }
+
+function updateProgress(){
+  const n = topics.filter(t => mastered.has(t.id)).length;
+  const total = topics.length;
+  document.getElementById('pbar').style.width = (n/total*100) + '%';
+  document.getElementById('pcnt').textContent = n + ' / ' + total;
+  document.getElementById('ppct').textContent = '已掌握 ' + Math.round(n/total*100) + '%';
+}
+
+/* ---------- layout ---------- */
+const SVGNS = 'http://www.w3.org/2000/svg';
+const W = 1200, H = 860, CX = 600, CY = 430;
+const pos = {};
+const chRx = 300, chRy = 185;
+chapters.forEach((c, i) => {
+  const ang = -90 + i * 45;
+  const a = ang * Math.PI / 180;
+  pos[c.id] = { x: CX + chRx * Math.cos(a), y: CY + chRy * Math.sin(a), ang: ang };
+});
+Object.keys(chTopics).forEach(ch => {
+  const list = chTopics[ch], base = pos[ch].ang, m = list.length;
+  list.forEach((t, j) => {
+    const off = (m > 1) ? (j - (m - 1) / 2) * (44 / (m - 1)) : 0;
+    const d = 100 + (j % 2) * 52;
+    const a = (base + off) * Math.PI / 180;
+    pos[t.id] = { x: CX + (chRx + d) * Math.cos(a), y: CY + (chRy + d) * Math.sin(a), ang: base + off };
+  });
+});
+pos['root'] = { x: CX, y: CY };
+
+/* ---------- svg helpers ---------- */
+function svgEl(tag, attrs){
+  const el = document.createElementNS(SVGNS, tag);
+  if (attrs) for (const k in attrs) el.setAttribute(k, attrs[k]);
+  return el;
+}
+const svg = document.getElementById('kg');
+let vb = { x: 0, y: 0, w: W, h: H };
+function applyVB(){ svg.setAttribute('viewBox', [vb.x, vb.y, vb.w, vb.h].join(' ')); }
+
+/* ---------- edges ---------- */
+const edgeEls = [];
+const edgeLayer = svgEl('g', { id: 'edges' });
+const nodeLayer = svgEl('g', { id: 'nodes' });
+svg.appendChild(edgeLayer); svg.appendChild(nodeLayer);
+
+edges.forEach(e => {
+  const a = pos[e.a], b = pos[e.b];
+  let d;
+  if (e.type === 'pre') {
+    const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
+    const cx = mx + (CX - mx) * 0.28, cy = my + (CY - my) * 0.28;
+    d = `M ${a.x} ${a.y} Q ${cx} ${cy} ${b.x} ${b.y}`;
+  } else {
+    d = `M ${a.x} ${a.y} L ${b.x} ${b.y}`;
+  }
+  const p = svgEl('path', { d: d, class: 'edge ' + e.type });
+  p.dataset.a = e.a; p.dataset.b = e.b; p.dataset.type = e.type;
+  edgeLayer.appendChild(p);
+  edgeEls.push(p);
+});
+
+/* ---------- nodes ---------- */
+const nodeEls = {};
+function makeNode(id, kind){
+  const p = pos[id];
+  const g = svgEl('g', { class: 'node ' + kind });
+  g.dataset.id = id;
+  let r, fill, stroke;
+  if (kind === 'root') { r = 44; fill = '#1c3e6b'; stroke = '#e94560'; }
+  else if (kind === 'chapter') { r = 24; fill = CHCOLOR[id]; stroke = '#0b1b33'; }
+  else { r = 13; fill = CHCOLOR[byId[id].ch]; stroke = '#0b1b33'; }
+  const c = svgEl('circle', { cx: p.x, cy: p.y, r: r, fill: fill, stroke: stroke, 'stroke-width': 1.6, class: 'st-main' });
+  g.appendChild(c);
+  // hit area
+  g.appendChild(svgEl('circle', { cx: p.x, cy: p.y, r: Math.max(r + 8, 20), fill: 'transparent' }));
+
+  if (kind === 'root') {
+    const t = svgEl('text', { x: p.x, y: p.y + 5, 'text-anchor': 'middle', fill: '#fff', 'font-size': 15, 'font-weight': 700 });
+    t.textContent = '统计学原理';
+    g.appendChild(t);
+  } else if (kind === 'chapter') {
+    const ch = byId[id];
+    const a = p.ang * Math.PI / 180;
+    const dx = Math.cos(a), dy = Math.sin(a);
+    const lx = p.x + dx * 40, ly = p.y + dy * 40 + 4;
+    const t = svgEl('text', { x: lx, y: ly, 'text-anchor': Math.abs(dx) < 0.35 ? 'middle' : (dx > 0 ? 'start' : 'end'), fill: '#e8f1ff', 'font-size': 13, 'font-weight': 700,
+      style: 'paint-order:stroke;stroke:#0b1b33;stroke-width:4px;stroke-linejoin:round' });
+    t.textContent = ch.id + ' ' + ch.name;
+    g.appendChild(t);
+    g.appendChild(svgEl('title')).textContent = ch.name + '（第' + ch.id + '章）';
+  } else {
+    const t = byId[id];
+    const num = svgEl('text', { x: p.x, y: p.y + 4, 'text-anchor': 'middle', fill: '#fff', 'font-size': 10.5, 'font-weight': 700, 'pointer-events': 'none' });
+    num.textContent = id.split('-')[1];
+    g.appendChild(num);
+    const right = Math.cos(p.ang * Math.PI / 180) >= 0;
+    const lt = svgEl('text', { class: 'tlabel', x: p.x + (right ? 18 : -18), y: p.y + 4, 'text-anchor': right ? 'start' : 'end' });
+    lt.textContent = t.title;
+    g.appendChild(lt);
+    g.appendChild(svgEl('title')).textContent = t.title;
+    if (t.hot) {
+      const st = svgEl('text', { class: 'hotstar', x: p.x + 10, y: p.y - 10, 'text-anchor': 'middle' });
+      st.textContent = '★';
+      g.appendChild(st);
+    }
+    const ck = svgEl('text', { class: 'check', x: p.x + 9, y: p.y - 9, 'text-anchor': 'middle' });
+    ck.textContent = '✓'; ck.style.display = 'none';
+    g.appendChild(ck);
+    g._ck = ck;
+  }
+  g.addEventListener('click', ev => { ev.stopPropagation(); selectNode(id); });
+  nodeLayer.appendChild(g);
+  nodeEls[id] = g;
+  return g;
+}
+makeNode('root', 'root');
+chapters.forEach(c => makeNode(c.id, 'chapter'));
+topics.forEach(t => makeNode(t.id, 'topic'));
+
+function refreshMastered(){
+  topics.forEach(t => {
+    const g = nodeEls[t.id];
+    if (!g) return;
+    if (mastered.has(t.id)) { g.classList.add('mastered'); if (g._ck) g._ck.style.display = ''; }
+    else { g.classList.remove('mastered'); if (g._ck) g._ck.style.display = 'none'; }
+  });
+  updateProgress();
+  document.querySelectorAll('.tbtn').forEach(b => b.classList.toggle('done', mastered.has(b.dataset.id)));
+  document.querySelectorAll('.ct').forEach(b => b.classList.toggle('done', mastered.has(b.dataset.id)));
+}
+
+/* ---------- selection & detail ---------- */
+let selected = null;
+function clearHl(){
+  edgeEls.forEach(e => e.classList.remove('hl', 'dim'));
+  Object.values(nodeEls).forEach(g => g.classList.remove('dim','sel'));
+}
+function selectNode(id, fromPath){
+  selected = id;
+  clearHl();
+  Object.values(nodeEls).forEach(g => g.classList.remove('sel'));
+  const g = nodeEls[id];
+  if (g) g.classList.add('sel');
+  // highlight its incident edges & neighbors
+  const neighbors = new Set();
+  edgeEls.forEach(e => {
+    const a = e.dataset.a, b = e.dataset.b;
+    if (a === id || b === id) { e.classList.add('hl'); neighbors.add(a === id ? b : a); }
+    else e.classList.add('dim');
+  });
+  Object.keys(nodeEls).forEach(nid => {
+    if (nid !== id && !neighbors.has(nid)) nodeEls[nid].classList.add('dim');
+  });
+  if (byId[id] && byId[id].ch && !byId[id].sub && !byId[id].title) {
+    /* chapter node: show chapter overview */
+  }
+  renderDetail(id);
+  const d = document.getElementById('detail');
+  if (window.innerWidth < 900) d.scrollIntoView({ behavior:'smooth', block:'start' });
+}
+
+function esc(s){ return String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
+
+function topicById(id){ return byId[id]; }
+function preName(pid){ const x = byId[pid]; return x ? x.title : pid; }
+
+function renderDetail(id){
+  const box = document.getElementById('detail');
+  if (id === 'root') {
+    box.innerHTML = '<span class="dtag" style="background:#0f3460">总览</span><h2>统计学原理</h2>'
+      + '<p class="dshort">8 章 · 39 个知识点 · 20 个高频重难点 · 90 条关系。先点任意一章看它的知识点清单，再点知识点看精讲与重难点。</p>'
+      + '<p class="dline">从 0 开始建议顺序：第 1 章 → 第 2 章 → 第 3 章 → 第 4/5/6 章 → 第 7/8 章。</p>';
+    return;
+  }
+  const isChapter = id.length === 1 && byId[id] && byId[id].sub;
+  if (isChapter) {
+    const c = byId[id];
+    let h = '<span class="dtag" style="background:' + c.color + '">第 ' + c.id + ' 章</span><h2>' + c.name + '</h2>'
+      + '<p class="dshort"><b>一句话：</b>' + c.sub + '</p>'
+      + '<p class="dline">本章目标：' + c.goal + '</p>'
+      + '<div class="chapter-topics">';
+    chTopics[id].forEach(t => {
+      h += '<div class="ct' + (mastered.has(t.id) ? ' done' : '') + '" data-id="' + t.id + '"><b>' + (t.hot ? '★ ' : '') + t.title + '</b><small>' + t.short + '</small></div>';
+    });
+    h += '</div>';
+    box.innerHTML = h;
+    box.querySelectorAll('.ct').forEach(el => el.addEventListener('click', () => selectNode(el.dataset.id)));
+    return;
+  }
+  const t = byId[id];
+  const c = byId[t.ch];
+  let h = '<span class="dtag" style="background:' + c.color + '">第 ' + c.id + ' 章 · ' + c.name + '</span>'
+    + '<h2>' + t.title + (t.hot ? ' <span class="badge">★ 高频重难点</span>' : '') + '</h2>'
+    + '<p class="dshort">' + t.short + '</p>';
+  if (t.explain) h += '<div class="explain"><b>精讲　</b>' + esc(t.explain) + '</div>';
+  if (t.formula) h += '<div class="mf">' + esc(t.formula) + '</div>';
+  if (t.steps && t.steps.length) h += '<ol class="steps">' + t.steps.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>';
+  if (t.keys && t.keys.length) {
+    h += '<div class="dline">要点</div><ul>' + t.keys.map(k => '<li>' + esc(k) + '</li>').join('') + '</ul>';
+  }
+  if (t.hard) h += '<div class="hard"><b>★ 重难点　</b>' + esc(t.hard) + '</div>';
+  if (t.pre && t.pre.length) {
+    h += '<div class="dline">前置知识（建议先学）：</div><div class="pchips">'
+      + t.pre.map(p => '<span class="pchip" data-id="' + p + '">' + preName(p) + '</span>').join('') + '</div>';
+  }
+  h += '<div class="dline">教材定位：第 ' + c.id + ' 章「' + c.name + '」</div>';
+  h += '<div class="actions">'
+    + '<button class="btn master' + (mastered.has(t.id) ? ' on' : '') + '" id="masterBtn">'
+    + (mastered.has(t.id) ? '✓ 已掌握（点击取消）' : '标记已掌握') + '</button>'
+    + '<button class="btn" id="toChapter">看本章全部</button>'
+    + '</div>';
+  box.innerHTML = h;
+  box.querySelectorAll('.pchip').forEach(el => el.addEventListener('click', () => selectNode(el.dataset.id)));
+  const mb = document.getElementById('masterBtn');
+  if (mb) mb.addEventListener('click', () => {
+    if (mastered.has(t.id)) mastered.delete(t.id); else mastered.add(t.id);
+    saveMastered(); refreshMastered(); renderDetail(id); selectNode(id);
+  });
+  const tc = document.getElementById('toChapter');
+  if (tc) tc.addEventListener('click', () => selectNode(t.ch));
+}
+
+/* ---------- chapter chips + search ---------- */
+const chipsBox = document.getElementById('chips');
+function buildChips(){
+  let h = '<button class="chip active" data-ch="all">全部</button>';
+  chapters.forEach(c => { h += '<button class="chip" data-ch="' + c.id + '" style="border-color:' + c.color + '">' + c.id + ' ' + c.name + '</button>'; });
+  chipsBox.innerHTML = h;
+  chipsBox.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+    chipsBox.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    filterBy({
+      chapter: b.dataset.ch === 'all' ? null : b.dataset.ch,
+      q: document.getElementById('search').value.trim().toLowerCase()
+    });
+  }));
+}
+function filterBy({chapter, q}){
+  const hotOnly = document.getElementById('hotOnly').checked;
+  let ids = new Set(topics.map(t => t.id));
+  if (chapter) ids = new Set([...ids].filter(id => byId[id].ch === chapter));
+  if (q) ids = new Set([...ids].filter(id => {
+    const t = byId[id], c = byId[t.ch];
+    const hay = (t.title + t.short + (t.explain || '') + (t.hard || '') + (t.keys || []).join('') + c.name).toLowerCase();
+    return hay.includes(q);
+  }));
+  if (hotOnly) ids = new Set([...ids].filter(id => byId[id].hot));
+  if (!chapter && !q && !hotOnly) {
+    Object.values(nodeEls).forEach(g => g.classList.remove('dim','hidden'));
+    edgeEls.forEach(e => e.classList.remove('dim','hidden'));
+    return;
+  }
+  const matched = new Set(ids);
+  ids.forEach(id => matched.add(byId[id].ch));
+  if (q) chapters.forEach(c => { if (c.name.toLowerCase().includes(q)) matched.add(c.id); });
+  Object.keys(nodeEls).forEach(id => {
+    if (id === 'root') { nodeEls[id].classList.remove('dim'); return; }
+    nodeEls[id].classList.toggle('dim', !matched.has(id));
+  });
+  edgeEls.forEach(e => {
+    const ok = matched.has(e.dataset.a) && matched.has(e.dataset.b);
+    e.classList.toggle('dim', !ok);
+  });
+}
+document.getElementById('search').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  const active = chipsBox.querySelector('.chip.active');
+  const ch = active && active.dataset.ch !== 'all' ? active.dataset.ch : null;
+  filterBy({chapter:ch, q:q});
+});
+document.getElementById('showLabels').addEventListener('change', e => {
+  svg.classList.toggle('show-labels', e.target.checked);
+});
+document.getElementById('hotOnly').addEventListener('change', () => {
+  const active = chipsBox.querySelector('.chip.active');
+  const ch = active && active.dataset.ch !== 'all' ? active.dataset.ch : null;
+  filterBy({chapter:ch, q:document.getElementById('search').value.trim().toLowerCase()});
+});
+/* click empty svg background -> deselect */
+svg.addEventListener('click', () => {
+  selected = null; clearHl(); renderDetailEmpty();
+});
+function renderDetailEmpty(){
+  document.getElementById('detail').innerHTML = '<div class="detail-empty">← 在图上点一个节点开始。<br>建议从第 1 章「总体与总体单位」走起；<br>也可以点上方「学习路径」按章节看。</div>';
+}
+
+/* ---------- zoom / pan ---------- */
+function zoom(f, cx, cy){
+  const nw = vb.w * f, nh = vb.h * f;
+  if (nw < 500 || nw > 3000) return;
+  const px = (cx === undefined) ? vb.x + vb.w / 2 : cx;
+  const py = (cy === undefined) ? vb.y + vb.h / 2 : cy;
+  vb.x = px - (px - vb.x) * f;
+  vb.y = py - (py - vb.y) * f;
+  vb.w = nw; vb.h = nh;
+  applyVB();
+}
+document.getElementById('zin').addEventListener('click', () => zoom(0.85));
+document.getElementById('zout').addEventListener('click', () => zoom(1 / 0.85));
+document.getElementById('zreset').addEventListener('click', () => { vb = { x:0, y:0, w:W, h:H }; applyVB(); });
+let dragging = false, dragStart = null, vbStart = null;
+svg.addEventListener('pointerdown', ev => {
+  if (ev.target.closest('.node')) return;
+  dragging = true; dragStart = { x: ev.clientX, y: ev.clientY }; vbStart = { x: vb.x, y: vb.y };
+  svg.classList.add('dragging'); svg.setPointerCapture(ev.pointerId);
+});
+svg.addEventListener('pointermove', ev => {
+  if (!dragging) return;
+  const rect = svg.getBoundingClientRect();
+  const k = vb.w / rect.width;
+  vb.x = vbStart.x - (ev.clientX - dragStart.x) * k;
+  vb.y = vbStart.y - (ev.clientY - dragStart.y) * k;
+  applyVB();
+});
+svg.addEventListener('pointerup', () => { dragging = false; svg.classList.remove('dragging'); });
+
+/* ---------- tabs ---------- */
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('.tab'); if (!b) return;
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  b.classList.add('active');
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.getElementById('view-' + b.dataset.view).classList.add('active');
+  if (b.dataset.view === 'graph') { /* keep */ }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ---------- path view ---------- */
+function buildPath(){
+  const grid = document.getElementById('pathGrid');
+  const hot = topics.filter(t => t.hot);
+  let h = '<div class="chcard"><h3>★ 高频重难点（' + hot.length + ' 个）</h3>'
+    + '<p>来自教材课件笔记的重难点；点任意一个跳到图谱并打开精讲</p><div class="topics">';
+  hot.forEach(t => { h += '<button class="tbtn" data-id="' + t.id + '">★ ' + t.title + '</button>'; });
+  h += '</div></div>';
+  chapters.forEach(c => {
+    h += '<div class="chcard"><h3><span class="dot" style="background:' + c.color + '"></span>第 ' + c.id + ' 章 · ' + c.name + '</h3>'
+      + '<p>' + c.sub + '　·　<b>' + c.goal + '</b></p><div class="topics">';
+    chTopics[c.id].forEach(t => {
+      h += '<button class="tbtn" data-id="' + t.id + '">' + (t.hot ? '★ ' : '') + t.title + '</button>';
+    });
+    h += '</div></div>';
+  });
+  grid.innerHTML = h;
+  grid.querySelectorAll('.tbtn').forEach(b => b.addEventListener('click', () => {
+    document.querySelector('.tab[data-view="graph"]').click();
+    setTimeout(() => selectNode(b.dataset.id), 60);
+  }));
+}
+
+/* ---------- init ---------- */
+document.getElementById('lead').textContent = '8 章 · ' + topics.length + ' 个知识点 · ' + topics.filter(t => t.hot).length + ' 个高频重难点 · ' + edges.length + ' 条关系。颜色代表章，虚线代表前置知识，★ 是重难点；点节点看精讲与公式，点「标记已掌握」记录进度。';
+buildChips(); buildPath(); refreshMastered(); applyVB();
+document.getElementById('resetBtn').addEventListener('click', () => {
+  if (confirm('清空已掌握记录？')) { mastered = new Set(); saveMastered(); refreshMastered(); if (selected && byId[selected] && byId[selected].title) renderDetail(selected); }
+});
+</script>
+</body>
+</html>

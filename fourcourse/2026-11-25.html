@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财务管理 · 证券估值：股票估值模型 · 2026-11-25</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">财务管理</span>证券估值：股票估值模型</h1>
+<div class="meta">第 <b>12</b> 周 · 周三 · 2026-11-25 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：股票没有到期日，所以估值只能靠「未来股利 + 终值」或「永续增长」。三种模型对应公司三个成长阶段。</div><h2>本节要掌握什么</h2><ul><li>零增长模型：股利固定不变，V = D / R</li><li>固定增长模型（戈登模型）：V = D₁/(R−g)，要求 R&gt;g</li><li>阶段增长模型：前几年高速增长逐笔折现，之后转永续增长</li><li>R 是投资者要求的必要报酬率（可用 CAPM 求），g 是股利永续增长率</li><li>股票投资收益 = 股利收益率 + 资本利得收益率</li></ul><div class="formula">零增长：V = D / R</div><div class="formula">固定增长：V = D₁ / (R − g) = D₀(1+g)/(R−g)</div><div class="formula">必要报酬率：R = D₁/P₀ + g</div><h2>推导 / 解题路径</h2><ol><li>① 判断增长类型：股利不变 → 零增长；稳定增长 → 戈登；先高后稳 → 阶段模型</li><li>② 戈登模型注意用 D₁（下一期股利）不是 D₀（刚发的）</li><li>③ R 若未给，先用 CAPM 算出来</li><li>④ 计算出 V 后与市价 P₀ 比较判断高估/低估</li></ol><div class="example">📝 <b>例题</b><br>某股票刚发股利 D₀=2 元，预计年增长 5%，投资者要求报酬率 12%。V = 2×1.05/(0.12−0.05) = 2.1/0.07 = 30 元。若市价 25 元，则被低估，值得买入。</div><div class="warn">⚠️ 戈登模型在 g≥R 时无解（分母为负或零），意味着这种假设下的公司估值趋于无穷——现实中不存在，说明假设失效，必须改用阶段模型。</div><div class="tip">💡 「刚发/已发」对应 D₀，「预计下一年发」对应 D₁。题目措辞的时态就是答案的钥匙。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · D₁=3 元，R=10%，g=4%，戈登模型估值为？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 3/0.10，忘了减 g。">30 元</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。V = 3/(0.10−0.04) = 3/0.06 = 50 元。">50 元</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无依据。">75 元</button><button onclick="check(this)" data-ok="0" data-fb="❌ 分母算错。">21.4 元</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 若某公司股利增长率 g 等于投资者要求报酬率 R，戈登模型会？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 分母为 0，无解。">得到有限值</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。g=R 时分母 R−g=0，估值趋于无穷，说明固定增长假设不成立，需改用阶段增长模型。">分母为零，模型失效</button><button onclick="check(this)" data-ok="0" data-fb="❌ 不是 0，是无定义/无穷。">估值为 0</button><button onclick="check(this)" data-ok="0" data-fb="❌ 公式结构已崩。">结果仍等于 D/R</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第4章 §2 p56-64<br>
+<b>下一节预告</b>：F07 筹资方式（第5章）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>

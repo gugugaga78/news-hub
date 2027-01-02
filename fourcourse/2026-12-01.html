@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>统计学 · 动态数列（二）：长期趋势与季节变动 · 2026-12-01</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">统计学</span>动态数列（二）：长期趋势与季节变动</h1>
+<div class="meta">第 <b>13</b> 周 · 周二 · 2026-12-01 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：原始时间序列是「趋势 + 季节 + 循环 + 随机」的混合体。分析的目的是把有用的部分拆出来，把噪音滤掉。</div><h2>本节要掌握什么</h2><ul><li>四类因素：长期趋势 T、季节变动 S、循环变动 C、不规则变动 I</li><li>常用模型：加法模型 Y=T+S+C+I；乘法模型 Y=T×S×C×I</li><li>长期趋势测定：时距扩大法、移动平均法、最小平方法（拟合直线）</li><li>季节变动测定：季节指数 = 各月（季）平均值 / 全期总平均值</li><li>季节指数之和应等于 1200%（月）或 400%（季）</li></ul><div class="formula">移动平均：连续 k 项求平均，逐项后移</div><div class="formula">直线趋势：ŷ = a + bt，用最小二乘求 a、b</div><div class="formula">季节指数 = 同月平均值 / 总平均值 × 100%</div><h2>推导 / 解题路径</h2><ol><li>① 先画图看形态：有上升趋势 → 拟合趋势线；有明显周期 → 算季节指数</li><li>② 移动平均：奇数项简单移动，偶数项需两次移动（居中）</li><li>③ 季节指数：先求各年同月平均，再除以全期总平均</li><li>④ 检验：季节指数之和必须等于 1200%（月度）</li></ol><div class="example">📝 <b>例题</b><br>某商品三年各月销量，算得 1 月平均销量 120，全期月均 100，则 1 月季节指数 = 120/100 = 120%。含义：1 月销量比一般月份高 20%。12 个月的季节指数加起来必须等于 1200%。</div><div class="warn">⚠️ 偶数项移动平均必须做「二次移动」才能居中，否则平均值落在两期之间，与原始数据错位半期。这是计算题的高频陷阱。</div><div class="tip">💡 季节指数之和等于 1200%（12 个月）或 400%（4 个季度），这条是万能自检。加起来不等于，一定哪里算错了。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · 月度数据的季节指数，12 个月之和应等于？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 那是单个指数的基准值。">100%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是季度数据。">400%</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。12 个月各指数之和为 1200%，平均每个 100%。">1200%</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无依据。">1000%</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · 用移动平均法测定长期趋势，主要目的是？</h3><div class="options"><button onclick="check(this)" data-ok="0" data-fb="❌ 相反，是要消除它。">放大季节波动</button><button onclick="check(this)" data-ok="1" data-fb="✅ 对。移动平均起到平滑作用，把季节和随机波动滤掉，露出趋势。">消除短期波动，显示长期趋势</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是速度指标的事。">计算增长率</button><button onclick="check(this)" data-ok="0" data-fb="❌ 移动平均可用于简单预测，但主要目的是平滑。">预测未来值</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第4章 §3-5 p122-140<br>
+<b>下一节预告</b>：S08 统计指数（一）：综合指数<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>

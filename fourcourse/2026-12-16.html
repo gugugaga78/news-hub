@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财务管理 · 杠杆原理：经营杠杆、财务杠杆、总杠杆 · 2026-12-16</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#fafafa;color:#1a1a2e;font-family:"Microsoft YaHei","PingFang SC",-apple-system,sans-serif;
+     line-height:1.8;padding:22px 16px 60px}
+.wrap{max-width:820px;margin:0 auto}
+h1{color:#0f3460;font-size:25px;line-height:1.4;padding-bottom:12px;margin-bottom:6px;border-bottom:3px solid #e94560}
+.meta{font-size:13px;color:#6b7280;margin:10px 0 22px}
+.meta b{color:#0f3460}
+h2{color:#0f3460;font-size:19px;margin:30px 0 12px;padding-left:11px;border-left:4px solid #e94560}
+h3{color:#16213e;font-size:16px;margin:20px 0 8px}
+p{margin:9px 0}
+ul,ol{margin:9px 0 9px 24px}
+li{margin:5px 0}
+.formula{background:#fff;border-left:4px solid #e94560;padding:14px 18px;margin:14px 0;
+         font-size:17px;font-weight:600;color:#16213e;border-radius:0 6px 6px 0;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.warn{background:#fff8e1;border-left:4px solid #f9a825;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.tip{background:#e8f5e9;border-left:4px solid #43a047;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.example{background:#e3f2fd;border-left:4px solid #1976d2;padding:12px 16px;margin:13px 0;border-radius:0 6px 6px 0;font-size:14.5px}
+.story{background:#16213e;color:#e8eaf6;padding:16px 20px;margin:16px 0;border-radius:10px}
+.story b{color:#ffd54f}
+.quiz{border:2px solid #0f3460;border-radius:10px;padding:15px 17px;margin:16px 0;background:#fff}
+.quiz h3{margin-top:0;color:#0f3460;font-size:15.5px}
+.options{display:grid;gap:8px;margin-top:10px}
+.options button{text-align:left;padding:10px 14px;border:1.5px solid #d5d8e0;background:#fbfcfe;border-radius:8px;
+  cursor:pointer;font-size:14.5px;font-family:inherit;color:#1a1a2e;transition:.15s;line-height:1.6}
+.options button:hover{border-color:#0f3460;background:#f0f4ff}
+.options button.right{background:#d4edda;border-color:#43a047;font-weight:600}
+.options button.wrong{background:#fce4ec;border-color:#e94560}
+.fb{margin-top:10px;font-size:14px;line-height:1.7;min-height:1em}
+.checkin{background:#fff;border:1.5px dashed #0f3460;border-radius:10px;padding:15px 18px;margin:22px 0}
+.checkin label{display:block;margin:7px 0;font-size:14.5px;cursor:pointer}
+.checkin input{margin-right:8px;transform:scale(1.15)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid #ddd;font-size:13px;color:#6b7280}
+.ref b{color:#0f3460}
+.tag{display:inline-block;background:#0f3460;color:#fff;font-size:12px;padding:2px 10px;border-radius:99px;margin-right:8px;vertical-align:2px}
+.navbar{background:#16213e;color:#fff;padding:10px 16px;border-radius:8px;margin-bottom:18px;font-size:13.5px}
+.navbar a{color:#ffd54f;text-decoration:none}
+.items{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.items a{display:block;padding:13px 18px;border-bottom:1px solid #eef0f5;text-decoration:none;color:#1a1a2e}
+.items a:last-child{border-bottom:none}
+.items a:hover{background:#f0f4ff}
+.items .d{font-size:12px;color:#6b7280}
+@media(max-width:600px){body{padding:14px 11px 50px}h1{font-size:21px}.wrap{max-width:100%}}
+</style></head><body><div class="wrap">
+<div class="navbar"><a href="./index.html">← 课程列表</a>　|　毛毛的四课学习中心</div>
+<h1><span class="tag">财务管理</span>杠杆原理：经营杠杆、财务杠杆、总杠杆</h1>
+<div class="meta">第 <b>15</b> 周 · 周三 · 2026-12-16 · 建议 <b>60</b> 分钟</div>
+<div class="story">🧭 一句话定位：杠杆就是「用小变动撬动大变动」。固定成本是经营杠杆的支点，固定利息是财务杠杆的支点。两个叠加，就是总杠杆。</div><h2>本节要掌握什么</h2><ul><li>经营杠杆 DOL：销售变动引起息税前利润 EBIT 的放大倍数，源于固定成本</li><li>财务杠杆 DFL：EBIT 变动引起每股收益 EPS 的放大倍数，源于固定利息</li><li>总杠杆 DTL = DOL × DFL：销售变动直接放大 EPS</li><li>杠杆是双刃剑：放大收益也放大风险</li><li>固定成本越高 → DOL 越大；负债越多 → DFL 越大</li></ul><div class="formula">DOL = (EBIT + F) / EBIT = 边际贡献 / EBIT</div><div class="formula">DFL = EBIT / (EBIT − I)</div><div class="formula">DTL = DOL × DFL = 边际贡献 / (EBIT − I)</div><h2>推导 / 解题路径</h2><ol><li>① 先算 EBIT 和边际贡献（= 销售收入 − 变动成本）</li><li>② 找固定成本 F 和利息 I</li><li>③ 套公式分别求 DOL、DFL，相乘得 DTL</li><li>④ 解释含义：DOL=3 意味着销售涨 1%，EBIT 涨 3%</li></ol><div class="example">📝 <b>例题</b><br>某公司销售收入 1000 万，变动成本 600 万，固定成本 200 万，利息 50 万。EBIT = 1000−600−200 = 200 万。DOL = (200+200)/200 = 2；DFL = 200/(200−50) = 1.33；DTL = 2×1.33 = 2.67。销售涨 10%，EPS 涨 26.7%。</div><div class="warn">⚠️ EBIT 接近 0 时杠杆系数趋于无穷——这是「危险区」。杠杆系数不是越大越好，它在财务困境附近会爆炸。</div><div class="tip">💡 记忆口诀：DOL 看固定成本，DFL 看固定利息，DTL 是两个相乘。分子分母都围绕 EBIT 转。</div><h2>即时自测</h2><div class="quiz" id="q1"><h3>自测 1 · EBIT=200 万，固定成本 F=100 万，DOL=？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。DOL=(EBIT+F)/EBIT=(200+100)/200=1.5。">1.5</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 (200+200)/200 的结果，F 代错了。">2.0</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 100/200，公式用反。">0.5</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无依据。">3.0</button></div><div class="fb" id="fb-q1"></div></div><div class="quiz" id="q2"><h3>自测 2 · EBIT=200 万，利息 I=50 万，DFL=？</h3><div class="options"><button onclick="check(this)" data-ok="1" data-fb="✅ 对。DFL = EBIT/(EBIT−I) = 200/150 ≈ 1.33。">1.33</button><button onclick="check(this)" data-ok="0" data-fb="❌ 那是 200/50，分母用错。">4.0</button><button onclick="check(this)" data-ok="0" data-fb="❌ 无对应计算。">1.25</button><button onclick="check(this)" data-ok="0" data-fb="❌ 分子分母颠倒。">0.75</button></div><div class="fb" id="fb-q2"></div></div>
+
+<div class="checkin"><b>今日打卡</b>
+<label><input type="checkbox"> ① 合上书回想 8 分钟（默写核心公式）</label>
+<label><input type="checkbox"> ② 读完本节 30 分钟（边看边画，不抄书）</label>
+<label><input type="checkbox"> ③ 自测题做完，错题回看</label>
+<label><input type="checkbox"> ④ 写一行：学到哪 / 卡在哪</label>
+</div>
+<div class="ref">
+<b>教材对应</b>：第6章 §3 p111-118<br>
+<b>下一节预告</b>：F10 资本结构决策（第6章§4）<br>
+<b>云端生成</b>：阿里云 47.109.133.90 · 每天 08:00
+</div>
+</div><script>
+function check(btn){
+  var q=btn.closest('.quiz'), ok=btn.getAttribute('data-ok')==='1', fb=q.querySelector('.fb');
+  q.querySelectorAll('.options button').forEach(function(b){b.className='';});
+  btn.className = ok?'right':'wrong';
+  fb.textContent = btn.getAttribute('data-fb');
+  fb.style.color = ok?'#2e7d32':'#e94560';
+}
+</script></body></html>
